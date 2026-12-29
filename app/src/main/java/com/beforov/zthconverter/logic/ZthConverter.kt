@@ -643,6 +643,9 @@ class ZthConverter(private val context: Context) {
     }
 
     private fun buildThemeInfoXml(config: ConversionConfig): String {
+        val themeAccent = "#" + Integer.toHexString(0xFFFFFF and config.accentColor)
+            .padStart(6, '0')
+            .uppercase()
         return """
             <?xml version="1.0" encoding="utf-8"?>
             <themeInfo>
@@ -652,7 +655,7 @@ class ZthConverter(private val context: Context) {
                 <themeName>${config.packName}</themeName>
                 <author>${config.author}</author>
                 <designer>${config.author}</designer>
-                <themePointColor>#6750A4</themePointColor>
+                <themePointColor>$themeAccent</themePointColor>
             </themeInfo>
         """.trimIndent()
     }
