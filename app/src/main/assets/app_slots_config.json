@@ -1,0 +1,1078 @@
+[
+  {
+    "slot": "phone",
+    "aliases": [
+      "phone",
+      "com_android_dialer_contactmainactivity",
+      "com_android_dialer",
+      "com_google_android_dialer",
+      "com_android_phone"
+    ],
+    "components": [
+      "com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity",
+      "com.android.dialer/com.android.dialer.main.impl.MainActivity",
+      "com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity"
+    ]
+  },
+  {
+    "slot": "contacts",
+    "aliases": [
+      "contacts",
+      "com_android_contacts",
+      "com_google_android_contacts"
+    ],
+    "components": [
+      "com.google.android.contacts/com.google.android.contacts.activities.PeopleActivity",
+      "com.android.contacts/com.android.contacts.activities.PeopleActivity",
+      "com.samsung.android.app.contacts/com.samsung.android.app.contacts.activity.PeopleActivity"
+    ]
+  },
+  {
+    "slot": "camera",
+    "aliases": [
+      "camera",
+      "com_android_camera",
+      "com_google_android_googlecamera"
+    ],
+    "components": [
+      "com.google.android.GoogleCamera/com.android.camera.CameraLauncher",
+      "com.android.camera/com.android.camera.Camera",
+      "com.sec.android.app.camera/com.sec.android.app.camera.Camera"
+    ]
+  },
+  {
+    "slot": "calculator",
+    "aliases": [
+      "calculator",
+      "com_miui_calculator",
+      "com_android_calculator2",
+      "com_google_android_calculator"
+    ],
+    "components": [
+      "com.google.android.calculator/com.android.calculator2.Calculator",
+      "com.android.calculator2/com.android.calculator2.Calculator",
+      "com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator"
+    ]
+  },
+  {
+    "slot": "calendar",
+    "aliases": [
+      "calendar",
+      "com_android_calendar_allinoneactivity",
+      "com_android_calendar",
+      "com_google_android_calendar"
+    ],
+    "components": [
+      "com.google.android.calendar/com.android.calendar.AllInOneActivity",
+      "com.android.calendar/com.android.calendar.AllInOneActivity",
+      "com.samsung.android.calendar/com.samsung.android.calendar.activity.MainActivity"
+    ]
+  },
+  {
+    "slot": "clock",
+    "aliases": [
+      "clock",
+      "com_android_deskclock",
+      "com_google_android_deskclock"
+    ],
+    "components": [
+      "com.google.android.deskclock/com.android.deskclock.DeskClock",
+      "com.android.deskclock/com.android.deskclock.DeskClock",
+      "com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage"
+    ]
+  },
+  {
+    "slot": "settings",
+    "aliases": [
+      "settings",
+      "com_android_settings"
+    ],
+    "components": [
+      "com.android.settings/com.android.settings.Settings"
+    ]
+  },
+  {
+    "slot": "email",
+    "aliases": [
+      "gmail",
+      "email",
+      "com_google_android_gm"
+    ],
+    "components": [
+      "com.google.android.gm/com.google.android.gm.ConversationListActivityGmail",
+      "com.google.android.gm/com.google.android.gm.ConversationListActivity",
+      "com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL"
+    ]
+  },
+  {
+    "slot": "notes",
+    "aliases": [
+      "notes",
+      "com_google_android_keep"
+    ],
+    "components": [
+      "com.google.android.keep/com.google.android.keep.activities.BrowseActivity",
+      "com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.SearchListActivity"
+    ]
+  },
+  {
+    "slot": "recorder",
+    "aliases": [
+      "recorder",
+      "com_android_soundrecorder",
+      "com_google_android_apps_recorder"
+    ],
+    "components": [
+      "com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity",
+      "com.android.soundrecorder/com.android.soundrecorder.SoundRecorder"
+    ]
+  },
+  {
+    "slot": "compass",
+    "aliases": [
+      "compass",
+      "com_transsion_compass_compassactivity"
+    ],
+    "components": [
+      "com.transsion.compass/com.transsion.compass.CompassActivity",
+      "com.miui.compass/com.miui.compass.CompassActivity"
+    ]
+  },
+  {
+    "slot": "sim_toolkit",
+    "aliases": [
+      "simtoolkit"
+    ],
+    "components": [
+      "com.android.stk/com.android.stk.StkLauncherActivity"
+    ]
+  },
+  {
+    "slot": "market",
+    "aliases": [
+      "com_xiaomi_mipicks",
+      "playstore",
+      "com_android_vending"
+    ],
+    "components": [
+      "com.android.vending/com.android.vending.AssetBrowserActivity"
+    ]
+  },
+  {
+    "slot": "themes",
+    "aliases": [
+      "theme"
+    ],
+    "components": [
+      "com.transsion.xos.launcher/com.transsion.theme.MainActivity"
+    ]
+  },
+  {
+    "slot": "safecenter",
+    "aliases": [
+      "phonemanager"
+    ],
+    "components": [
+      "com.transsion.phonemanager/com.transsion.phonemanager.MainActivity"
+    ]
+  },
+  {
+    "slot": "security",
+    "aliases": [
+      "com_transsion_batterylab_icon_mainactivity"
+    ],
+    "components": [
+      "com.transsion.batterylab/com.transsion.batterylab.icon.MainActivity"
+    ]
+  },
+  {
+    "slot": "weather",
+    "aliases": [
+      "weather",
+      "com_miui_weather2",
+      "yandex_weather",
+      "ru_yandex_weatherplugin",
+      "com_rlk_weathers_ui_main_mainactivity"
+    ],
+    "components": [
+      "com.google.android.apps.weather/com.google.android.apps.weather.home.HomeActivity",
+      "com.rlk.weathers/com.rlk.weathers.ui.main.MainActivity",
+      "com.miui.weather2/com.miui.weather2.ActivityWeatherCycle"
+    ]
+  },
+  {
+    "slot": "browser",
+    "aliases": [
+      "chrome",
+      "com_chrome_beta",
+      "chrome_beta",
+      "com_android_browser",
+      "com_google_android_browser",
+      "com_android_chrome",
+      "com_sec_android_app_sbrowser"
+    ],
+    "components": [
+      "com.android.chrome/com.google.android.apps.chrome.Main",
+      "com.chrome.beta/com.google.android.apps.chrome.Main"
+    ]
+  },
+  {
+    "slot": "quick_searchbox",
+    "aliases": [
+      "googlesearch",
+      "google",
+      "com_google_android_googlequicksearchbox",
+      "com_google_android_googlequicksearchbox_googleappimplicitmaininfogatewayinternal"
+    ],
+    "components": [
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity",
+      "com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleAppImplicitMainInfoGatewayInternal"
+    ]
+  },
+  {
+    "slot": "reader",
+    "aliases": [
+      "com_talpa_hibrowser_framework_ui_histartactivity"
+    ],
+    "components": [
+      "com.talpa.hibrowser/com.talpa.hibrowser.framework.ui.HiStartActivity"
+    ]
+  },
+  {
+    "slot": "wallet",
+    "aliases": [
+      "org_telegram_messenger_defaulticon",
+      "com_exteragram_messenger_defaulticon",
+      "org_telegram_messenger",
+      "app_nimarkogram_messenger"
+    ],
+    "components": [
+      "app.nimarkogram.messenger/org.telegram.messenger.DefaultIcon",
+      "org.telegram.messenger/org.telegram.messenger.DefaultIcon",
+      "org.telegram.messenger/org.telegram.messenger.MainActivity",
+      "org.telegram.messenger.web/org.telegram.messenger.DefaultIcon",
+      "org.telegram.plus/org.telegram.messenger.DefaultIcon",
+      "nekox.messenger/org.telegram.messenger.DefaultIcon",
+      "com.exteragram.messenger/org.telegram.messenger.DefaultIcon"
+    ]
+  },
+  {
+    "slot": "sms",
+    "aliases": [
+      "whatsapp",
+      "com_whatsapp",
+      "com_whatsapp_w4b"
+    ],
+    "components": [
+      "com.whatsapp/com.whatsapp.HomeActivity",
+      "com.whatsapp/com.whatsapp.Main",
+      "com.whatsapp.w4b/com.whatsapp.HomeActivity"
+    ]
+  },
+  {
+    "slot": "card_package",
+    "aliases": [
+      "ru_vtb24_mobilebanking",
+      "tbank",
+      "tinkoff",
+      "com_idamob_tinkoff_android",
+      "sber",
+      "ru_sberbankmobile",
+      "com_google_android_apps_messaging_ui_conversationlistactivity",
+      "com_asp_msgapp_activities_splashactivity",
+      "com_android_mms",
+      "com_android_messaging",
+      "com_google_android_apps_messaging"
+    ],
+    "components": [
+      "com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity",
+      "com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity",
+      "com.google.android.apps.messaging/com.google.android.apps.messaging.MainActivity",
+      "com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity",
+      "com.samsung.android.messaging/com.android.mms.ui.ConversationComposer",
+      "ru.sberbankmobile/ru.sberbank.mobile.auth.login.LoginActivity"
+    ]
+  },
+  {
+    "slot": "family_guard",
+    "aliases": [
+      "messenger",
+      "com_facebook_orca_auth_startscreenactivity",
+      "com_facebook_orca"
+    ],
+    "components": [
+      "com.facebook.orca/com.facebook.orca.auth.StartScreenActivity"
+    ]
+  },
+  {
+    "slot": "teamtalk",
+    "aliases": [
+      "facebook",
+      "com_facebook_lite_mainactivity",
+      "com_facebook_katana_loginactivity",
+      "com_facebook_katana",
+      "com_facebook_lite"
+    ],
+    "components": [
+      "com.facebook.katana/com.facebook.katana.LoginActivity",
+      "com.facebook.lite/com.facebook.lite.MainActivity"
+    ]
+  },
+  {
+    "slot": "rednote",
+    "aliases": [
+      "instagram",
+      "com_instagram_android"
+    ],
+    "components": [
+      "com.instagram.android/com.instagram.mainactivity.MainActivity"
+    ]
+  },
+  {
+    "slot": "weibo",
+    "aliases": [
+      "twitter",
+      "x",
+      "com_twitter_android_startactivity",
+      "com_twitter_android"
+    ],
+    "components": [
+      "com.twitter.android/com.twitter.android.StartActivity",
+      "com.twitter.android/com.twitter.app.main.MainActivity"
+    ]
+  },
+  {
+    "slot": "wechat",
+    "aliases": [
+      "wechat",
+      "com_tencent_mm_ui_launcherui",
+      "com_tencent_mm"
+    ],
+    "components": [
+      "com.tencent.mm/com.tencent.mm.ui.LauncherUI"
+    ]
+  },
+  {
+    "slot": "qq",
+    "aliases": [
+      "com_discord_main_maindefault",
+      "com_discord"
+    ],
+    "components": [
+      "com.discord/com.discord.main.MainDefault",
+      "com.discord/com.discord.main.MainActivity"
+    ]
+  },
+  {
+    "slot": "video",
+    "aliases": [
+      "com_google_android_youtube",
+      "youtube",
+      "app_revanced_android_youtube",
+      "app.revanced.android.youtube",
+      "app.revanced.android.youtube.revanced_original_1"
+    ],
+    "components": [
+      "com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell",
+      "com.google.android.youtube/com.google.android.youtube.HomeActivity",
+      "com.google.android.youtube/com.google.android.youtube.MainActivity",
+      "app.revanced.android.youtube/app.revanced.android.youtube.MainActivity"
+    ]
+  },
+  {
+    "slot": "beaconlink",
+    "aliases": [
+      "com_google_android_apps_youtube_creator_main_mainactivity"
+    ],
+    "components": [
+      "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.main.MainActivity",
+      "com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.MainActivity"
+    ]
+  },
+  {
+    "slot": "music",
+    "aliases": [
+      "ytmusic",
+      "com_miui_player",
+      "com_android_music",
+      "com_google_android_apps_youtube_music_activities_musicactivity",
+      "com_google_android_apps_youtube_music"
+    ],
+    "components": [
+      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity",
+      "com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.MainActivity"
+    ]
+  },
+  {
+    "slot": "music_party",
+    "aliases": [
+      "spotify",
+      "yandex_music",
+      "ru_yandex_music",
+      "com_spotify_music_mainactivity",
+      "com_spotify_music"
+    ],
+    "components": [
+      "com.spotify.music/com.spotify.music.MainActivity",
+      "ru.yandex.music/ru.yandex.music.intro.IntroActivity",
+      "ru.yandex.music/ru.yandex.music.ui.main.MainActivity"
+    ]
+  },
+  {
+    "slot": "toutiao",
+    "aliases": [
+      "com_ss_android_ugc_aweme_splash_splashactivity",
+      "com_ss_android_ugc_trill",
+      "com_zhiliaoapp_musically",
+      "com_ss_android_ugc_aweme"
+    ],
+    "components": [
+      "com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity",
+      "com.ss.android.ugc.trill/com.ss.android.ugc.aweme.splash.SplashActivity",
+      "com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.splash.SplashActivity"
+    ]
+  },
+  {
+    "slot": "heydemo",
+    "aliases": [
+      "com_vega_main_mainactivity",
+      "com_lemon_lvoverseas"
+    ],
+    "components": [
+      "com.lemon.lvoverseas/com.lemon.lvoverseas.com.vega.main.MainActivity",
+      "com.lemon.lvoverseas/com.vega.main.MainActivity",
+      "com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity"
+    ]
+  },
+  {
+    "slot": "bilibili",
+    "aliases": [
+      "tv_danmaku_bili_mainactivityv2",
+      "tv_danmaku_bili"
+    ],
+    "components": [
+      "tv.danmaku.bili/tv.danmaku.bili.MainActivityV2"
+    ]
+  },
+  {
+    "slot": "fm_radio",
+    "aliases": [
+      "com_funbase_xradio_home_activity_mainactivity"
+    ],
+    "components": [
+      "com.funbase.xradio/com.funbase.xradio.home.activity.MainActivity"
+    ]
+  },
+  {
+    "slot": "cloud_service",
+    "aliases": [
+      "googlephotos",
+      "com_google_android_apps_photos_home_homeactivity",
+      "com_google_android_apps_photos"
+    ],
+    "components": [
+      "com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity",
+      "com.google.android.apps.photos/com.google.android.apps.photos.MainActivity"
+    ]
+  },
+  {
+    "slot": "gallery",
+    "aliases": [
+      "gallery",
+      "com_gallery20_homeactivity",
+      "com_google_android_apps_photos",
+      "gallery_foto_gallery_album_pages_launcheractivity",
+      "com_android_gallery",
+      "com_android_gallery3d",
+      "com_miui_gallery"
+    ],
+    "components": [
+      "com.gallery20/com.gallery20.HomeActivity",
+      "com.android.gallery3d/com.android.gallery3d.app.GalleryActivity"
+    ]
+  },
+  {
+    "slot": "instant_platform",
+    "aliases": [
+      "googledrive",
+      "com_dubox_drive_ui_logo0launcheractivity",
+      "com_google_android_apps_docs"
+    ],
+    "components": [
+      "com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity",
+      "com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity"
+    ]
+  },
+  {
+    "slot": "documents",
+    "aliases": [
+      "com_google_android_apps_nbu_files_home_homeactivity",
+      "com_google_android_apps_nbu_files"
+    ],
+    "components": [
+      "com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity"
+    ]
+  },
+  {
+    "slot": "file_manager",
+    "aliases": [
+      "com_transsion_filemanagerx_ui_main_mainactivity"
+    ],
+    "components": [
+      "com.transsion.filemanagerx/com.transsion.filemanagerx.ui.main.MainActivity"
+    ]
+  },
+  {
+    "slot": "breeno_memory",
+    "aliases": [
+      "bin_mt_plus_mainlighticon"
+    ],
+    "components": [
+      "bin.mt.plus/bin.mt.plus.MainLightIcon",
+      "bin.mt.plus/bin.mt.plus.Main"
+    ]
+  },
+  {
+    "slot": "breeno_shortcuts",
+    "aliases": [
+      "vkontakte",
+      "vk",
+      "com_vk_android",
+      "com_vkontakte_android",
+      "ru_zdevs_zarchiver_zarchiver",
+      "ru_zdevs_zarchiver"
+    ],
+    "components": [
+      "ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver",
+      "ru.zdevs.zarchiver/ru.zdevs.zarchiver.MainActivity",
+      "com.vkontakte.android/com.vkontakte.android.MainActivity",
+      "com.vkontakte.android/com.vk.auth.main.VkAuthActivity"
+    ]
+  },
+  {
+    "slot": "amap",
+    "aliases": [
+      "yandex_navi",
+      "ru_yandex_traffic",
+      "yandex_maps",
+      "ru_yandex_yandexmaps",
+      "googlemaps",
+      "com_google_android_apps_maps"
+    ],
+    "components": [
+      "com.google.android.apps.maps/com.google.android.maps.MapsActivity",
+      "com.google.android.apps.maps/com.google.android.apps.maps.MainActivity",
+      "ru.yandex.yandexmaps/ru.yandex.yandexmaps.app.MainActivity"
+    ]
+  },
+  {
+    "slot": "magicstudio",
+    "aliases": [
+      "com_openai_chatgpt_mainactivity",
+      "com_openai_chatgpt"
+    ],
+    "components": [
+      "com.openai.chatgpt/com.openai.chatgpt.MainActivity"
+    ]
+  },
+  {
+    "slot": "voice_assist",
+    "aliases": [
+      "com_google_android_apps_bard_shellapp_bardentrypointactivity",
+      "com_google_android_apps_googleassistant_assistantactivity"
+    ],
+    "components": [
+      "com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity",
+      "com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity"
+    ]
+  },
+  {
+    "slot": "game_center",
+    "aliases": [
+      "com_tencent_ig",
+      "com_robtopx_geometryjump",
+      "brawlstars",
+      "com_supercell_brawlstars",
+      "playgames",
+      "playgame",
+      "com_google_android_gms_games_ui_destination_main_mainactivity"
+    ],
+    "components": [
+      "com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity",
+      "com.supercell.brawlstars/com.supercell.brawlstars.GameApp"
+    ]
+  },
+  {
+    "slot": "game_space",
+    "aliases": [
+      "gamespace",
+      "com_transsion_gamespace_activity_gamespaceactivity"
+    ],
+    "components": [
+      "com.transsion.gamespace/com.transsion.gamespace.activity.GameSpaceActivity"
+    ]
+  },
+  {
+    "slot": "quick_game",
+    "aliases": [
+      "com_dts_freefireth_ffmainactivity"
+    ],
+    "components": [
+      "com.dts.freefireth/com.dts.freefireth.FFMainActivity"
+    ]
+  },
+  {
+    "slot": "taobao_idlefish",
+    "aliases": [
+      "com_pinterest_activity_pinterestactivity",
+      "com_pinterest"
+    ],
+    "components": [
+      "com.pinterest/com.pinterest.activity.PinterestActivity"
+    ]
+  },
+  {
+    "slot": "taobao",
+    "aliases": [
+      "lazada"
+    ],
+    "components": [
+      "com.lazada.android/com.lazada.android.MainActivity"
+    ]
+  },
+  {
+    "slot": "pinduoduo",
+    "aliases": [
+      "wb",
+      "wildberries",
+      "com_wildberries_ru",
+      "com_shopee_app_ui_home_homeactivity_."
+    ],
+    "components": [
+      "com.shopee.app/com.shopee.app.ui.home.HomeActivity",
+      "com.wildberries.ru/com.wildberries.ru.MainActivity"
+    ]
+  },
+  {
+    "slot": "alipay",
+    "aliases": [
+      "id_dana_onboarding_splash_danasplashactivity"
+    ],
+    "components": [
+      "id.dana/id.dana.onboarding.splash.DanaSplashActivity"
+    ]
+  },
+  {
+    "slot": "jingdong",
+    "aliases": [
+      "ozon",
+      "ru_ozon_app_android",
+      "com_bca_mobile_mainactivity"
+    ],
+    "components": [
+      "com.bca/com.bca.mobile.MainActivity",
+      "ru.ozon.app.android/ru.ozon.app.android.ui.SplashActivity",
+      "ru.ozon.app.android/ru.ozon.app.android.MainActivity"
+    ]
+  },
+  {
+    "slot": "meituan",
+    "aliases": [
+      "com_gojek_gopay_mainactivity"
+    ],
+    "components": [
+      "com.gojek.app/com.gojek.gopay.MainActivity"
+    ]
+  },
+  {
+    "slot": "zen_mode",
+    "aliases": [
+      "com_strava_splashactivity",
+      "com_xiaomi_fitness_login_splashactivity",
+      "xfkj_fitpro_activity_splashactivity"
+    ],
+    "components": [
+      "com.strava/com.strava.SplashActivity",
+      "com.xiaomi.fitness/com.xiaomi.fitness.login.SplashActivity"
+    ]
+  },
+  {
+    "slot": "coloros_translate",
+    "aliases": [
+      "com_google_android_apps_translate",
+      "yandex_translate",
+      "ru_yandex_translate",
+      "com_google_android_apps_translate_translateactivity"
+    ],
+    "components": [
+      "com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity",
+      "ru.yandex.translate/ru.yandex.translate.ui.SplashActivity"
+    ]
+  },
+  {
+    "slot": "bookstore",
+    "aliases": [
+      "com_microsoft_office_apphost_launchactivity"
+    ],
+    "components": [
+      "com.microsoft.office.officehubrow/com.microsoft.office.apphost.LaunchActivity"
+    ]
+  },
+  {
+    "slot": "digital_wellbeing_family_care",
+    "aliases": [
+      "com_google_android_apps_wellbeing_settings_launcheractivity"
+    ],
+    "components": [
+      "com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.LauncherActivity"
+    ]
+  },
+  {
+    "slot": "study_center",
+    "aliases": [
+      "com_google_android_libraries_inputmethod_launcher_launcheractivity"
+    ],
+    "components": [
+      "com.google.android.inputmethod.latin/com.google.android.libraries.inputmethod.launcher.LauncherActivity"
+    ]
+  },
+  {
+    "slot": "find_my_phone",
+    "aliases": [
+      "moe_shizuku_manager_mainactivity"
+    ],
+    "components": [
+      "moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity"
+    ]
+  },
+  {
+    "slot": "oneplus_vip",
+    "aliases": [
+      "ru_vk_store",
+      "rustore",
+      "vk_store",
+      "com_linkedin_android_authenticator_launchactivitydefault"
+    ],
+    "components": [
+      "ru.vk.store/ru.vk.store.presentation.main.MainActivity",
+      "com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault"
+    ]
+  },
+  {
+    "slot": "oppo",
+    "aliases": [
+      "carlcare"
+    ],
+    "components": [
+      "com.carlcare/com.carlcare.MainActivity"
+    ]
+  },
+  {
+    "slot": "oneplus_bbs",
+    "aliases": [
+      "com_transsion_wezone_ui_splash_splashactivity"
+    ],
+    "components": [
+      "com.transsion.wezone/com.transsion.wezone.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "slot": "health",
+    "aliases": [
+      "com_transsion_healthlife_view_welcomeactivity"
+    ],
+    "components": [
+      "com.transsion.healthlife/com.transsion.healthlife.view.WelcomeActivity"
+    ]
+  },
+  {
+    "slot": "scanner",
+    "aliases": [
+      "com_transsion_scanningrecharger_view_activity_textrecognized_textrecognizedactivity"
+    ],
+    "components": [
+      "com.transsion.scanningrecharger/com.transsion.scanningrecharger.view.activity.textrecognized.TextRecognizedActivity"
+    ]
+  },
+  {
+    "slot": "smart_home",
+    "aliases": [
+      "com_canva_app_editor_splash_splashactivity"
+    ],
+    "components": [
+      "com.canva.editor/com.canva.app.editor.splash.SplashActivity"
+    ]
+  },
+  {
+    "slot": "clone_phone",
+    "aliases": [
+      "com_socialin_android_photo_picsinphoto_mainpageractivity"
+    ],
+    "components": [
+      "com.socialin.android.photo/com.socialin.android.photo.picsinphoto.MainPagerActivity"
+    ]
+  },
+  {
+    "slot": "bug_report",
+    "aliases": [
+      "com_github_android_main_mainactivity"
+    ],
+    "components": [
+      "com.github.android/com.github.android.main.MainActivity"
+    ]
+  },
+  {
+    "slot": "ir_remote",
+    "aliases": [
+      "com_inoty_ioscenter_status_controller_activity_startappactivity"
+    ],
+    "components": [
+      "com.inoty.ioscenter/com.inoty.ioscenter.status_controller.activity.StartAppActivity"
+    ]
+  },
+  {
+    "slot": "ic_atom",
+    "aliases": [
+      "com_epicgames_ue4_splashactivity"
+    ],
+    "components": [
+      "com.epicgames.portal/com.epicgames.ue4.SplashActivity"
+    ]
+  },
+  {
+    "slot": "ic_action",
+    "aliases": [
+      "com_roblox_client_startup_activitysplash"
+    ],
+    "components": [
+      "com.roblox.client/com.roblox.client.startup.ActivitySplash"
+    ]
+  },
+  {
+    "slot": "ic_adw",
+    "aliases": [
+      "com_moba_unityplugin_mobagamemainactivitywithextractor"
+    ],
+    "components": [
+      "com.moba.unityplugin/com.moba.unityplugin.MobaGameMainActivityWithExtractor"
+    ]
+  },
+  {
+    "slot": "ic_adw_ex",
+    "aliases": [
+      "org_citra_emu_ui_mainactivity"
+    ],
+    "components": [
+      "org.citra.emu/org.citra.emu.ui.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_apex",
+    "aliases": [
+      "xyz_aethersx2_android_mainactivity"
+    ],
+    "components": [
+      "xyz.aethersx2.android/xyz.aethersx2.android.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_aviate",
+    "aliases": [
+      "org_vita3k_emulator_emulator"
+    ],
+    "components": [
+      "org.vita3k.emulator/org.vita3k.emulator.Emulator"
+    ]
+  },
+  {
+    "slot": "ic_go",
+    "aliases": [
+      "com_xmcy_hykb_app_ui_splash_splashactivity"
+    ],
+    "components": [
+      "com.xmcy.hykb/com.xmcy.hykb.app.ui.splash.SplashActivity"
+    ]
+  },
+  {
+    "slot": "ic_google_now",
+    "aliases": [
+      "cn_gavinliu_snapmod_mainactivity"
+    ],
+    "components": [
+      "cn.gavinliu.snapmod/cn.gavinliu.snapmod.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_holo",
+    "aliases": [
+      "com_shinycore_picsaypro_main"
+    ],
+    "components": [
+      "com.shinycore.picsaypro/com.shinycore.picsaypro.main"
+    ]
+  },
+  {
+    "slot": "ic_holo_ics",
+    "aliases": [
+      "com_afmobi_palmplay_startactivity"
+    ],
+    "components": [
+      "com.afmobi.palmplay/com.afmobi.palmplay.StartActivity"
+    ]
+  },
+  {
+    "slot": "ic_kk",
+    "aliases": [
+      "com_along_dockwalls_activity_mainactivity"
+    ],
+    "components": [
+      "com.along.dockwalls/com.along.dockwalls.activity.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_l",
+    "aliases": [
+      "com_bryancandi_android_uituner_mainactivity"
+    ],
+    "components": [
+      "com.bryancandi.android.uituner/com.bryancandi.android.uituner.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_lawnchair",
+    "aliases": [
+      "com_cyin_himgr_ads_splashactivity"
+    ],
+    "components": [
+      "com.cyin.himgr/com.cyin.himgr.ads.SplashActivity"
+    ]
+  },
+  {
+    "slot": "ic_lg_home",
+    "aliases": [
+      "com_duygiangdg_magiceraser_activities_mainactivity"
+    ],
+    "components": [
+      "com.duygiangdg.magiceraser/com.duygiangdg.magiceraser.activities.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_lineageos_theme_engine",
+    "aliases": [
+      "com_dv_get_main"
+    ],
+    "components": [
+      "com.dv.get/com.dv.get.Main"
+    ]
+  },
+  {
+    "slot": "ic_lucid",
+    "aliases": [
+      "com_handycloset_android_eraser_mainactivity"
+    ],
+    "components": [
+      "com.handycloset.android.eraser/com.handycloset.android.eraser.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_mini",
+    "aliases": [
+      "com_htetz_zfontcompose_mainactivity",
+      "com_htetznaing_zfont4_mainactivity"
+    ],
+    "components": [
+      "com.htetz.zfontcompose/com.htetz.zfontcompose.MainActivity",
+      "com.htetznaing.zfont4/com.htetznaing.zfont4.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_moto",
+    "aliases": [
+      "com_infinix_xshare_mainactivity"
+    ],
+    "components": [
+      "com.infinix.xshare/com.infinix.xshare.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_na_launcher",
+    "aliases": [
+      "com_kimcy929_screenrecorder_activity_mainactivity"
+    ],
+    "components": [
+      "com.kimcy929.screenrecorder/com.kimcy929.screenrecorder.activity.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_next",
+    "aliases": [
+      "com_kinemaster_app_screen_splash_splashactivity"
+    ],
+    "components": [
+      "com.kinemaster.app/com.kinemaster.app.screen.splash.SplashActivity"
+    ]
+  },
+  {
+    "slot": "ic_niagara",
+    "aliases": [
+      "com_meitu_wink_page_main_mainactivity"
+    ],
+    "components": [
+      "com.meitu.wink/com.meitu.wink.page.main.MainActivity"
+    ]
+  },
+  {
+    "slot": "ic_nova",
+    "aliases": [
+      "com_myxlultimate_app_ui_view_splashactivity"
+    ],
+    "components": [
+      "com.myxlultimate.app/com.myxlultimate.app.ui.view.SplashActivity"
+    ]
+  },
+  {
+    "slot": "ic_oneplus",
+    "aliases": [
+      "maksim_kolosov_roundedcornersphoto_activities_mainver2activity"
+    ],
+    "components": [
+      "maksim.kolosov.roundedcornersphoto/maksim.kolosov.roundedcornersphoto.activities.MainVer2Activity"
+    ]
+  },
+  {
+    "slot": "ic_pixel",
+    "aliases": [
+      "org_kustom_app_onboardingactivity"
+    ],
+    "components": [
+      "org.kustom.app/org.kustom.app.OnBoardingActivity"
+    ]
+  },
+  {
+    "slot": "ic_posidon",
+    "aliases": [
+      "org_kustom_widget_picker_widgetpicker"
+    ],
+    "components": [
+      "org.kustom.widget/org.kustom.widget.picker.WidgetPicker"
+    ]
+  },
+  {
+    "slot": "ic_s",
+    "aliases": [
+      "rk_android_app_shortcutmaker_commonmethods_splashscreenactivity"
+    ],
+    "components": [
+      "rk.android.app.shortcutmaker/rk.android.app.shortcutmaker.CommonMethods.SplashScreenActivity"
+    ]
+  },
+  {
+    "slot": "moto",
+    "aliases": [
+      "idm_internet_download_manager_mainactivity"
+    ],
+    "components": [
+      "idm.internet.download.manager/idm.internet.download.manager.MainActivity"
+    ]
+  }
+]

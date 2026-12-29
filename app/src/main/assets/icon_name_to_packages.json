@@ -1,0 +1,1083 @@
+{
+  "phone": [
+    "com.google.android.dialer",
+    "com.android.contacts",
+    "com.android.phone",
+    "com.motorola.blur",
+    "com.android.dialer"
+  ],
+  "com_android_dialer_contactmainactivity": [
+    "com.android.contacts",
+    "com.android.phone",
+    "com.google.android.dialer",
+    "com.motorola.blur",
+    "com.android.dialer"
+  ],
+  "com_android_dialer": [
+    "com.android.contacts",
+    "com.android.phone",
+    "com.google.android.dialer",
+    "com.motorola.blur",
+    "com.android.dialer"
+  ],
+  "com_google_android_dialer": [
+    "com.android.contacts",
+    "com.android.phone",
+    "com.google.android.dialer",
+    "com.motorola.blur",
+    "com.android.dialer"
+  ],
+  "com_android_phone": [
+    "com.android.contacts",
+    "com.android.phone",
+    "com.google.android.dialer",
+    "com.motorola.blur",
+    "com.android.dialer"
+  ],
+  "contacts": [
+    "com.google.android.contacts",
+    "com.android.contacts",
+    "com.yulong.android.contacts",
+    "cn.nubia.contacts",
+    "com.lenovo.ideafriend"
+  ],
+  "com_android_contacts": [
+    "com.android.contacts",
+    "com.google.android.contacts",
+    "com.yulong.android.contacts",
+    "cn.nubia.contacts",
+    "com.lenovo.ideafriend"
+  ],
+  "com_google_android_contacts": [
+    "com.android.contacts",
+    "com.google.android.contacts",
+    "com.yulong.android.contacts",
+    "cn.nubia.contacts",
+    "com.lenovo.ideafriend"
+  ],
+  "camera": [
+    "com.google.android.GoogleCamera",
+    "com.android.camera",
+    "com.android.camera2",
+    "com.android.gallery3d",
+    "com.htc.camera"
+  ],
+  "com_android_camera": [
+    "com.android.camera",
+    "com.android.camera2",
+    "com.android.gallery3d",
+    "com.htc.camera",
+    "com.motorola.camera"
+  ],
+  "com_google_android_googlecamera": [
+    "com.android.camera",
+    "com.android.camera2",
+    "com.android.gallery3d",
+    "com.htc.camera",
+    "com.motorola.camera"
+  ],
+  "calculator": [
+    "com.google.android.calculator",
+    "com.miui.calculator",
+    "com.android.calculator2",
+    "com.android2.calculator3",
+    "com.htc.calculator"
+  ],
+  "com_android_calculator2": [
+    "com.miui.calculator",
+    "com.google.android.calculator",
+    "com.android.calculator2",
+    "com.android2.calculator3",
+    "com.htc.calculator"
+  ],
+  "com_google_android_calculator": [
+    "com.miui.calculator",
+    "com.google.android.calculator",
+    "com.android.calculator2",
+    "com.android2.calculator3",
+    "com.htc.calculator"
+  ],
+  "calendar": [
+    "com.google.android.calendar",
+    "com.android.calendar",
+    "am.sunrise.android.calendar",
+    "com.oneplus.calendar",
+    "com.htc.calendar"
+  ],
+  "com_android_calendar_allinoneactivity": [
+    "com.android.calendar",
+    "com.google.android.calendar",
+    "am.sunrise.android.calendar",
+    "com.oneplus.calendar",
+    "com.htc.calendar"
+  ],
+  "com_android_calendar": [
+    "com.android.calendar",
+    "com.google.android.calendar",
+    "am.sunrise.android.calendar",
+    "com.oneplus.calendar",
+    "com.htc.calendar"
+  ],
+  "com_google_android_calendar": [
+    "com.android.calendar",
+    "com.google.android.calendar",
+    "am.sunrise.android.calendar",
+    "com.oneplus.calendar",
+    "com.htc.calendar"
+  ],
+  "clock": [
+    "com.google.android.deskclock",
+    "com.android.deskclock",
+    "com.motorola.blur",
+    "com.htc.android.worldclock",
+    "com.android.alarmclock"
+  ],
+  "com_android_deskclock": [
+    "com.android.deskclock",
+    "com.motorola.blur",
+    "com.google.android.deskclock",
+    "com.htc.android.worldclock",
+    "com.android.alarmclock"
+  ],
+  "com_google_android_deskclock": [
+    "com.android.deskclock",
+    "com.motorola.blur",
+    "com.google.android.deskclock",
+    "com.htc.android.worldclock",
+    "com.android.alarmclock"
+  ],
+  "settings": [
+    "com.android.settings"
+  ],
+  "com_android_settings": [
+    "com.android.settings"
+  ],
+  "gmail": [
+    "com.google.android.gm",
+    "com.android.email",
+    "com.google.android.email",
+    "com.htc.android.mail",
+    "com.motorola.blur.email"
+  ],
+  "email": [
+    "com.android.email",
+    "com.google.android.email",
+    "com.htc.android.mail",
+    "com.motorola.blur.email",
+    "com.motorola.motoemail"
+  ],
+  "com_google_android_gm": [
+    "com.android.email",
+    "com.google.android.email",
+    "com.htc.android.mail",
+    "com.motorola.blur.email",
+    "com.motorola.motoemail"
+  ],
+  "notes": [
+    "com.google.android.keep",
+    "com.miui.notes",
+    "com.oneplus.note",
+    "com.nearme.note",
+    "com.samsung.android.app.notes"
+  ],
+  "com_google_android_keep": [
+    "com.miui.notes",
+    "com.oneplus.note",
+    "com.nearme.note",
+    "com.samsung.android.app.notes",
+    "com.coloros.note"
+  ],
+  "recorder": [
+    "com.android.soundrecorder",
+    "com.sonymobile.androidapp.audiorecorder",
+    "com.oneplus.soundrecorder",
+    "org.lineageos.recorder",
+    "com.evenwell.voicenote"
+  ],
+  "com_android_soundrecorder": [
+    "com.android.soundrecorder",
+    "com.sonymobile.androidapp.audiorecorder",
+    "com.oneplus.soundrecorder",
+    "org.lineageos.recorder",
+    "com.evenwell.voicenote"
+  ],
+  "com_google_android_apps_recorder": [
+    "com.android.soundrecorder",
+    "com.sonymobile.androidapp.audiorecorder",
+    "com.oneplus.soundrecorder",
+    "org.lineageos.recorder",
+    "com.evenwell.voicenote"
+  ],
+  "compass": [
+    "com.miui.compass",
+    "com.coloros.compass",
+    "com.huawei.compass",
+    "com.coloros.compass2",
+    "com.vivo.compass"
+  ],
+  "com_transsion_compass_compassactivity": [
+    "com.miui.compass",
+    "com.coloros.compass",
+    "com.huawei.compass",
+    "com.coloros.compass2",
+    "com.vivo.compass"
+  ],
+  "simtoolkit": [
+    "com.android.stk",
+    "com.android.stk2"
+  ],
+  "playstore": [
+    "com.android.vending",
+    "com.xiaomi.market",
+    "com.oneplus.market",
+    "com.heytap.market",
+    "com.sec.android.app.samsungapps"
+  ],
+  "com_android_vending": [
+    "com.xiaomi.market",
+    "com.oneplus.market",
+    "com.heytap.market",
+    "com.sec.android.app.samsungapps",
+    "com.smartisanos.appstore"
+  ],
+  "theme": [
+    "com.android.thememanager",
+    "com.nearme.themespace",
+    "ru.deishelon.lab.thememanager",
+    "com.huawei.android.thememanager",
+    "com.samsung.android.themestore"
+  ],
+  "phonemanager": [
+    "com.oplus.safecenter",
+    "com.transsion.phonemanager"
+  ],
+  "com_transsion_batterylab_icon_mainactivity": [
+    "com.miui.securitycenter",
+    "com.oneplus.security",
+    "com.coloros.safecenter",
+    "com.huawei.systemmanager",
+    "com.android.spare_parts"
+  ],
+  "com_rlk_weathers_ui_main_mainactivity": [
+    "com.miui.weather2",
+    "com.sonymobile.xperiaweather",
+    "net.oneplus.weather",
+    "com.coloros.weather",
+    "com.sec.android.daemonapp"
+  ],
+  "chrome": [
+    "com.android.chrome",
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser"
+  ],
+  "com_chrome_beta": [
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser",
+    "com.sec.android.app.sbrowser"
+  ],
+  "chrome_beta": [
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser",
+    "com.sec.android.app.sbrowser"
+  ],
+  "com_android_browser": [
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser",
+    "com.sec.android.app.sbrowser"
+  ],
+  "com_google_android_browser": [
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser",
+    "com.sec.android.app.sbrowser"
+  ],
+  "com_android_chrome": [
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser",
+    "com.sec.android.app.sbrowser"
+  ],
+  "com_sec_android_app_sbrowser": [
+    "com.android.browser",
+    "com.google.android.browser",
+    "org.cyanogenmod.gello.browser",
+    "com.vivo.browser",
+    "com.sec.android.app.sbrowser"
+  ],
+  "googlesearch": [
+    "com.google.android.googlequicksearchbox"
+  ],
+  "google": [
+    "com.google.android.googlequicksearchbox"
+  ],
+  "com_google_android_googlequicksearchbox": [
+    "com.google.android.googlequicksearchbox"
+  ],
+  "com_google_android_googlequicksearchbox_googleappimplicitmaininfogatewayinternal": [
+    "com.google.android.googlequicksearchbox"
+  ],
+  "com_talpa_hibrowser_framework_ui_histartactivity": [
+    "com.heytap.reader",
+    "com.oppo.reader",
+    "com.huawei.hwireader",
+    "com.talpa.hibrowser"
+  ],
+  "org_telegram_messenger_defaulticon": [
+    "com.finshell.wallet",
+    "com.mipay.wallet",
+    "com.samsung.android.spay",
+    "com.smartisanos.wallet",
+    "com.meizu.mznfcpay"
+  ],
+  "com_exteragram_messenger_defaulticon": [
+    "com.finshell.wallet",
+    "com.mipay.wallet",
+    "com.samsung.android.spay",
+    "com.smartisanos.wallet",
+    "com.meizu.mznfcpay"
+  ],
+  "org_telegram_messenger": [
+    "com.finshell.wallet",
+    "com.mipay.wallet",
+    "com.samsung.android.spay",
+    "com.smartisanos.wallet",
+    "com.meizu.mznfcpay"
+  ],
+  "app_nimarkogram_messenger": [
+    "com.finshell.wallet",
+    "com.mipay.wallet",
+    "com.samsung.android.spay",
+    "com.smartisanos.wallet",
+    "com.meizu.mznfcpay"
+  ],
+  "whatsapp": [
+    "com.whatsapp",
+    "com.android.mms",
+    "com.mms.ics.ext",
+    "com.htc.sense.mms",
+    "com.zui.mms",
+    "com.whatsapp.w4b"
+  ],
+  "com_whatsapp": [
+    "com.android.mms",
+    "com.mms.ics.ext",
+    "com.htc.sense.mms",
+    "com.zui.mms",
+    "com.sonyericsson.conversations"
+  ],
+  "com_whatsapp_w4b": [
+    "com.android.mms",
+    "com.mms.ics.ext",
+    "com.htc.sense.mms",
+    "com.zui.mms",
+    "com.sonyericsson.conversations"
+  ],
+  "com_google_android_apps_messaging_ui_conversationlistactivity": [
+    "com.android.messaging",
+    "com.samsung.android.messaging",
+    "com.google.android.apps.messaging",
+    "com.oneplus.card"
+  ],
+  "com_asp_msgapp_activities_splashactivity": [
+    "com.android.messaging",
+    "com.samsung.android.messaging",
+    "com.google.android.apps.messaging",
+    "com.oneplus.card"
+  ],
+  "com_android_mms": [
+    "com.android.messaging",
+    "com.samsung.android.messaging",
+    "com.google.android.apps.messaging",
+    "com.oneplus.card"
+  ],
+  "com_android_messaging": [
+    "com.android.messaging",
+    "com.samsung.android.messaging",
+    "com.google.android.apps.messaging",
+    "com.oneplus.card"
+  ],
+  "com_google_android_apps_messaging": [
+    "com.android.messaging",
+    "com.samsung.android.messaging",
+    "com.google.android.apps.messaging",
+    "com.oneplus.card"
+  ],
+  "messenger": [
+    "com.facebook.orca",
+    "com.coloros.familyguard"
+  ],
+  "com_facebook_orca_auth_startscreenactivity": [
+    "com.coloros.familyguard",
+    "com.facebook.orca"
+  ],
+  "com_facebook_orca": [
+    "com.coloros.familyguard",
+    "com.facebook.orca"
+  ],
+  "facebook": [
+    "com.facebook.katana",
+    "com.teamtalk.im",
+    "com.facebook.lite"
+  ],
+  "com_facebook_lite_mainactivity": [
+    "com.teamtalk.im",
+    "com.facebook.katana",
+    "com.facebook.lite"
+  ],
+  "com_facebook_katana_loginactivity": [
+    "com.teamtalk.im",
+    "com.facebook.katana",
+    "com.facebook.lite"
+  ],
+  "com_facebook_katana": [
+    "com.teamtalk.im",
+    "com.facebook.katana",
+    "com.facebook.lite"
+  ],
+  "com_facebook_lite": [
+    "com.teamtalk.im",
+    "com.facebook.katana",
+    "com.facebook.lite"
+  ],
+  "instagram": [
+    "com.instagram.android",
+    "com.xingin.xhs"
+  ],
+  "com_instagram_android": [
+    "com.xingin.xhs",
+    "com.instagram.android"
+  ],
+  "twitter": [
+    "com.sina.weibo",
+    "com.twitter.android"
+  ],
+  "x": [
+    "com.sina.weibo",
+    "com.twitter.android"
+  ],
+  "com_twitter_android_startactivity": [
+    "com.sina.weibo",
+    "com.twitter.android"
+  ],
+  "com_twitter_android": [
+    "com.sina.weibo",
+    "com.twitter.android"
+  ],
+  "wechat": [
+    "com.tencent.mm"
+  ],
+  "com_tencent_mm_ui_launcherui": [
+    "com.tencent.mm"
+  ],
+  "com_tencent_mm": [
+    "com.tencent.mm"
+  ],
+  "com_discord_main_maindefault": [
+    "com.tencent.mobileqq",
+    "com.discord"
+  ],
+  "com_discord": [
+    "com.tencent.mobileqq",
+    "com.discord"
+  ],
+  "youtube": [
+    "com.google.android.youtube",
+    "app.revanced.android.youtube",
+    "app.revanced.android.youtube.revanced_original_1"
+  ],
+  "com_google_android_youtube": [
+    "com.miui.video",
+    "com.sonyericsson.video",
+    "com.huawei.hwvplayer.youku",
+    "com.heytap.yoli",
+    "com.smartisanos.videoplayerproject"
+  ],
+  "com_google_android_apps_youtube_creator_main_mainactivity": [
+    "com.oplus.beaconlink",
+    "com.google.android.apps.youtube.creator"
+  ],
+  "ytmusic": [
+    "com.miui.player",
+    "com.cyanogenmod.eleven",
+    "com.android.music",
+    "com.htc.music",
+    "com.meizu.media.music"
+  ],
+  "com_google_android_apps_youtube_music_activities_musicactivity": [
+    "com.miui.player",
+    "com.cyanogenmod.eleven",
+    "com.android.music",
+    "com.htc.music",
+    "com.meizu.media.music"
+  ],
+  "com_google_android_apps_youtube_music": [
+    "com.miui.player",
+    "com.cyanogenmod.eleven",
+    "com.android.music",
+    "com.htc.music",
+    "com.meizu.media.music"
+  ],
+  "com_spotify_music_mainactivity": [
+    "com.coloros.musiclink",
+    "com.spotify.music"
+  ],
+  "com_spotify_music": [
+    "com.coloros.musiclink",
+    "com.spotify.music"
+  ],
+  "com_ss_android_ugc_aweme_splash_splashactivity": [
+    "com.ss.android.article.news",
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill",
+    "com.ss.android.ugc.aweme"
+  ],
+  "com_ss_android_ugc_trill": [
+    "com.ss.android.article.news",
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill",
+    "com.ss.android.ugc.aweme"
+  ],
+  "com_zhiliaoapp_musically": [
+    "com.ss.android.article.news",
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill",
+    "com.ss.android.ugc.aweme"
+  ],
+  "com_ss_android_ugc_aweme": [
+    "com.ss.android.article.news",
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill",
+    "com.ss.android.ugc.aweme"
+  ],
+  "com_vega_main_mainactivity": [
+    "com.market.heydemo",
+    "com.lemon.lvoverseas"
+  ],
+  "com_lemon_lvoverseas": [
+    "com.market.heydemo",
+    "com.lemon.lvoverseas"
+  ],
+  "tv_danmaku_bili_mainactivityv2": [
+    "tv.danmaku.bili",
+    "tv.danmaku.bibi",
+    "tv.danmaku.bilj",
+    "tv.danmaku.bilu"
+  ],
+  "tv_danmaku_bili": [
+    "tv.danmaku.bili",
+    "tv.danmaku.bibi",
+    "tv.danmaku.bilj",
+    "tv.danmaku.bilu"
+  ],
+  "com_funbase_xradio_home_activity_mainactivity": [
+    "com.lenovo.fm",
+    "com.android.fmradio",
+    "com.miui.fm",
+    "com.sec.android.app.fm",
+    "com.vivo.FMRadio"
+  ],
+  "googlephotos": [
+    "com.heytap.cloud",
+    "com.huawei.hidisk",
+    "com.bbk.cloud",
+    "com.lenovo.leos.cloud.sync",
+    "com.google.android.apps.photos"
+  ],
+  "com_google_android_apps_photos_home_homeactivity": [
+    "com.heytap.cloud",
+    "com.huawei.hidisk",
+    "com.bbk.cloud",
+    "com.lenovo.leos.cloud.sync",
+    "com.google.android.apps.photos"
+  ],
+  "com_google_android_apps_photos": [
+    "com.heytap.cloud",
+    "com.huawei.hidisk",
+    "com.bbk.cloud",
+    "com.lenovo.leos.cloud.sync",
+    "com.google.android.apps.photos"
+  ],
+  "gallery": [
+    "com.google.android.apps.photos",
+    "com.miui.gallery",
+    "com.sec.android.gallery3d",
+    "com.android.gallery",
+    "com.google.android.gallery3d"
+  ],
+  "com_gallery20_homeactivity": [
+    "com.miui.gallery",
+    "com.sec.android.gallery3d",
+    "com.android.gallery",
+    "com.google.android.gallery3d",
+    "com.android.gallery3d"
+  ],
+  "gallery_foto_gallery_album_pages_launcheractivity": [
+    "com.miui.gallery",
+    "com.sec.android.gallery3d",
+    "com.android.gallery",
+    "com.google.android.gallery3d",
+    "com.android.gallery3d"
+  ],
+  "com_android_gallery": [
+    "com.miui.gallery",
+    "com.sec.android.gallery3d",
+    "com.android.gallery",
+    "com.google.android.gallery3d",
+    "com.android.gallery3d"
+  ],
+  "com_android_gallery3d": [
+    "com.miui.gallery",
+    "com.sec.android.gallery3d",
+    "com.android.gallery",
+    "com.google.android.gallery3d",
+    "com.android.gallery3d"
+  ],
+  "com_miui_gallery": [
+    "com.miui.gallery",
+    "com.sec.android.gallery3d",
+    "com.android.gallery",
+    "com.google.android.gallery3d",
+    "com.android.gallery3d"
+  ],
+  "googledrive": [
+    "com.google.android.apps.docs",
+    "com.google.android.apps.docs.editors.docs"
+  ],
+  "com_dubox_drive_ui_logo0launcheractivity": [
+    "com.google.android.apps.docs",
+    "com.google.android.apps.docs.editors.docs"
+  ],
+  "com_google_android_apps_docs": [
+    "com.google.android.apps.docs",
+    "com.google.android.apps.docs.editors.docs"
+  ],
+  "com_google_android_apps_nbu_files_home_homeactivity": [
+    "andes.oplus.documentsreader",
+    "com.google.android.apps.nbu.files"
+  ],
+  "com_google_android_apps_nbu_files": [
+    "andes.oplus.documentsreader",
+    "com.google.android.apps.nbu.files"
+  ],
+  "com_transsion_filemanagerx_ui_main_mainactivity": [
+    "com.android.fileexplorer",
+    "com.oneplus.filemanager",
+    "com.huawei.hidisk",
+    "com.huawei.filemanager",
+    "com.nbc.filemanager"
+  ],
+  "bin_mt_plus_mainlighticon": [
+    "com.oplus.aimemory",
+    "bin.mt.plus"
+  ],
+  "ru_zdevs_zarchiver_zarchiver": [
+    "com.coloros.shortcuts",
+    "ru.zdevs.zarchiver"
+  ],
+  "ru_zdevs_zarchiver": [
+    "com.coloros.shortcuts",
+    "ru.zdevs.zarchiver"
+  ],
+  "googlemaps": [
+    "com.autonavi.minimap",
+    "com.google.android.apps.maps"
+  ],
+  "com_google_android_apps_maps": [
+    "com.autonavi.minimap",
+    "com.google.android.apps.maps"
+  ],
+  "com_openai_chatgpt_mainactivity": [
+    "com.oplus.ai.magicstudio",
+    "com.openai.chatgpt"
+  ],
+  "com_openai_chatgpt": [
+    "com.oplus.ai.magicstudio",
+    "com.openai.chatgpt"
+  ],
+  "com_google_android_apps_bard_shellapp_bardentrypointactivity": [
+    "com.huawei.vassistant",
+    "com.miui.voiceassist",
+    "com.heytap.speechassist",
+    "com.coloros.speechassist",
+    "com.samsung.android.app.spage"
+  ],
+  "com_google_android_apps_googleassistant_assistantactivity": [
+    "com.huawei.vassistant",
+    "com.miui.voiceassist",
+    "com.heytap.speechassist",
+    "com.coloros.speechassist",
+    "com.samsung.android.app.spage"
+  ],
+  "playgames": [
+    "com.xiaomi.gamecenter",
+    "com.nearme.gamecenter",
+    "com.oneplus.gamespace",
+    "com.samsung.android.game.gamehome",
+    "com.huawei.gamebox"
+  ],
+  "playgame": [
+    "com.xiaomi.gamecenter",
+    "com.nearme.gamecenter",
+    "com.oneplus.gamespace",
+    "com.samsung.android.game.gamehome",
+    "com.huawei.gamebox"
+  ],
+  "com_google_android_gms_games_ui_destination_main_mainactivity": [
+    "com.xiaomi.gamecenter",
+    "com.nearme.gamecenter",
+    "com.oneplus.gamespace",
+    "com.samsung.android.game.gamehome",
+    "com.huawei.gamebox"
+  ],
+  "gamespace": [
+    "com.coloros.gamespaceui",
+    "com.coloros.gamespace",
+    "com.oplus.games",
+    "com.transsion.gamespace"
+  ],
+  "com_transsion_gamespace_activity_gamespaceactivity": [
+    "com.coloros.gamespaceui",
+    "com.coloros.gamespace",
+    "com.oplus.games",
+    "com.transsion.gamespace"
+  ],
+  "com_dts_freefireth_ffmainactivity": [
+    "com.nearme.play",
+    "com.oplus.play",
+    "com.dts.freefireth"
+  ],
+  "com_pinterest_activity_pinterestactivity": [
+    "com.taobao.idlefish",
+    "com.pinterest"
+  ],
+  "com_pinterest": [
+    "com.taobao.idlefish",
+    "com.pinterest"
+  ],
+  "lazada": [
+    "com.taobao.taobao",
+    "com.lazada.android"
+  ],
+  "com_shopee_app_ui_home_homeactivity_.": [
+    "com.xunmeng.pinduoduo",
+    "com.shopee.app"
+  ],
+  "id_dana_onboarding_splash_danasplashactivity": [
+    "id.dana"
+  ],
+  "com_bca_mobile_mainactivity": [
+    "com.jingdong.app.mall",
+    "com.bca"
+  ],
+  "com_gojek_gopay_mainactivity": [
+    "com.sankuai.meituan",
+    "com.gojek.app"
+  ],
+  "com_strava_splashactivity": [
+    "com.oneplus.brickmode",
+    "com.strava",
+    "com.xiaomi.fitness"
+  ],
+  "com_xiaomi_fitness_login_splashactivity": [
+    "com.oneplus.brickmode",
+    "com.strava",
+    "com.xiaomi.fitness"
+  ],
+  "xfkj_fitpro_activity_splashactivity": [
+    "com.oneplus.brickmode",
+    "com.strava",
+    "com.xiaomi.fitness"
+  ],
+  "com_google_android_apps_translate_translateactivity": [
+    "com.coloros.translate",
+    "com.google.android.apps.translate"
+  ],
+  "com_microsoft_office_apphost_launchactivity": [
+    "com.oppo.book",
+    "com.heytap.book",
+    "com.qqreader.hisense",
+    "com.huawei.hnreader",
+    "com.qqreader.lenovo"
+  ],
+  "com_google_android_apps_wellbeing_settings_launcheractivity": [
+    "com.coloros.digitalwellbeing",
+    "com.google.android.apps.wellbeing"
+  ],
+  "com_google_android_libraries_inputmethod_launcher_launcheractivity": [
+    "com.oplus.studycenter",
+    "com.google.android.inputmethod.latin"
+  ],
+  "moe_shizuku_manager_mainactivity": [
+    "com.coloros.findphone.client",
+    "com.coloros.findphone.client2",
+    "com.realme.findphone.client2",
+    "com.huawei.android.findmyphone",
+    "moe.shizuku.privileged.api"
+  ],
+  "com_linkedin_android_authenticator_launchactivitydefault": [
+    "com.heytap.vip",
+    "com.oneplus.member",
+    "com.linkedin.android"
+  ],
+  "carlcare": [
+    "com.carlcare"
+  ],
+  "com_transsion_wezone_ui_splash_splashactivity": [
+    "com.oneplus.bbs",
+    "com.transsion.wezone"
+  ],
+  "com_transsion_healthlife_view_welcomeactivity": [
+    "com.sec.android.app.shealth",
+    "com.heytap.health",
+    "com.vivo.health",
+    "com.zui.zhealthy",
+    "com.transsion.healthlife"
+  ],
+  "com_transsion_scanningrecharger_view_activity_textrecognized_textrecognizedactivity": [
+    "com.xiaomi.scanner",
+    "com.miui.barcodescanner",
+    "com.lenovo.motorola.argus.camera",
+    "com.flyme.scanner",
+    "com.coloros.ocrscanner"
+  ],
+  "com_canva_app_editor_splash_splashactivity": [
+    "com.xiaomi.smarthome",
+    "com.heytap.smarthome",
+    "com.meizu.smarthome",
+    "com.canva.editor"
+  ],
+  "com_socialin_android_photo_picsinphoto_mainpageractivity": [
+    "com.coloros.backuprestore",
+    "com.oppo.backuprestore",
+    "com.socialin.android.photo"
+  ],
+  "com_github_android_main_mainactivity": [
+    "com.miui.bugreport",
+    "com.sonymobile.support",
+    "com.oneplus.opbugreport",
+    "com.coloros.logkit",
+    "com.oplus.logkit"
+  ],
+  "com_inoty_ioscenter_status_controller_activity_startappactivity": [
+    "com.oplus.consumerIRApp",
+    "com.inoty.ioscenter"
+  ],
+  "com_epicgames_ue4_splashactivity": [
+    "com.epicgames.portal"
+  ],
+  "com_roblox_client_startup_activitysplash": [
+    "com.roblox.client"
+  ],
+  "com_moba_unityplugin_mobagamemainactivitywithextractor": [
+    "com.moba.unityplugin"
+  ],
+  "org_citra_emu_ui_mainactivity": [
+    "org.citra.emu"
+  ],
+  "xyz_aethersx2_android_mainactivity": [
+    "xyz.aethersx2.android"
+  ],
+  "org_vita3k_emulator_emulator": [
+    "org.vita3k.emulator"
+  ],
+  "com_xmcy_hykb_app_ui_splash_splashactivity": [
+    "com.xmcy.hykb"
+  ],
+  "cn_gavinliu_snapmod_mainactivity": [
+    "cn.gavinliu.snapmod"
+  ],
+  "com_shinycore_picsaypro_main": [
+    "com.shinycore.picsaypro"
+  ],
+  "com_afmobi_palmplay_startactivity": [
+    "com.afmobi.palmplay"
+  ],
+  "com_along_dockwalls_activity_mainactivity": [
+    "com.along.dockwalls"
+  ],
+  "com_bryancandi_android_uituner_mainactivity": [
+    "com.bryancandi.android.uituner"
+  ],
+  "com_cyin_himgr_ads_splashactivity": [
+    "com.cyin.himgr"
+  ],
+  "com_duygiangdg_magiceraser_activities_mainactivity": [
+    "com.duygiangdg.magiceraser"
+  ],
+  "com_dv_get_main": [
+    "com.dv.get"
+  ],
+  "com_handycloset_android_eraser_mainactivity": [
+    "com.handycloset.android.eraser"
+  ],
+  "com_htetz_zfontcompose_mainactivity": [
+    "com.htetz.zfontcompose",
+    "com.htetznaing.zfont4"
+  ],
+  "com_htetznaing_zfont4_mainactivity": [
+    "com.htetz.zfontcompose",
+    "com.htetznaing.zfont4"
+  ],
+  "com_infinix_xshare_mainactivity": [
+    "com.infinix.xshare"
+  ],
+  "com_kimcy929_screenrecorder_activity_mainactivity": [
+    "com.kimcy929.screenrecorder"
+  ],
+  "com_kinemaster_app_screen_splash_splashactivity": [
+    "com.kinemaster.app"
+  ],
+  "com_meitu_wink_page_main_mainactivity": [
+    "com.meitu.wink"
+  ],
+  "com_myxlultimate_app_ui_view_splashactivity": [
+    "com.myxlultimate.app"
+  ],
+  "maksim_kolosov_roundedcornersphoto_activities_mainver2activity": [
+    "maksim.kolosov.roundedcornersphoto"
+  ],
+  "org_kustom_app_onboardingactivity": [
+    "org.kustom.app"
+  ],
+  "org_kustom_widget_picker_widgetpicker": [
+    "org.kustom.widget"
+  ],
+  "rk_android_app_shortcutmaker_commonmethods_splashscreenactivity": [
+    "rk.android.app.shortcutmaker"
+  ],
+  "idm_internet_download_manager_mainactivity": [
+    "idm.internet.download.manager"
+  ],
+  "chrome beta": [
+    "com.chrome.beta"
+  ],
+  "photos": [
+    "com.google.android.apps.photos"
+  ],
+  "dialer": [
+    "com.google.android.dialer"
+  ],
+  "messages": [
+    "com.google.android.apps.messaging"
+  ],
+  "sms": [
+    "com.google.android.apps.messaging"
+  ],
+  "market": [
+    "com.android.vending"
+  ],
+  "play store": [
+    "com.android.vending"
+  ],
+  "maps": [
+    "com.google.android.apps.maps"
+  ],
+  "google maps": [
+    "com.google.android.apps.maps"
+  ],
+  "telegram": [
+    "org.telegram.messenger",
+    "org.telegram.plus",
+    "com.exteragram.messenger"
+  ],
+  "tiktok": [
+    "com.zhiliaoapp.musically",
+    "com.ss.android.ugc.trill"
+  ],
+  "files": [
+    "com.google.android.documentsui"
+  ],
+  "file manager": [
+    "com.google.android.documentsui"
+  ],
+  "drive": [
+    "com.google.android.apps.docs"
+  ],
+  "google drive": [
+    "com.google.android.apps.docs"
+  ],
+  "google photos": [
+    "com.google.android.apps.photos"
+  ],
+  "weather": [
+    "com.miui.weather2"
+  ],
+  "rustore": [
+    "ru.vk.store"
+  ],
+  "vk": [
+    "com.vkontakte.android",
+    "com.vk.android"
+  ],
+  "vkontakte": [
+    "com.vkontakte.android"
+  ],
+  "ozon": [
+    "ru.ozon.app.android"
+  ],
+  "wildberries": [
+    "com.wildberries.ru"
+  ],
+  "wb": [
+    "com.wildberries.ru"
+  ],
+  "yandex_music": [
+    "ru.yandex.music"
+  ],
+  "yandex_maps": [
+    "ru.yandex.yandexmaps"
+  ],
+  "yandex_navi": [
+    "ru.yandex.yandexmaps",
+    "ru.yandex.traffic"
+  ],
+  "yandex_browser": [
+    "com.yandex.browser"
+  ],
+  "yandex_translate": [
+    "ru.yandex.translate"
+  ],
+  "yandex_weather": [
+    "ru.yandex.weatherplugin"
+  ],
+  "sber": [
+    "ru.sberbankmobile"
+  ],
+  "sberbank": [
+    "ru.sberbankmobile"
+  ],
+  "tinkoff": [
+    "com.idamob.tinkoff.android"
+  ],
+  "tbank": [
+    "com.idamob.tinkoff.android"
+  ],
+  "brawlstars": [
+    "com.supercell.brawlstars"
+  ],
+  "zarchiver": [
+    "ru.zdevs.zarchiver"
+  ],
+  "browser": [
+    "com.android.chrome",
+    "com.android.browser",
+    "com.yandex.browser"
+  ],
+  "video": [
+    "com.google.android.youtube",
+    "app.revanced.android.youtube"
+  ],
+  "picsart": [
+    "com.picsart.studio"
+  ]
+}

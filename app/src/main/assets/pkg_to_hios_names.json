@@ -1,0 +1,2889 @@
+{
+  "com.android.chrome": [
+    "Chrome",
+    "Browser",
+    "com_android_chrome",
+    "com_android_chrome_Main",
+    "com_android_chrome_com_google_android_apps_chrome_Main"
+  ],
+  "com.google.android.calculator": [
+    "Calculator",
+    "com_google_android_calculator",
+    "com_google_android_calculator_Calculator",
+    "com_google_android_calculator_com_android_calculator2_Calculator"
+  ],
+  "com.miui.calculator": [
+    "Calculator",
+    "com_miui_calculator",
+    "com_miui_calculator_CalculatorActivity",
+    "com_miui_calculator_com_miui_calculator_cal_CalculatorActivity"
+  ],
+  "com.android.calculator2": [
+    "Calculator",
+    "com_android_calculator2",
+    "com_android_calculator2_CalculatorActivity",
+    "com_android_calculator2_com_android_calculator2_CalculatorActivity",
+    "com_android_calculator2_Calculator-Dark",
+    "com_android_calculator2_com_android_calculator2_Calculator-Dark",
+    "com_android_calculator2_Calculator",
+    "com_android_calculator2_com_android_calculator2_Calculator"
+  ],
+  "com.google.android.GoogleCamera": [
+    "Camera",
+    "com_google_android_GoogleCamera",
+    "com_google_android_GoogleCamera_CameraLauncher",
+    "com_google_android_GoogleCamera_com_android_camera_CameraLauncher"
+  ],
+  "com.android.camera": [
+    "Camera",
+    "com_android_camera",
+    "com_android_camera_Camera",
+    "com_android_camera_com_android_camera_Camera",
+    "com_android_camera_CameraActivity",
+    "com_android_camera_com_android_camera_CameraActivity",
+    "com_android_camera_CameraLauncher",
+    "com_android_camera_com_android_camera_CameraLauncher"
+  ],
+  "com.miui.gallery": [
+    "Gallery",
+    "com_miui_gallery",
+    "com_miui_gallery_HomePageActivity",
+    "com_miui_gallery_com_miui_gallery_activity_HomePageActivity"
+  ],
+  "com.google.android.apps.photos": [
+    "GooglePhotos",
+    "Gallery",
+    "com_google_android_apps_photos",
+    "com_google_android_apps_photos_HomeActivity",
+    "com_google_android_apps_photos_com_google_android_apps_photos_home_HomeActivity",
+    "com_google_android_apps_photos_MainActivity",
+    "com_google_android_apps_photos_com_google_android_apps_photos_MainActivity"
+  ],
+  "com.google.android.dialer": [
+    "Phone",
+    "com_google_android_dialer",
+    "com_google_android_dialer_GoogleDialtactsActivity",
+    "com_google_android_dialer_com_google_android_dialer_extensions_GoogleDialtactsActivity"
+  ],
+  "com.android.dialer": [
+    "Phone",
+    "com_android_dialer",
+    "com_android_dialer_TwelveKeyDialer",
+    "com_android_dialer_com_android_dialer_TwelveKeyDialer",
+    "com_android_dialer_allContactsActivity",
+    "com_android_dialer_com_android_dialer_allContactsActivity",
+    "com_android_dialer_DialtactsActivity",
+    "com_android_dialer_com_android_dialer_DialtactsActivity",
+    "com_android_dialer_GoogleDialtactsActivity",
+    "com_android_dialer_com_google_android_dialer_extensions_GoogleDialtactsActivity",
+    "com_android_dialer_CallLogActivity",
+    "com_android_dialer_com_android_dialer_calllog_CallLogActivity",
+    "com_android_dialer_com_android_dialer_activities_DialtactsActivity",
+    "com_android_dialer_com_android_dialer_app_DialtactsActivity",
+    "com_android_dialer_OPDialtactsActivity",
+    "com_android_dialer_com_oneplus_contacts_activities_OPDialtactsActivity",
+    "com_android_dialer_MainActivity",
+    "com_android_dialer_com_android_dialer_main_impl_MainActivity"
+  ],
+  "com.android.contacts": [
+    "Contacts",
+    "com_android_contacts",
+    "com_android_contacts_TwelveKeyDialer",
+    "com_android_contacts_com_android_contacts_activities_TwelveKeyDialer",
+    "com_android_contacts_DialerPhoneActivity",
+    "com_android_contacts_com_android_contacts_dialer_DialerPhoneActivity",
+    "com_android_contacts_DialtactsActivity",
+    "com_android_contacts_com_android_dialer_DialtactsActivity",
+    "com_android_contacts_com_android_contacts_activities_DialtactsActivity",
+    "com_android_contacts_LaunchCallLogActivity",
+    "com_android_contacts_com_android_contacts_LaunchCallLogActivity",
+    "com_android_contacts_PhoneContactsActivity",
+    "com_android_contacts_com_android_contacts_PhoneContactsActivity",
+    "com_android_contacts_PhoneDialtactsActivity",
+    "com_android_contacts_com_android_contacts_PhoneDialtactsActivity",
+    "com_android_contacts_SmartDialerActivity",
+    "com_android_contacts_com_android_contacts_SmartDialerActivity",
+    "com_android_contacts_CallLogShortcut",
+    "com_android_contacts_com_android_contacts_CallLogShortcut",
+    "com_android_contacts_DialtactsDialerEntryActivity",
+    "com_android_contacts_com_android_contacts_DialtactsDialerEntryActivity",
+    "com_android_contacts_CallLog",
+    "com_android_contacts_com_android_contacts_CallLog",
+    "com_android_contacts_DialerActivity",
+    "com_android_contacts_com_android_contacts_DialerActivity",
+    "com_android_contacts_com_android_contacts_TwelveKeyDialer",
+    "com_android_contacts_DialtactsCallLogActivity",
+    "com_android_contacts_com_android_contacts_DialtactsCallLogActivity",
+    "com_android_contacts_CallLogActivity",
+    "com_android_contacts_com_android_contacts_activities_CallLogActivity",
+    "com_android_contacts_com_android_contacts_CallLogActivity",
+    "com_android_contacts_CallDialtactsActivity",
+    "com_android_contacts_com_android_contacts_CallDialtactsActivity",
+    "com_android_contacts_RecentCallsLauncherActivity",
+    "com_android_contacts_com_android_contacts_RecentCallsLauncherActivity",
+    "com_android_contacts_OppoDialtactsActivity",
+    "com_android_contacts_com_oppo_contacts_OppoDialtactsActivity",
+    "com_android_contacts_DialerEntryActivity",
+    "com_android_contacts_com_sec_android_app_contacts_DialerEntryActivity",
+    "com_android_contacts_com_android_contacts_DialtactsActivity",
+    "com_android_contacts_PCUDialtactsActivity",
+    "com_android_contacts_com_android_contacts_activities_PCUDialtactsActivity",
+    "com_android_contacts_DialtactsActivityAlias",
+    "com_android_contacts_com_android_contacts_DialtactsActivityAlias",
+    "com_android_contacts_PeopleActivity",
+    "com_android_contacts_com_android_contacts_activities_PeopleActivity",
+    "com_android_contacts_OPPeopleActivity",
+    "com_android_contacts_com_oneplus_contacts_activities_OPPeopleActivity",
+    "com_android_contacts_ConversationList",
+    "com_android_contacts_com_android_mms_ui_ConversationList",
+    "com_android_contacts_DialtactsContactsEntryActivity",
+    "com_android_contacts_com_android_contacts_DialtactsContactsEntryActivity",
+    "com_android_contacts_ToDialerActivity",
+    "com_android_contacts_com_prc_activities_ToDialerActivity",
+    "com_android_contacts_PeopleActivityAlias",
+    "com_android_contacts_com_android_contacts_PeopleActivityAlias"
+  ],
+  "com.google.android.contacts": [
+    "Contacts",
+    "com_google_android_contacts",
+    "com_google_android_contacts_PeopleActivity",
+    "com_google_android_contacts_com_android_contacts_activities_PeopleActivity",
+    "com_google_android_contacts_com_google_android_contacts_activities_PeopleActivity"
+  ],
+  "com.google.android.apps.messaging": [
+    "Messenger",
+    "Messages",
+    "com_google_android_apps_messaging",
+    "com_google_android_apps_messaging_ConversationListActivity",
+    "com_google_android_apps_messaging_com_google_android_apps_messaging_ui_ConversationListActivity",
+    "com_google_android_apps_messaging_MainActivity",
+    "com_google_android_apps_messaging_com_google_android_apps_messaging_main_MainActivity",
+    "com_google_android_apps_messaging_com_google_android_apps_messaging_MainActivity"
+  ],
+  "com.android.mms": [
+    "Messenger",
+    "Messages",
+    "com_android_mms",
+    "com_android_mms_MmsTabActivity",
+    "com_android_mms_com_android_mms_ui_MmsTabActivity",
+    "com_android_mms_ConversationList",
+    "com_android_mms_com_android_mms_ui_ConversationList",
+    "com_android_mms_MainUISelection",
+    "com_android_mms_com_android_mms_MainUISelection",
+    "com_android_mms_MultipleActivitiesMain",
+    "com_android_mms_com_android_mms_MultipleActivitiesMain",
+    "com_android_mms_ConversationComposer",
+    "com_android_mms_com_android_mms_ui_ConversationComposer",
+    "com_android_mms_MainLayerTabSwitchActivity",
+    "com_android_mms_com_android_mms_ui_MainLayerTabSwitchActivity",
+    "com_android_mms_ModeActivity",
+    "com_android_mms_com_android_mms_ui_ModeActivity",
+    "com_android_mms_UiController",
+    "com_android_mms_com_android_mms_ui_UiController",
+    "com_android_mms_ViewControllerActivity",
+    "com_android_mms_com_android_mms_ui_ViewControllerActivity",
+    "com_android_mms_VissageActivity",
+    "com_android_mms_com_android_mms_ui_VissageActivity",
+    "com_android_mms_MessageTabActivity",
+    "com_android_mms_com_android_mms_ui_MessageTabActivity",
+    "com_android_mms_MmsMainListFormActivity",
+    "com_android_mms_com_yulong_android_mms_ui_MmsMainListFormActivity",
+    "com_android_mms_BootActivity",
+    "com_android_mms_com_android_mms_ui_BootActivity",
+    "com_android_mms_DialActivity",
+    "com_android_mms_com_yulong_android_contacts_dial_DialActivity"
+  ],
+  "com.google.android.deskclock": [
+    "Clock",
+    "com_google_android_deskclock",
+    "com_google_android_deskclock_DeskClock",
+    "com_google_android_deskclock_com_android_deskclock_DeskClock"
+  ],
+  "com.android.deskclock": [
+    "Clock",
+    "com_android_deskclock",
+    "com_android_deskclock_DeskClockTabActivity",
+    "com_android_deskclock_com_android_deskclock_DeskClockTabActivity",
+    "com_android_deskclock_AlarmsMainActivity",
+    "com_android_deskclock_com_android_deskclock_AlarmsMainActivity",
+    "com_android_deskclock_DeskClock",
+    "com_android_deskclock_com_android_deskclock_DeskClock",
+    "com_android_deskclock_AlarmClock",
+    "com_android_deskclock_com_android_deskclock_AlarmClock"
+  ],
+  "com.google.android.calendar": [
+    "Calendar",
+    "com_google_android_calendar",
+    "com_google_android_calendar_AllInOneActivity",
+    "com_google_android_calendar_com_android_calendar_AllInOneActivity",
+    "com_google_android_calendar_LaunchActivity",
+    "com_google_android_calendar_com_android_calendar_LaunchActivity",
+    "com_google_android_calendar_HtcCalendarProvider",
+    "com_google_android_calendar_com_android_calendar_HtcCalendarProvider"
+  ],
+  "com.android.calendar": [
+    "Calendar",
+    "com_android_calendar",
+    "com_android_calendar_AllInOneActivity",
+    "com_android_calendar_com_android_calendar_homepage_AllInOneActivity",
+    "com_android_calendar_com_android_calendar_AllInOneActivity",
+    "com_android_calendar_com_meizu_flyme_calendar_AllInOneActivity",
+    "com_android_calendar_CalendarTabActivity",
+    "com_android_calendar_com_android_calendar_CalendarTabActivity",
+    "com_android_calendar_MonthActivity",
+    "com_android_calendar_com_android_calendar_MonthActivity",
+    "com_android_calendar_LaunchActivity",
+    "com_android_calendar_com_android_calendar_LaunchActivity",
+    "com_android_calendar_AgendaActivity",
+    "com_android_calendar_com_android_calendar_AgendaActivity",
+    "com_android_calendar_EventInfoActivity",
+    "com_android_calendar_com_android_calendar_EventInfoActivity",
+    "com_android_calendar_EditEventActivity",
+    "com_android_calendar_com_android_calendar_EditEventActivity",
+    "com_android_calendar_EventListWithStartTime",
+    "com_android_calendar_com_android_calendar_timeline_EventListWithStartTime",
+    "com_android_calendar_ChooserActivity",
+    "com_android_calendar_com_android_calendar_ChooserActivity",
+    "com_android_calendar_LaunchTasksActivity",
+    "com_android_calendar_com_android_calendar_LaunchTasksActivity",
+    "com_android_calendar_Primary",
+    "com_android_calendar_com_simplemobiletools_calendar_pro_activities_SplashActivity_Primary"
+  ],
+  "com.android.settings": [
+    "Settings",
+    "com_android_settings",
+    "com_android_settings_MainSettings",
+    "com_android_settings_com_android_settings_MainSettings",
+    "com_android_settings_Settings",
+    "com_android_settings_com_android_settings_Settings",
+    "com_android_settings_SettingsActivity",
+    "com_android_settings_com_oppo_settings_SettingsActivity",
+    "com_android_settings_HWSettings",
+    "com_android_settings_com_android_settings_HWSettings"
+  ],
+  "com.android.vending": [
+    "PlayStore",
+    "Market",
+    "com_android_vending",
+    "com_android_vending_AssetBrowserActivity",
+    "com_android_vending_com_android_vending_AssetBrowserActivity"
+  ],
+  "com.google.android.gm": [
+    "Gmail",
+    "com_google_android_gm",
+    "com_google_android_gm_ConversationListActivityGmail",
+    "com_google_android_gm_com_google_android_gm_ConversationListActivityGmail",
+    "com_google_android_gm_ConversationListActivity",
+    "com_google_android_gm_com_google_android_gm_ConversationListActivity"
+  ],
+  "com.google.android.youtube": [
+    "Youtube",
+    "com_google_android_youtube",
+    "com_google_android_youtube_Shell$HomeActivity",
+    "com_google_android_youtube_com_google_android_youtube_app_honeycomb_Shell$HomeActivity",
+    "com_google_android_youtube_HomeActivity",
+    "com_google_android_youtube_com_google_android_youtube_HomeActivity",
+    "com_google_android_youtube_MainActivity",
+    "com_google_android_youtube_com_google_android_youtube_MainActivity"
+  ],
+  "com.google.android.apps.youtube.music": [
+    "YTMusic",
+    "com_google_android_apps_youtube_music",
+    "com_google_android_apps_youtube_music_MusicActivity",
+    "com_google_android_apps_youtube_music_com_google_android_apps_youtube_music_activities_MusicActivity",
+    "com_google_android_apps_youtube_music_MainActivity",
+    "com_google_android_apps_youtube_music_com_google_android_apps_youtube_music_MainActivity"
+  ],
+  "com.google.android.apps.maps": [
+    "GoogleMaps",
+    "com_google_android_apps_maps",
+    "com_google_android_apps_maps_MapsActivity",
+    "com_google_android_apps_maps_com_google_android_maps_MapsActivity",
+    "com_google_android_apps_maps_MainActivity",
+    "com_google_android_apps_maps_com_google_android_apps_maps_MainActivity"
+  ],
+  "com.google.android.googlequicksearchbox": [
+    "GoogleSearch",
+    "Google",
+    "com_google_android_googlequicksearchbox",
+    "com_google_android_googlequicksearchbox_SearchActivity",
+    "com_google_android_googlequicksearchbox_com_google_android_googlequicksearchbox_SearchActivity",
+    "com_google_android_googlequicksearchbox_GoogleAppImplicitMainInfoGatewayInternal",
+    "com_google_android_googlequicksearchbox_com_google_android_googlequicksearchbox_GoogleAppImplicitMainInfoGatewayInternal"
+  ],
+  "org.telegram.messenger": [
+    "Telegram",
+    "org_telegram_messenger",
+    "org_telegram_messenger_DefaultIcon",
+    "org_telegram_messenger_org_telegram_messenger_DefaultIcon",
+    "org_telegram_messenger_MainActivity",
+    "org_telegram_messenger_org_telegram_messenger_MainActivity"
+  ],
+  "com.whatsapp": [
+    "WhatsApp",
+    "com_whatsapp",
+    "com_whatsapp_Main",
+    "com_whatsapp_com_whatsapp_Main",
+    "com_whatsapp_HomeActivity",
+    "com_whatsapp_com_whatsapp_HomeActivity"
+  ],
+  "com.instagram.android": [
+    "Instagram",
+    "com_instagram_android",
+    "com_instagram_android_MainActivity",
+    "com_instagram_android_com_instagram_mainactivity_MainActivity"
+  ],
+  "com.facebook.katana": [
+    "Facebook",
+    "com_facebook_katana",
+    "com_facebook_katana_LoginActivity",
+    "com_facebook_katana_com_facebook_katana_LoginActivity"
+  ],
+  "com.facebook.orca": [
+    "Messenger",
+    "com_facebook_orca",
+    "com_facebook_orca_StartScreenActivity",
+    "com_facebook_orca_com_facebook_orca_auth_StartScreenActivity"
+  ],
+  "com.twitter.android": [
+    "Twitter",
+    "com_twitter_android",
+    "com_twitter_android_StartActivity",
+    "com_twitter_android_com_twitter_android_StartActivity",
+    "com_twitter_android_MainActivity",
+    "com_twitter_android_com_twitter_app_main_MainActivity"
+  ],
+  "com.zhiliaoapp.musically": [
+    "TikTok",
+    "com_zhiliaoapp_musically",
+    "com_zhiliaoapp_musically_SplashActivity",
+    "com_zhiliaoapp_musically_com_ss_android_ugc_aweme_splash_SplashActivity"
+  ],
+  "com.spotify.music": [
+    "Spotify",
+    "com_spotify_music",
+    "com_spotify_music_MainActivity",
+    "com_spotify_music_com_spotify_music_MainActivity"
+  ],
+  "com.discord": [
+    "Discord",
+    "com_discord",
+    "com_discord_MainDefault",
+    "com_discord_com_discord_main_MainDefault",
+    "com_discord_MainActivity",
+    "com_discord_com_discord_main_MainActivity"
+  ],
+  "com.google.android.keep": [
+    "Notes",
+    "com_google_android_keep",
+    "com_google_android_keep_BrowseActivity",
+    "com_google_android_keep_com_google_android_keep_activities_BrowseActivity"
+  ],
+  "com.google.android.apps.docs": [
+    "GoogleDrive",
+    "com_google_android_apps_docs",
+    "com_google_android_apps_docs_NewMainProxyActivity",
+    "com_google_android_apps_docs_com_google_android_apps_docs_app_NewMainProxyActivity"
+  ],
+  "com.google.android.documentsui": [
+    "FileManager",
+    "File"
+  ],
+  "com.miui.compass": [
+    "Compass",
+    "com_miui_compass",
+    "com_miui_compass_CompassActivity",
+    "com_miui_compass_com_miui_compass_CompassActivity"
+  ],
+  "com.transsion.compass": [
+    "Compass",
+    "com_transsion_compass",
+    "com_transsion_compass_CompassActivity",
+    "com_transsion_compass_com_transsion_compass_CompassActivity"
+  ],
+  "com.transsion.filemanagerx": [
+    "FileManager",
+    "File",
+    "com_transsion_filemanagerx",
+    "com_transsion_filemanagerx_MainActivity",
+    "com_transsion_filemanagerx_com_transsion_filemanagerx_ui_main_MainActivity"
+  ],
+  "com.transsion.phonemanager": [
+    "PhoneManager",
+    "com_transsion_phonemanager",
+    "com_transsion_phonemanager_MainActivity",
+    "com_transsion_phonemanager_com_transsion_phonemanager_MainActivity"
+  ],
+  "com.android.soundrecorder": [
+    "Recorder",
+    "com_android_soundrecorder",
+    "com_android_soundrecorder_SoundRecorder",
+    "com_android_soundrecorder_com_android_soundrecorder_SoundRecorder",
+    "com_android_soundrecorder_StartActivity",
+    "com_android_soundrecorder_com_android_soundrecorder_StartActivity",
+    "com_android_soundrecorder_MzRecorderActivity",
+    "com_android_soundrecorder_com_android_soundrecorder_MzRecorderActivity",
+    "com_android_soundrecorder_RecorderActivity",
+    "com_android_soundrecorder_com_sprd_soundrecorder_RecorderActivity",
+    "com_android_soundrecorder_com_android_soundrecorder_activity_MzRecorderActivity"
+  ],
+  "com.google.android.apps.recorder": [
+    "Recorder",
+    "com_google_android_apps_recorder",
+    "com_google_android_apps_recorder_MainActivity",
+    "com_google_android_apps_recorder_com_google_android_apps_recorder_ui_recordings_MainActivity",
+    "com_google_android_apps_recorder_LauncherActivity",
+    "com_google_android_apps_recorder_com_google_android_apps_recorder_ui_recordings_LauncherActivity"
+  ],
+  "com.android.phone": [
+    "com_android_phone",
+    "com_android_phone_DialtactsContactsEntryActivity",
+    "com_android_phone_com_android_phone_DialtactsContactsEntryActivity",
+    "com_android_phone_RecentCallsListActivity",
+    "com_android_phone_com_android_phone_RecentCallsListActivity",
+    "com_android_phone_PhoneFireWall",
+    "com_android_phone_com_android_phone_firewall_PhoneFireWall",
+    "com_android_phone_LaunchCallInterface",
+    "com_android_phone_com_android_phone_LaunchCallInterface",
+    "com_android_phone_Settings",
+    "com_android_phone_com_android_phone_Settings",
+    "com_android_phone_LaunchRecentCallsActivity",
+    "com_android_phone_com_android_phone_LaunchRecentCallsActivity",
+    "com_android_phone_DialtactsCallLogActivity",
+    "com_android_phone_com_android_phone_DialtactsCallLogActivity",
+    "com_android_phone_DialerSClass",
+    "com_android_phone_com_android_phone_DialerSClass",
+    "com_android_phone_TwDialer",
+    "com_android_phone_com_android_phone_TwDialer"
+  ],
+  "com.motorola.blur": [
+    "com_motorola_blur",
+    "com_motorola_blur_ViewIdentitiesFacetActivity",
+    "com_motorola_blur_com_motorola_blur_ViewIdentitiesFacetActivity",
+    "com_motorola_blur_AlarmClock",
+    "com_motorola_blur_com_motorola_blur_alarmclock_AlarmClock"
+  ],
+  "com.yulong.android.contacts": [
+    "com_yulong_android_contacts",
+    "com_yulong_android_contacts_DialActivity",
+    "com_yulong_android_contacts_com_yulong_android_contacts_dial_DialActivity",
+    "com_yulong_android_contacts_ContactMainActivity",
+    "com_yulong_android_contacts_com_yulong_android_contacts_ui_main_ContactMainActivity",
+    "com_yulong_android_contacts_YellowPageActivity",
+    "com_yulong_android_contacts_com_yulong_android_contacts_life_YellowPageActivity"
+  ],
+  "com.zui.contacts": [
+    "com_zui_contacts",
+    "com_zui_contacts_DialpadShutcut",
+    "com_zui_contacts_com_android_newcontact_vl_activity_DialpadShutcut",
+    "com_zui_contacts_XLaunchActivity",
+    "com_zui_contacts_com_android_newcontact_vl_activity_XLaunchActivity"
+  ],
+  "cn.nubia.contacts": [
+    "cn_nubia_contacts",
+    "cn_nubia_contacts_DialerActivity",
+    "cn_nubia_contacts_cn_nubia_contacts_DialerActivity",
+    "cn_nubia_contacts_PeopleActivity",
+    "cn_nubia_contacts_cn_nubia_contacts_mainlist_PeopleActivity"
+  ],
+  "com.lenovo.ideafriend": [
+    "com_lenovo_ideafriend",
+    "com_lenovo_ideafriend_DialtactsActivity",
+    "com_lenovo_ideafriend_com_lenovo_ideafriend_alias_DialtactsActivity",
+    "com_lenovo_ideafriend_MmsActivity",
+    "com_lenovo_ideafriend_com_lenovo_ideafriend_alias_MmsActivity"
+  ],
+  "com.asus.contacts": [
+    "com_asus_contacts",
+    "com_asus_contacts_DialtactsActivity",
+    "com_asus_contacts_com_android_contacts_activities_DialtactsActivity",
+    "com_asus_contacts_PeopleActivity",
+    "com_asus_contacts_com_android_contacts_activities_PeopleActivity"
+  ],
+  "com.samsung.android.contacts": [
+    "com_samsung_android_contacts",
+    "com_samsung_android_contacts_DialtactsActivity",
+    "com_samsung_android_contacts_com_android_dialer_DialtactsActivity",
+    "com_samsung_android_contacts_PeopleActivity",
+    "com_samsung_android_contacts_com_android_contacts_activities_PeopleActivity"
+  ],
+  "com.htc.contacts": [
+    "com_htc_contacts",
+    "com_htc_contacts_DialerTabActivity",
+    "com_htc_contacts_com_htc_contacts_DialerTabActivity",
+    "com_htc_contacts_BrowseLayerCarouselActivity",
+    "com_htc_contacts_com_htc_contacts_BrowseLayerCarouselActivity"
+  ],
+  "com.sonymobile.android.dialer": [
+    "com_sonymobile_android_dialer",
+    "com_sonymobile_android_dialer_DialtactsActivity",
+    "com_sonymobile_android_dialer_com_android_dialer_DialtactsActivity",
+    "com_sonymobile_android_dialer_MainActivity",
+    "com_sonymobile_android_dialer_com_android_dialer_main_impl_MainActivity",
+    "com_sonymobile_android_dialer_com_android_dialer_app_DialtactsActivity"
+  ],
+  "com.oneplus.dialer": [
+    "com_oneplus_dialer",
+    "com_oneplus_dialer_OPDialtactsActivity",
+    "com_oneplus_dialer_com_android_dialer_oneplus_activity_OPDialtactsActivity"
+  ],
+  "com.samsung.android.dialer": [
+    "com_samsung_android_dialer",
+    "com_samsung_android_dialer_DialtactsActivity",
+    "com_samsung_android_dialer_com_samsung_android_dialer_DialtactsActivity"
+  ],
+  "com.chinamobile.contacts.im": [
+    "com_chinamobile_contacts_im",
+    "com_chinamobile_contacts_im_LoadingPage",
+    "com_chinamobile_contacts_im_com_chinamobile_contacts_im_LoadingPage"
+  ],
+  "com.sonyericsson.android.socialphonebook": [
+    "com_sonyericsson_android_socialphonebook",
+    "com_sonyericsson_android_socialphonebook_LaunchActivity",
+    "com_sonyericsson_android_socialphonebook_com_sonyericsson_android_socialphonebook_LaunchActivity"
+  ],
+  "com.sonymobile.android.contacts": [
+    "com_sonymobile_android_contacts",
+    "com_sonymobile_android_contacts_PeopleActivity",
+    "com_sonymobile_android_contacts_com_android_contacts_activities_PeopleActivity"
+  ],
+  "com.oneplus.contacts": [
+    "com_oneplus_contacts",
+    "com_oneplus_contacts_OPPeopleActivity",
+    "com_oneplus_contacts_com_oneplus_contacts_activities_OPPeopleActivity"
+  ],
+  "com.samsung.android.app.contacts": [
+    "com_samsung_android_app_contacts",
+    "com_samsung_android_app_contacts_PeopleActivity",
+    "com_samsung_android_app_contacts_com_samsung_android_contacts_contactslist_PeopleActivity",
+    "com_samsung_android_app_contacts_com_samsung_android_app_contacts_activity_PeopleActivity"
+  ],
+  "com.coloros.findphone.client": [
+    "com_coloros_findphone_client",
+    "com_coloros_findphone_client_LoginActivity",
+    "com_coloros_findphone_client_com_coloros_findphone_client_LoginActivity"
+  ],
+  "com.coloros.findphone.client2": [
+    "com_coloros_findphone_client2",
+    "com_coloros_findphone_client2_LoginActivity",
+    "com_coloros_findphone_client2_com_coloros_findphone_client_LoginActivity"
+  ],
+  "com.realme.findphone.client2": [
+    "com_realme_findphone_client2",
+    "com_realme_findphone_client2_LoginActivity",
+    "com_realme_findphone_client2_com_coloros_findphone_client_LoginActivity"
+  ],
+  "com.huawei.android.findmyphone": [
+    "com_huawei_android_findmyphone",
+    "com_huawei_android_findmyphone_FindMyPhoneActivity",
+    "com_huawei_android_findmyphone_com_huawei_android_findmyphone_ui_findphone_FindMyPhoneActivity"
+  ],
+  "com.coloros.onekeylockscreen": [
+    "com_coloros_onekeylockscreen",
+    "com_coloros_onekeylockscreen_OneKeyLockScreen",
+    "com_coloros_onekeylockscreen_com_heytap_onekeylockscreen_OneKeyLockScreen",
+    "com_coloros_onekeylockscreen_OppoLockScreen",
+    "com_coloros_onekeylockscreen_com_coloros_onekeylockscreen_OppoLockScreen",
+    "com_coloros_onekeylockscreen_com_oplus_onekeylockscreen_OneKeyLockScreen"
+  ],
+  "com.android.bbk.lockscreen3": [
+    "com_android_bbk_lockscreen3",
+    "com_android_bbk_lockscreen3_LockScreenActivity",
+    "com_android_bbk_lockscreen3_com_android_bbk_lockscreen3_LockScreenActivity"
+  ],
+  "com.opluskgd.onetaplocking": [
+    "com_opluskgd_onetaplocking",
+    "com_opluskgd_onetaplocking_OneTapLockingActivity",
+    "com_opluskgd_onetaplocking_com_oplus_onetaplocking_OneTapLockingActivity"
+  ],
+  "com.android.thememanager": [
+    "com_android_thememanager",
+    "com_android_thememanager_ThemeResourceTabActivity",
+    "com_android_thememanager_com_android_thememanager_ThemeResourceTabActivity"
+  ],
+  "com.nearme.themespace": [
+    "com_nearme_themespace",
+    "com_nearme_themespace_ThemeActivity",
+    "com_nearme_themespace_com_nearme_themespace_activities_ThemeActivity"
+  ],
+  "ru.deishelon.lab.thememanager": [
+    "ru_deishelon_lab_thememanager",
+    "ru_deishelon_lab_thememanager_ThemesActivity",
+    "ru_deishelon_lab_thememanager_ru_deishelon_lab_thememanager_ui_activities_ThemesActivity"
+  ],
+  "com.huawei.android.thememanager": [
+    "com_huawei_android_thememanager",
+    "com_huawei_android_thememanager_HwThemeManagerActivity",
+    "com_huawei_android_thememanager_com_huawei_android_thememanager_HwThemeManagerActivity",
+    "com_huawei_android_thememanager_PageActivity",
+    "com_huawei_android_thememanager_com_huawei_android_thememanager_mvp_view_activity_onlinebase_PageActivity"
+  ],
+  "com.samsung.android.themestore": [
+    "com_samsung_android_themestore",
+    "com_samsung_android_themestore_Launcher",
+    "com_samsung_android_themestore_com_samsung_android_themestore_activity_Launcher"
+  ],
+  "com.heytap.themestore": [
+    "com_heytap_themestore",
+    "com_heytap_themestore_ThemeActivity",
+    "com_heytap_themestore_com_nearme_themespace_activities_ThemeActivity",
+    "com_heytap_themestore_AliasOneThemeActivity",
+    "com_heytap_themestore_com_nearme_themespace_AliasOneThemeActivity"
+  ],
+  "com.meizu.customizecenter": [
+    "com_meizu_customizecenter",
+    "com_meizu_customizecenter_CustomizeCenterActivity",
+    "com_meizu_customizecenter_com_meizu_customizecenter_frame_activity_CustomizeCenterActivity"
+  ],
+  "com.bbk.theme": [
+    "com_bbk_theme",
+    "com_bbk_theme_Theme",
+    "com_bbk_theme_com_bbk_theme_Theme"
+  ],
+  "com.motorola.moto.overlay.personalizelauncher": [
+    "com_motorola_moto_overlay_personalizelauncher",
+    "com_motorola_moto_overlay_personalizelauncher_LauncherActivity",
+    "com_motorola_moto_overlay_personalizelauncher_com_motorola_moto_overlay_personalizelauncher_LauncherActivity"
+  ],
+  "com.motorola.personalize": [
+    "com_motorola_personalize",
+    "com_motorola_personalize_LaunchActivity",
+    "com_motorola_personalize_com_motorola_personalize_app_LaunchActivity"
+  ],
+  "com.zte.beautify": [
+    "com_zte_beautify",
+    "com_zte_beautify_LogoActivity",
+    "com_zte_beautify_com_zte_beautify_view_beauty_splashscreen_LogoActivity"
+  ],
+  "com.oplus.themestore": [
+    "com_oplus_themestore",
+    "com_oplus_themestore_ThemeActivity",
+    "com_oplus_themestore_com_nearme_themespace_activities_ThemeActivity"
+  ],
+  "com.huawei.vassistant": [
+    "com_huawei_vassistant",
+    "com_huawei_vassistant_VAssistantActivity",
+    "com_huawei_vassistant_com_huawei_vassistant_ui_VAssistantActivity",
+    "com_huawei_vassistant_com_huawei_vassistant_ui_main_VAssistantActivity"
+  ],
+  "com.miui.voiceassist": [
+    "com_miui_voiceassist",
+    "com_miui_voiceassist_CTAAlertActivity",
+    "com_miui_voiceassist_com_xiaomi_voiceassistant_CTAAlertActivity",
+    "com_miui_voiceassist_LauncherRouterActivity",
+    "com_miui_voiceassist_com_xiaomi_voiceassistant_LauncherRouterActivity",
+    "com_miui_voiceassist_MainActivity",
+    "com_miui_voiceassist_com_xiaomi_voiceassistant_MainActivity"
+  ],
+  "com.heytap.speechassist": [
+    "com_heytap_speechassist",
+    "com_heytap_speechassist_SpeechAssistMainActivity",
+    "com_heytap_speechassist_com_heytap_speechassist_launcher_SpeechAssistMainActivity"
+  ],
+  "com.coloros.speechassist": [
+    "com_coloros_speechassist",
+    "com_coloros_speechassist_SpeechAssistMainActivity",
+    "com_coloros_speechassist_com_heytap_speechassist_launcher_SpeechAssistMainActivity"
+  ],
+  "com.samsung.android.app.spage": [
+    "com_samsung_android_app_spage",
+    "com_samsung_android_app_spage_LauncherActivity",
+    "com_samsung_android_app_spage_com_samsung_android_app_spage_main_LauncherActivity"
+  ],
+  "com.meizu.voiceassistant": [
+    "com_meizu_voiceassistant",
+    "com_meizu_voiceassistant_MainActivity",
+    "com_meizu_voiceassistant_com_meizu_voiceassistant_MainActivity",
+    "com_meizu_voiceassistant_RouterActivity",
+    "com_meizu_voiceassistant_com_meizu_voiceassistant_RouterActivity"
+  ],
+  "com.vivo.agent": [
+    "com_vivo_agent",
+    "com_vivo_agent_JoviHomeNewActivity",
+    "com_vivo_agent_com_vivo_agent_view_activities_JoviHomeNewActivity",
+    "com_vivo_agent_com_vivo_agent_desktop_view_activities_JoviHomeNewActivity"
+  ],
+  "com.lenovo.menu_assistant": [
+    "com_lenovo_menu_assistant",
+    "com_lenovo_menu_assistant_MainEntryActivity",
+    "com_lenovo_menu_assistant_com_lenovo_menu_assistant_MainEntryActivity"
+  ],
+  "com.coloros.compass": [
+    "com_coloros_compass",
+    "com_coloros_compass_FlatCompass",
+    "com_coloros_compass_com_coloros_compass_flat_FlatCompass"
+  ],
+  "com.huawei.compass": [
+    "com_huawei_compass",
+    "com_huawei_compass_MainActivity",
+    "com_huawei_compass_com_huawei_compass_MainActivity"
+  ],
+  "com.coloros.compass2": [
+    "com_coloros_compass2",
+    "com_coloros_compass2_FlatCompass",
+    "com_coloros_compass2_com_coloros_compass_flat_FlatCompass"
+  ],
+  "com.vivo.compass": [
+    "com_vivo_compass",
+    "com_vivo_compass_CalibrationActivity",
+    "com_vivo_compass_com_vivo_compass_CalibrationActivity"
+  ],
+  "com.motorola.cn.compass": [
+    "com_motorola_cn_compass",
+    "com_motorola_cn_compass_CompassActivity",
+    "com_motorola_cn_compass_com_motorola_cn_compass_CompassActivity"
+  ],
+  "com.miui.video": [
+    "com_miui_video",
+    "com_miui_video_HomeActivity",
+    "com_miui_video_com_miui_video_HomeActivity",
+    "com_miui_video_MainTabActivity",
+    "com_miui_video_com_miui_video_feature_main_MainTabActivity",
+    "com_miui_video_Launcher1",
+    "com_miui_video_com_miui_video_Launcher1"
+  ],
+  "com.sonyericsson.video": [
+    "com_sonyericsson_video",
+    "com_sonyericsson_video_MainActivity",
+    "com_sonyericsson_video_com_sonyericsson_video_placeholderwrapper_MainActivity"
+  ],
+  "com.huawei.hwvplayer.youku": [
+    "com_huawei_hwvplayer_youku",
+    "com_huawei_hwvplayer_youku_MainActivity",
+    "com_huawei_hwvplayer_youku_com_huawei_hwvplayer_framework_MainActivity"
+  ],
+  "com.heytap.yoli": [
+    "com_heytap_yoli",
+    "com_heytap_yoli_icon_org",
+    "com_heytap_yoli_com_heytap_yoli_icon_org"
+  ],
+  "com.smartisanos.videoplayerproject": [
+    "com_smartisanos_videoplayerproject",
+    "com_smartisanos_videoplayerproject_MainActivity",
+    "com_smartisanos_videoplayerproject_com_smartisanos_videoplayerproject_MainActivity"
+  ],
+  "com.samsung.android.videolist": [
+    "com_samsung_android_videolist",
+    "com_samsung_android_videolist_VideoList",
+    "com_samsung_android_videolist_com_samsung_android_videolist_list_activity_VideoList"
+  ],
+  "com.huawei.himovie": [
+    "com_huawei_himovie",
+    "com_huawei_himovie_SplashScreenActivity",
+    "com_huawei_himovie_com_huawei_himovie_ui_login_SplashScreenActivity"
+  ],
+  "com.android.gallery3d": [
+    "com_android_gallery3d",
+    "com_android_gallery3d_NewVideoActivity",
+    "com_android_gallery3d_com_sprd_gallery3d_app_NewVideoActivity",
+    "com_android_gallery3d_CameraLauncher",
+    "com_android_gallery3d_com_android_camera_CameraLauncher",
+    "com_android_gallery3d_GalleryActivity",
+    "com_android_gallery3d_com_android_gallery3d_app_GalleryActivity",
+    "com_android_gallery3d_Gallery",
+    "com_android_gallery3d_com_android_gallery3d_app_Gallery",
+    "com_android_gallery3d_com_huawei_gallery_app_GalleryActivity",
+    "com_android_gallery3d_GalleryMain",
+    "com_android_gallery3d_com_huawei_gallery_app_GalleryMain",
+    "com_android_gallery3d_hwcamera",
+    "com_android_gallery3d_com_android_hwcamera",
+    "com_android_gallery3d_GalleryTabActivity",
+    "com_android_gallery3d_com_android_gallery3d_vivo_GalleryTabActivity",
+    "com_android_gallery3d_camera_activity1",
+    "com_android_gallery3d_com_android_gallery3d_camera_activity1",
+    "com_android_gallery3d_GalleryActivity2",
+    "com_android_gallery3d_com_android_gallery3d_v2_app_GalleryActivity2",
+    "com_android_gallery3d_MainGallery",
+    "com_android_gallery3d_com_zte_gallery3d_activity_launcher_MainGallery"
+  ],
+  "com.android.VideoPlayer": [
+    "com_android_VideoPlayer",
+    "com_android_VideoPlayer_VideoPlayer",
+    "com_android_VideoPlayer_com_android_VideoPlayer_VideoPlayer"
+  ],
+  "com.oppo.usercenter": [
+    "com_oppo_usercenter",
+    "com_oppo_usercenter_UCVIPMainActivity",
+    "com_oppo_usercenter_com_oppo_usercenter_vip_UCVIPMainActivity"
+  ],
+  "com.oplus.vip": [
+    "com_oplus_vip",
+    "com_oplus_vip_UCVIPMainActivity",
+    "com_oplus_vip_com_platform_usercenter_vip_UCVIPMainActivity"
+  ],
+  "com.oplus.member": [
+    "com_oplus_member",
+    "com_oplus_member_UCVIPMainActivity",
+    "com_oplus_member_com_oppo_usercenter_vip_UCVIPMainActivity"
+  ],
+  "com.xiaomi.market": [
+    "com_xiaomi_market",
+    "com_xiaomi_market_MarketTabActivity",
+    "com_xiaomi_market_com_xiaomi_market_ui_MarketTabActivity"
+  ],
+  "com.oneplus.market": [
+    "com_oneplus_market",
+    "com_oneplus_market_MainActivity",
+    "com_oneplus_market_com_oneplus_market_activity_MainActivity"
+  ],
+  "com.heytap.market": [
+    "com_heytap_market",
+    "com_heytap_market_MainActivity",
+    "com_heytap_market_com_heytap_market_activity_MainActivity",
+    "com_heytap_market_MainActivity100",
+    "com_heytap_market_com_heytap_market_activity_MainActivity100"
+  ],
+  "com.sec.android.app.samsungapps": [
+    "com_sec_android_app_samsungapps",
+    "com_sec_android_app_samsungapps_SamsungAppsMainActivity",
+    "com_sec_android_app_samsungapps_com_sec_android_app_samsungapps_SamsungAppsMainActivity"
+  ],
+  "com.smartisanos.appstore": [
+    "com_smartisanos_appstore",
+    "com_smartisanos_appstore_SplashActivity",
+    "com_smartisanos_appstore_com_smartisanos_common_ui_SplashActivity"
+  ],
+  "com.meizu.mstore": [
+    "com_meizu_mstore",
+    "com_meizu_mstore_AppMainActivity",
+    "com_meizu_mstore_com_meizu_flyme_appcenter_activitys_AppMainActivity"
+  ],
+  "com.huawei.appmarket": [
+    "com_huawei_appmarket",
+    "com_huawei_appmarket_MainActivity",
+    "com_huawei_appmarket_com_huawei_appmarket_MainActivity"
+  ],
+  "com.bbk.appstore": [
+    "com_bbk_appstore",
+    "com_bbk_appstore_AppStore",
+    "com_bbk_appstore_com_bbk_appstore_ui_AppStore"
+  ],
+  "com.fm.mstore.sony": [
+    "com_fm_mstore_sony",
+    "com_fm_mstore_sony_AppMainActivity",
+    "com_fm_mstore_sony_com_meizu_flyme_appcenter_activitys_AppMainActivity"
+  ],
+  "com.lenovo.leos.appstore": [
+    "com_lenovo_leos_appstore",
+    "com_lenovo_leos_appstore_Main",
+    "com_lenovo_leos_appstore_com_lenovo_leos_appstore_activities_Main"
+  ],
+  "zte.com.market": [
+    "zte_com_market",
+    "zte_com_market_LoginActivity",
+    "zte_com_market_zte_com_market_LoginActivity"
+  ],
+  "com.miui.player": [
+    "com_miui_player",
+    "com_miui_player_MusicBrowserActivity",
+    "com_miui_player_com_miui_player_ui_MusicBrowserActivity"
+  ],
+  "com.cyanogenmod.eleven": [
+    "com_cyanogenmod_eleven",
+    "com_cyanogenmod_eleven_HomeActivity",
+    "com_cyanogenmod_eleven_com_cyanogenmod_eleven_ui_activities_HomeActivity"
+  ],
+  "com.android.music": [
+    "com_android_music",
+    "com_android_music_MusicBrowserActivity",
+    "com_android_music_com_android_music_MusicBrowserActivity",
+    "com_android_music_TopLevelActivity",
+    "com_android_music_com_android_music_activitymanagement_TopLevelActivity",
+    "com_android_music_com_android_music_ui_MusicBrowserActivity",
+    "com_android_music_MusicScanResultActivity",
+    "com_android_music_com_android_music_MusicScanResultActivity"
+  ],
+  "com.htc.music": [
+    "com_htc_music",
+    "com_htc_music_MusicBrowserTabActivity",
+    "com_htc_music_com_htc_music_browserlayer_MusicBrowserTabActivity"
+  ],
+  "com.meizu.media.music": [
+    "com_meizu_media_music",
+    "com_meizu_media_music_MusicActivity",
+    "com_meizu_media_music_com_meizu_media_music_MusicActivity"
+  ],
+  "com.sonyericsson.music": [
+    "com_sonyericsson_music",
+    "com_sonyericsson_music_MusicActivity",
+    "com_sonyericsson_music_com_sonyericsson_music_MusicActivity"
+  ],
+  "com.android.mediacenter": [
+    "com_android_mediacenter",
+    "com_android_mediacenter_PageActivity",
+    "com_android_mediacenter_com_android_mediacenter_PageActivity"
+  ],
+  "com.oppo.music": [
+    "com_oppo_music",
+    "com_oppo_music_UnsupportCheckActivity",
+    "com_oppo_music_com_oppo_music_UnsupportCheckActivity",
+    "com_oppo_music_SplashActivity",
+    "com_oppo_music_com_nearme_music_splash_SplashActivity",
+    "com_oppo_music_com_allsaints_music_ui_splash_SplashActivity"
+  ],
+  "com.nbc.music": [
+    "com_nbc_music",
+    "com_nbc_music_MusicBrowserActivity",
+    "com_nbc_music_com_nbc_music_MusicBrowserActivity"
+  ],
+  "com.sec.android.app.music": [
+    "com_sec_android_app_music",
+    "com_sec_android_app_music_MusicMainActivity",
+    "com_sec_android_app_music_com_sec_android_app_music_common_activity_MusicMainActivity"
+  ],
+  "com.heytap.music": [
+    "com_heytap_music",
+    "com_heytap_music_SplashActivity",
+    "com_heytap_music_com_nearme_music_splash_SplashActivity",
+    "com_heytap_music_com_allsaints_music_ui_splash_SplashActivity",
+    "com_heytap_music_SplashActActivity",
+    "com_heytap_music_com_allsaints_music_SplashActActivity",
+    "com_heytap_music_SplashDefaultActivity",
+    "com_heytap_music_com_allsaints_music_SplashDefaultActivity"
+  ],
+  "com.smartisanos.music": [
+    "com_smartisanos_music",
+    "com_smartisanos_music_MusicMain",
+    "com_smartisanos_music_com_smartisanos_music_activities_MusicMain"
+  ],
+  "com.banqu.samsung.music": [
+    "com_banqu_samsung_music",
+    "com_banqu_samsung_music_WelcomeActivity",
+    "com_banqu_samsung_music_com_banqu_music_WelcomeActivity"
+  ],
+  "com.huawei.music": [
+    "com_huawei_music",
+    "com_huawei_music_PageActivity",
+    "com_huawei_music_com_android_mediacenter_PageActivity"
+  ],
+  "com.android.bbkmusic": [
+    "com_android_bbkmusic",
+    "com_android_bbkmusic_WidgetToTrackActivity",
+    "com_android_bbkmusic_com_android_bbkmusic_WidgetToTrackActivity"
+  ],
+  "org.lineageos.eleven": [
+    "org_lineageos_eleven",
+    "org_lineageos_eleven_HomeActivity",
+    "org_lineageos_eleven_org_lineageos_eleven_ui_activities_HomeActivity"
+  ],
+  "com.lge.music": [
+    "com_lge_music",
+    "com_lge_music_MusicBrowserActivity",
+    "com_lge_music_com_lge_music_MusicBrowserActivity"
+  ],
+  "org.calyxos.eleven": [
+    "org_calyxos_eleven",
+    "org_calyxos_eleven_HomeActivity",
+    "org_calyxos_eleven_org_lineageos_eleven_ui_activities_HomeActivity"
+  ],
+  "com.android.camera2": [
+    "com_android_camera2",
+    "com_android_camera2_CameraLauncher",
+    "com_android_camera2_com_android_camera_CameraLauncher"
+  ],
+  "com.htc.camera": [
+    "com_htc_camera",
+    "com_htc_camera_CameraEntry",
+    "com_htc_camera_com_htc_camera_CameraEntry"
+  ],
+  "com.motorola.camera": [
+    "com_motorola_camera",
+    "com_motorola_camera_Camera",
+    "com_motorola_camera_com_motorola_camera_Camera"
+  ],
+  "com.meizu.media.camera": [
+    "com_meizu_media_camera",
+    "com_meizu_media_camera_CameraLauncher",
+    "com_meizu_media_camera_com_meizu_media_camera_CameraLauncher"
+  ],
+  "com.sonyericsson.android.camera": [
+    "com_sonyericsson_android_camera",
+    "com_sonyericsson_android_camera_CameraActivity",
+    "com_sonyericsson_android_camera_com_sonyericsson_android_camera_CameraActivity"
+  ],
+  "org.cyanogenmod.snap": [
+    "org_cyanogenmod_snap",
+    "org_cyanogenmod_snap_CameraLauncher",
+    "org_cyanogenmod_snap_com_android_camera_CameraLauncher"
+  ],
+  "com.sec.android.app.camera": [
+    "com_sec_android_app_camera",
+    "com_sec_android_app_camera_Camera",
+    "com_sec_android_app_camera_com_sec_android_app_camera_Camera"
+  ],
+  "com.oneplus.camera": [
+    "com_oneplus_camera",
+    "com_oneplus_camera_OPCameraActivity",
+    "com_oneplus_camera_com_oneplus_camera_OPCameraActivity"
+  ],
+  "com.oppo.camera": [
+    "com_oppo_camera",
+    "com_oppo_camera_Camera",
+    "com_oppo_camera_com_oppo_camera_Camera"
+  ],
+  "jp.co.sharp.android.camera": [
+    "jp_co_sharp_android_camera",
+    "jp_co_sharp_android_camera_Camera",
+    "jp_co_sharp_android_camera_jp_co_sharp_android_camera_stillimagecamera_Camera"
+  ],
+  "org.lineageos.snap": [
+    "org_lineageos_snap",
+    "org_lineageos_snap_CameraLauncher",
+    "org_lineageos_snap_com_android_camera_CameraLauncher"
+  ],
+  "com.oplus.camera": [
+    "com_oplus_camera",
+    "com_oplus_camera_Camera",
+    "com_oplus_camera_com_oplus_camera_Camera"
+  ],
+  "com.huawei.camera": [
+    "com_huawei_camera",
+    "com_huawei_camera_camera",
+    "com_huawei_camera_com_huawei_camera"
+  ],
+  "com.motorola.camera3": [
+    "com_motorola_camera3",
+    "com_motorola_camera3_Camera",
+    "com_motorola_camera3_com_motorola_camera_Camera",
+    "com_motorola_camera3_MirrorCameraActivity",
+    "com_motorola_camera3_com_motorola_camera_MirrorCameraActivity"
+  ],
+  "com.nothing.camera": [
+    "com_nothing_camera",
+    "com_nothing_camera_CameraActivity",
+    "com_nothing_camera_com_nothing_camera_activity_CameraActivity"
+  ],
+  "org.mokee.snap": [
+    "org_mokee_snap",
+    "org_mokee_snap_CameraLauncher",
+    "org_mokee_snap_com_android_camera_CameraLauncher"
+  ],
+  "com.lge.camera": [
+    "com_lge_camera",
+    "com_lge_camera_CameraAppLauncher",
+    "com_lge_camera_com_lge_camera_CameraAppLauncher"
+  ],
+  "com.zte.camera": [
+    "com_zte_camera",
+    "com_zte_camera_CameraActivity",
+    "com_zte_camera_com_zte_camera_CameraActivity"
+  ],
+  "org.lineageos.aperture": [
+    "org_lineageos_aperture",
+    "org_lineageos_aperture_CameraLauncher",
+    "org_lineageos_aperture_org_lineageos_aperture_CameraLauncher"
+  ],
+  "jp.co.sony.mc.cameraapq": [
+    "jp_co_sony_mc_cameraapq",
+    "jp_co_sony_mc_cameraapq_CameraActivity",
+    "jp_co_sony_mc_cameraapq_jp_co_sony_mc_camera_CameraActivity"
+  ],
+  "org.derpfest.flash": [
+    "org_derpfest_flash",
+    "org_derpfest_flash_CameraLauncher",
+    "org_derpfest_flash_org_lineageos_aperture_CameraLauncher"
+  ],
+  "com.android.messaging": [
+    "com_android_messaging",
+    "com_android_messaging_ConversationListActivity",
+    "com_android_messaging_com_android_messaging_ui_conversationlist_ConversationListActivity"
+  ],
+  "com.mms.ics.ext": [
+    "com_mms_ics_ext",
+    "com_mms_ics_ext_ConversationList",
+    "com_mms_ics_ext_com_mms_ics_ext_ui_ConversationList"
+  ],
+  "com.htc.sense.mms": [
+    "com_htc_sense_mms",
+    "com_htc_sense_mms_ConversationList",
+    "com_htc_sense_mms_com_htc_sense_mms_ui_ConversationList"
+  ],
+  "com.samsung.android.messaging": [
+    "com_samsung_android_messaging",
+    "com_samsung_android_messaging_ConversationComposer",
+    "com_samsung_android_messaging_com_android_mms_ui_ConversationComposer"
+  ],
+  "com.zui.mms": [
+    "com_zui_mms",
+    "com_zui_mms_XuiMmsMainActivity",
+    "com_zui_mms_com_fancymaker_mms_ui_XuiMmsMainActivity"
+  ],
+  "com.sonyericsson.conversations": [
+    "com_sonyericsson_conversations",
+    "com_sonyericsson_conversations_ConversationListActivity",
+    "com_sonyericsson_conversations_com_sonyericsson_conversations_ui_ConversationListActivity"
+  ],
+  "com.oneplus.mms": [
+    "com_oneplus_mms",
+    "com_oneplus_mms_ConversationList",
+    "com_oneplus_mms_com_android_mms_ui_ConversationList"
+  ],
+  "com.fm.mms.sony": [
+    "com_fm_mms_sony",
+    "com_fm_mms_sony_ConversationListActivity",
+    "com_fm_mms_sony_com_android_messaging_ui_conversationlist_ConversationListActivity"
+  ],
+  "com.android.stk": [
+    "com_android_stk",
+    "com_android_stk_StkMain",
+    "com_android_stk_com_android_stk_StkMain",
+    "com_android_stk_StkLauncherActivity2",
+    "com_android_stk_com_android_stk_StkLauncherActivity2",
+    "com_android_stk_StkLauncherActivity",
+    "com_android_stk_com_android_stk_StkLauncherActivity",
+    "com_android_stk_OppoStkLauncherActivity1",
+    "com_android_stk_com_android_stk_OppoStkLauncherActivity1",
+    "com_android_stk_OppoStkLauncherActivity2",
+    "com_android_stk_com_android_stk_OppoStkLauncherActivity2",
+    "com_android_stk_StkLauncherActivityI",
+    "com_android_stk_com_android_stk_mtk_StkLauncherActivityI",
+    "com_android_stk_StkLauncherActivityII",
+    "com_android_stk_com_android_stk_mtk_StkLauncherActivityII",
+    "com_android_stk_OplusStkLauncherActivity1",
+    "com_android_stk_com_android_stk_OplusStkLauncherActivity1",
+    "com_android_stk_OplusStkLauncherActivity2",
+    "com_android_stk_com_android_stk_OplusStkLauncherActivity2",
+    "com_android_stk_StkLauncherActivity_DualSim",
+    "com_android_stk_com_android_stk_StkLauncherActivity_DualSim",
+    "com_android_stk_StkLauncherActivityOther1",
+    "com_android_stk_com_android_stk_StkLauncherActivityOther1",
+    "com_android_stk_StkLauncherListActivity",
+    "com_android_stk_com_android_stk_StkLauncherListActivity"
+  ],
+  "com.android.stk2": [
+    "com_android_stk2",
+    "com_android_stk2_StkLauncherActivity",
+    "com_android_stk2_com_android_stk2_StkLauncherActivity"
+  ],
+  "com.heytap.reader": [
+    "com_heytap_reader",
+    "com_heytap_reader_WelcomeActivity",
+    "com_heytap_reader_com_chaozh_iReader_ui_activity_WelcomeActivity"
+  ],
+  "com.oppo.reader": [
+    "com_oppo_reader",
+    "com_oppo_reader_WelcomeActivity",
+    "com_oppo_reader_com_chaozh_iReader_ui_activity_WelcomeActivity"
+  ],
+  "com.huawei.hwireader": [
+    "com_huawei_hwireader",
+    "com_huawei_hwireader_WelcomeActivity",
+    "com_huawei_hwireader_com_chaozh_iReader_ui_activity_WelcomeActivity"
+  ],
+  "com.miui.weather2": [
+    "com_miui_weather2",
+    "com_miui_weather2_ActivityWeatherMain",
+    "com_miui_weather2_com_miui_weather2_ActivityWeatherMain"
+  ],
+  "com.sonymobile.xperiaweather": [
+    "com_sonymobile_xperiaweather",
+    "com_sonymobile_xperiaweather_MainActivity",
+    "com_sonymobile_xperiaweather_com_sonymobile_xperiaweather_MainActivity"
+  ],
+  "net.oneplus.weather": [
+    "net_oneplus_weather",
+    "net_oneplus_weather_MainActivity",
+    "net_oneplus_weather_net_oneplus_weather_app_MainActivity",
+    "net_oneplus_weather_WeatherMainActivity",
+    "net_oneplus_weather_com_oplus_weather_main_view_WeatherMainActivity"
+  ],
+  "com.coloros.weather": [
+    "com_coloros_weather",
+    "com_coloros_weather_OppoMainActivity",
+    "com_coloros_weather_com_coloros_weather_OppoMainActivity"
+  ],
+  "com.sec.android.daemonapp": [
+    "com_sec_android_daemonapp",
+    "com_sec_android_daemonapp_AppLauncherActivity",
+    "com_sec_android_daemonapp_com_samsung_android_weather_app_AppLauncherActivity"
+  ],
+  "com.coloros.weather2": [
+    "com_coloros_weather2",
+    "com_coloros_weather2_WeatherMainActivity",
+    "com_coloros_weather2_com_coloros_weather_main_view_WeatherMainActivity",
+    "com_coloros_weather2_OppoMainActivity",
+    "com_coloros_weather2_com_coloros_weather_OppoMainActivity",
+    "com_coloros_weather2_com_oplus_weather_main_view_WeatherMainActivity"
+  ],
+  "com.smartisanos.weather": [
+    "com_smartisanos_weather",
+    "com_smartisanos_weather_CityWeather",
+    "com_smartisanos_weather_com_smartisanos_weather_CityWeather"
+  ],
+  "com.meizu.flyme.weather": [
+    "com_meizu_flyme_weather",
+    "com_meizu_flyme_weather_WeatherMainActivity",
+    "com_meizu_flyme_weather_com_hy_weather_mz_modules_home_WeatherMainActivity"
+  ],
+  "com.huawei.android.totemweather": [
+    "com_huawei_android_totemweather",
+    "com_huawei_android_totemweather_WeatherHome",
+    "com_huawei_android_totemweather_com_huawei_android_totemweather_WeatherHome"
+  ],
+  "com.vivo.weather": [
+    "com_vivo_weather",
+    "com_vivo_weather_WeatherMain",
+    "com_vivo_weather_com_vivo_weather_WeatherMain"
+  ],
+  "com.zte.mifavor.weather": [
+    "com_zte_mifavor_weather",
+    "com_zte_mifavor_weather_SplashActivity",
+    "com_zte_mifavor_weather_com_zte_mifavor_weather_adver_SplashActivity"
+  ],
+  "com.nothing.weather": [
+    "com_nothing_weather",
+    "com_nothing_weather_MainActivity",
+    "com_nothing_weather_com_nothing_weather_main_ui_MainActivity",
+    "com_nothing_weather_com_nothing_weather_ui_main_MainActivity"
+  ],
+  "com.xiaomi.smarthome": [
+    "com_xiaomi_smarthome",
+    "com_xiaomi_smarthome_SmartHomeMainActivity",
+    "com_xiaomi_smarthome_com_xiaomi_smarthome_SmartHomeMainActivity"
+  ],
+  "com.heytap.smarthome": [
+    "com_heytap_smarthome",
+    "com_heytap_smarthome_LaunchActivity",
+    "com_heytap_smarthome_com_heytap_smarthome_LaunchActivity",
+    "com_heytap_smarthome_LauncherActivity",
+    "com_heytap_smarthome_com_heytap_smarthome_LauncherActivity"
+  ],
+  "com.meizu.smarthome": [
+    "com_meizu_smarthome",
+    "com_meizu_smarthome_MainActivity",
+    "com_meizu_smarthome_com_meizu_smarthome_MainActivity"
+  ],
+  "com.miui.notes": [
+    "com_miui_notes",
+    "com_miui_notes_NotesListActivity",
+    "com_miui_notes_com_miui_notes_ui_NotesListActivity"
+  ],
+  "com.oneplus.note": [
+    "com_oneplus_note",
+    "com_oneplus_note_MainActivity",
+    "com_oneplus_note_com_oneplus_note_ui_MainActivity",
+    "com_oneplus_note_com_nearme_note_main_MainActivity"
+  ],
+  "com.nearme.note": [
+    "com_nearme_note",
+    "com_nearme_note_AllNoteActivity",
+    "com_nearme_note_com_nearme_note_view_AllNoteActivity"
+  ],
+  "com.samsung.android.app.notes": [
+    "com_samsung_android_app_notes",
+    "com_samsung_android_app_notes_MemoListActivity",
+    "com_samsung_android_app_notes_com_samsung_android_app_notes_memolist_MemoListActivity",
+    "com_samsung_android_app_notes_SearchListActivity",
+    "com_samsung_android_app_notes_com_samsung_android_app_notes_memolist_SearchListActivity"
+  ],
+  "com.coloros.note": [
+    "com_coloros_note",
+    "com_coloros_note_AllNoteActivity",
+    "com_coloros_note_com_nearme_note_view_AllNoteActivity",
+    "com_coloros_note_MainActivity",
+    "com_coloros_note_com_nearme_note_main_MainActivity"
+  ],
+  "com.smartisanos.notes": [
+    "com_smartisanos_notes",
+    "com_smartisanos_notes_NotesActivity",
+    "com_smartisanos_notes_com_smartisanos_notes_NotesActivity"
+  ],
+  "com.meizu.notepaper": [
+    "com_meizu_notepaper",
+    "com_meizu_notepaper_NotePaperActivity",
+    "com_meizu_notepaper_com_meizu_flyme_notepaper_app_NotePaperActivity"
+  ],
+  "com.sprd.sprdnote": [
+    "com_sprd_sprdnote",
+    "com_sprd_sprdnote_NoteActivity",
+    "com_sprd_sprdnote_com_sprd_sprdnote_NoteActivity"
+  ],
+  "com.android.notes": [
+    "com_android_notes",
+    "com_android_notes_Notes",
+    "com_android_notes_com_android_notes_Notes"
+  ],
+  "com.motorola.stylus": [
+    "com_motorola_stylus",
+    "com_motorola_stylus_NoteManagerActivity",
+    "com_motorola_stylus_com_motorola_stylus_manager_NoteManagerActivity"
+  ],
+  "com.sec.android.gallery3d": [
+    "com_sec_android_gallery3d",
+    "com_sec_android_gallery3d_Gallery",
+    "com_sec_android_gallery3d_com_sec_android_gallery3d_app_Gallery",
+    "com_sec_android_gallery3d_GalleryActivity",
+    "com_sec_android_gallery3d_com_sec_android_gallery3d_app_GalleryActivity",
+    "com_sec_android_gallery3d_GalleryOpaqueActivity",
+    "com_sec_android_gallery3d_com_sec_android_gallery3d_app_GalleryOpaqueActivity",
+    "com_sec_android_gallery3d_com_samsung_android_gallery_app_activity_GalleryActivity"
+  ],
+  "com.android.gallery": [
+    "com_android_gallery",
+    "com_android_gallery_GalleryPicker",
+    "com_android_gallery_com_android_camera_GalleryPicker"
+  ],
+  "com.google.android.gallery3d": [
+    "com_google_android_gallery3d",
+    "com_google_android_gallery3d_GalleryActivity",
+    "com_google_android_gallery3d_com_android_gallery3d_app_GalleryActivity",
+    "com_google_android_gallery3d_Gallery",
+    "com_google_android_gallery3d_com_android_gallery3d_app_Gallery"
+  ],
+  "com.htc.album": [
+    "com_htc_album",
+    "com_htc_album_ActivityMainTabHost",
+    "com_htc_album_com_htc_album_AlbumMain_ActivityMainTabHost"
+  ],
+  "com.meizu.media.gallery": [
+    "com_meizu_media_gallery",
+    "com_meizu_media_gallery_GalleryActivity",
+    "com_meizu_media_gallery_com_meizu_media_gallery_GalleryActivity"
+  ],
+  "com.motorola.MotGallery2": [
+    "com_motorola_MotGallery2",
+    "com_motorola_MotGallery2_GalleryActivity",
+    "com_motorola_MotGallery2_com_android_gallery3d_app_GalleryActivity"
+  ],
+  "com.sonyericsson.album": [
+    "com_sonyericsson_album",
+    "com_sonyericsson_album_MainActivity",
+    "com_sonyericsson_album_com_sonyericsson_album_MainActivity"
+  ],
+  "com.coloros.gallery3d": [
+    "com_coloros_gallery3d",
+    "com_coloros_gallery3d_Gallery",
+    "com_coloros_gallery3d_com_oppo_gallery3d_app_Gallery",
+    "com_coloros_gallery3d_MainActivity",
+    "com_coloros_gallery3d_com_coloros_gallery3d_app_MainActivity"
+  ],
+  "com.oneplus.gallery": [
+    "com_oneplus_gallery",
+    "com_oneplus_gallery_OPGalleryActivity",
+    "com_oneplus_gallery_com_oneplus_gallery_OPGalleryActivity",
+    "com_oneplus_gallery_MainActivity",
+    "com_oneplus_gallery_com_oneplus_gallery_app_MainActivity",
+    "com_oneplus_gallery_com_coloros_gallery3d_app_MainActivity"
+  ],
+  "jp.co.sharp.android.picturemanager": [
+    "jp_co_sharp_android_picturemanager",
+    "jp_co_sharp_android_picturemanager_PictureManager",
+    "jp_co_sharp_android_picturemanager_jp_co_sharp_android_picturemanager_media_PictureManager"
+  ],
+  "com.huawei.photos": [
+    "com_huawei_photos",
+    "com_huawei_photos_GalleryMain",
+    "com_huawei_photos_com_huawei_gallery_app_GalleryMain"
+  ],
+  "com.vivo.gallery": [
+    "com_vivo_gallery",
+    "com_vivo_gallery_GalleryTabActivity",
+    "com_vivo_gallery_com_android_gallery3d_vivo_GalleryTabActivity"
+  ],
+  "com.fm.media.gallery.sony": [
+    "com_fm_media_gallery_sony",
+    "com_fm_media_gallery_sony_GalleryActivity",
+    "com_fm_media_gallery_sony_com_meizu_media_gallery_GalleryActivity"
+  ],
+  "com.motorola.cn.gallery": [
+    "com_motorola_cn_gallery",
+    "com_motorola_cn_gallery_GalleryActivity",
+    "com_motorola_cn_gallery_com_motorola_cn_gallery_app_GalleryActivity"
+  ],
+  "org.fossify.gallery": [
+    "org_fossify_gallery",
+    "org_fossify_gallery_Green",
+    "org_fossify_gallery_org_fossify_gallery_activities_SplashActivity_Green"
+  ],
+  "org.lineageos.glimpse": [
+    "org_lineageos_glimpse",
+    "org_lineageos_glimpse_MainActivity",
+    "org_lineageos_glimpse_org_lineageos_glimpse_MainActivity"
+  ],
+  "org.calyxos.glimpse": [
+    "org_calyxos_glimpse",
+    "org_calyxos_glimpse_MainActivity",
+    "org_calyxos_glimpse_org_lineageos_glimpse_MainActivity"
+  ],
+  "com.android.email": [
+    "com_android_email",
+    "com_android_email_Welcome",
+    "com_android_email_com_android_email_activity_Welcome",
+    "com_android_email_EmailActivity",
+    "com_android_email_com_android_email_activity_EmailActivity",
+    "com_android_email_GuideActivity",
+    "com_android_email_com_kingsoft_email_activity_setup_GuideActivity",
+    "com_android_email_WelcomeActivity",
+    "com_android_email_com_android_email_login_activity_WelcomeActivity",
+    "com_android_email_HomeActivity",
+    "com_android_email_com_wps_multiwindow_main_HomeActivity"
+  ],
+  "com.google.android.email": [
+    "com_google_android_email",
+    "com_google_android_email_Welcome",
+    "com_google_android_email_com_android_email_activity_Welcome"
+  ],
+  "com.htc.android.mail": [
+    "com_htc_android_mail",
+    "com_htc_android_mail_MailListTab",
+    "com_htc_android_mail_com_htc_android_mail_MailListTab",
+    "com_htc_android_mail_MultipleActivitiesMain",
+    "com_htc_android_mail_com_htc_android_mail_MultipleActivitiesMain"
+  ],
+  "com.motorola.blur.email": [
+    "com_motorola_blur_email",
+    "com_motorola_blur_email_ViewFolderActivity",
+    "com_motorola_blur_email_com_motorola_blur_email_mailbox_ViewFolderActivity",
+    "com_motorola_blur_email_MailListActivity",
+    "com_motorola_blur_email_com_motorola_blur_email_mailbox_MailListActivity"
+  ],
+  "com.motorola.motoemail": [
+    "com_motorola_motoemail",
+    "com_motorola_motoemail_Welcome",
+    "com_motorola_motoemail_com_android_email_activity_Welcome"
+  ],
+  "com.samsung.android.email.provider": [
+    "com_samsung_android_email_provider",
+    "com_samsung_android_email_provider_MessageListXL",
+    "com_samsung_android_email_provider_com_samsung_android_email_ui_activity_MessageListXL"
+  ],
+  "com.sonymobile.email": [
+    "com_sonymobile_email",
+    "com_sonymobile_email_Welcome",
+    "com_sonymobile_email_com_sonymobile_email_activity_Welcome"
+  ],
+  "com.netease.mobimail.oneplus": [
+    "com_netease_mobimail_oneplus",
+    "com_netease_mobimail_oneplus_LaunchActivity",
+    "com_netease_mobimail_oneplus_com_netease_mobimail_activity_LaunchActivity"
+  ],
+  "com.vivo.email": [
+    "com_vivo_email",
+    "com_vivo_email_Welcome",
+    "com_vivo_email_com_vivo_email_activity_Welcome"
+  ],
+  "com.fm.email.sony": [
+    "com_fm_email_sony",
+    "com_fm_email_sony_EmailActivity",
+    "com_fm_email_sony_com_android_email_activity_EmailActivity"
+  ],
+  "com.finshell.wallet": [
+    "com_finshell_wallet",
+    "com_finshell_wallet_SplashActivity",
+    "com_finshell_wallet_com_nearme_wallet_SplashActivity"
+  ],
+  "com.mipay.wallet": [
+    "com_mipay_wallet",
+    "com_mipay_wallet_MipayEntryActivity",
+    "com_mipay_wallet_com_mipay_wallet_ui_MipayEntryActivity",
+    "com_mipay_wallet_MiFinanceActivity",
+    "com_mipay_wallet_com_xiaomi_jr_app_MiFinanceActivity"
+  ],
+  "com.samsung.android.spay": [
+    "com_samsung_android_spay",
+    "com_samsung_android_spay_SpayMainActivity",
+    "com_samsung_android_spay_com_samsung_android_spay_ui_SpayMainActivity"
+  ],
+  "com.smartisanos.wallet": [
+    "com_smartisanos_wallet",
+    "com_smartisanos_wallet_WalletMainActivity",
+    "com_smartisanos_wallet_com_smartisanos_wallet_WalletMainActivity"
+  ],
+  "com.meizu.mznfcpay": [
+    "com_meizu_mznfcpay",
+    "com_meizu_mznfcpay_HomeActivity",
+    "com_meizu_mznfcpay_com_meizu_mznfcpay_homepage_HomeActivity"
+  ],
+  "com.huawei.wallet": [
+    "com_huawei_wallet",
+    "com_huawei_wallet_MainActivity",
+    "com_huawei_wallet_com_huawei_wallet_view_MainActivity"
+  ],
+  "com.vivo.wallet": [
+    "com_vivo_wallet",
+    "com_vivo_wallet_StartPageActivity",
+    "com_vivo_wallet_com_vivo_wallet_StartPageActivity"
+  ],
+  "com.motorola.cn.wallet": [
+    "com_motorola_cn_wallet",
+    "com_motorola_cn_wallet_MainActivity",
+    "com_motorola_cn_wallet_com_motorola_cn_wallet_MainActivity"
+  ],
+  "com.lenovo.fm": [
+    "com_lenovo_fm",
+    "com_lenovo_fm_RadioActivity",
+    "com_lenovo_fm_com_lenovo_fm_RadioActivity"
+  ],
+  "com.android.fmradio": [
+    "com_android_fmradio",
+    "com_android_fmradio_FmMainActivity",
+    "com_android_fmradio_component_qiku_FmMainActivity",
+    "com_android_fmradio_com_android_fmradio_FmMainActivity"
+  ],
+  "com.miui.fm": [
+    "com_miui_fm",
+    "com_miui_fm_FmActivity",
+    "com_miui_fm_com_miui_fmradio_FmActivity",
+    "com_miui_fm_WelcomeActivity",
+    "com_miui_fm_fm_qingting_qtradio_WelcomeActivity"
+  ],
+  "com.sec.android.app.fm": [
+    "com_sec_android_app_fm",
+    "com_sec_android_app_fm_MainActivity",
+    "com_sec_android_app_fm_com_sec_android_app_fm_MainActivity"
+  ],
+  "com.vivo.FMRadio": [
+    "com_vivo_FMRadio",
+    "com_vivo_FMRadio_FMRadio",
+    "com_vivo_FMRadio_com_vivo_FMRadio_FMRadio"
+  ],
+  "com.caf.fmradio": [
+    "com_caf_fmradio",
+    "com_caf_fmradio_FMRadio",
+    "com_caf_fmradio_com_caf_fmradio_FMRadio"
+  ],
+  "com.huawei.android.FMRadio": [
+    "com_huawei_android_FMRadio",
+    "com_huawei_android_FMRadio_PageActivity",
+    "com_huawei_android_FMRadio_com_huawei_FMRadio_page_PageActivity"
+  ],
+  "com.motorola.fmplayer": [
+    "com_motorola_fmplayer",
+    "com_motorola_fmplayer_ChangeThemeActivity",
+    "com_motorola_fmplayer_com_motorola_fmplayer_ChangeThemeActivity"
+  ],
+  "com.xiaomi.scanner": [
+    "com_xiaomi_scanner",
+    "com_xiaomi_scanner_ScanActivity",
+    "com_xiaomi_scanner_com_xiaomi_scanner_app_ScanActivity"
+  ],
+  "com.miui.barcodescanner": [
+    "com_miui_barcodescanner",
+    "com_miui_barcodescanner_CaptureActivity",
+    "com_miui_barcodescanner_com_miui_barcodescanner_activity_CaptureActivity"
+  ],
+  "com.lenovo.motorola.argus.camera": [
+    "com_lenovo_motorola_argus_camera",
+    "com_lenovo_motorola_argus_camera_CameraLauncher",
+    "com_lenovo_motorola_argus_camera_com_lenovo_motorola_argus_camera_CameraLauncher"
+  ],
+  "com.flyme.scanner": [
+    "com_flyme_scanner",
+    "com_flyme_scanner_SplashScanActivity",
+    "com_flyme_scanner_com_flyme_scanner_SplashScanActivity"
+  ],
+  "com.coloros.ocrscanner": [
+    "com_coloros_ocrscanner",
+    "com_coloros_ocrscanner_CameraActivity",
+    "com_coloros_ocrscanner_com_oplus_scanner_ui_main_CameraActivity"
+  ],
+  "com.xiaomi.gamecenter": [
+    "com_xiaomi_gamecenter",
+    "com_xiaomi_gamecenter_MainTabActivity",
+    "com_xiaomi_gamecenter_com_xiaomi_gamecenter_ui_MainTabActivity"
+  ],
+  "com.nearme.gamecenter": [
+    "com_nearme_gamecenter",
+    "com_nearme_gamecenter_SplashActivity",
+    "com_nearme_gamecenter_com_nearme_gamecenter_ui_activity_SplashActivity",
+    "com_nearme_gamecenter_DynamicAliasFive",
+    "com_nearme_gamecenter_com_nearme_gamecenter_DynamicAliasFive"
+  ],
+  "com.oneplus.gamespace": [
+    "com_oneplus_gamespace",
+    "com_oneplus_gamespace_MainActivity",
+    "com_oneplus_gamespace_com_oneplus_gamespace_ui_main_MainActivity"
+  ],
+  "com.samsung.android.game.gamehome": [
+    "com_samsung_android_game_gamehome",
+    "com_samsung_android_game_gamehome_StartActivityCN",
+    "com_samsung_android_game_gamehome_com_samsung_android_game_gamehome_activity_StartActivityCN"
+  ],
+  "com.huawei.gamebox": [
+    "com_huawei_gamebox",
+    "com_huawei_gamebox_GameBoxActivity",
+    "com_huawei_gamebox_com_huawei_gamebox_GameBoxActivity"
+  ],
+  "com.vivo.game": [
+    "com_vivo_game",
+    "com_vivo_game_LogoActivity",
+    "com_vivo_game_com_vivo_game_ui_LogoActivity"
+  ],
+  "com.motorola.gamemode": [
+    "com_motorola_gamemode",
+    "com_motorola_gamemode_GameCenterActivity",
+    "com_motorola_gamemode_com_motorola_gamemode_ui_launcher_main_GameCenterActivity"
+  ],
+  "com.meizu.flyme.gamecenter": [
+    "com_meizu_flyme_gamecenter",
+    "com_meizu_flyme_gamecenter_GameMainActivity",
+    "com_meizu_flyme_gamecenter_com_meizu_flyme_gamecenter_activity_GameMainActivity"
+  ],
+  "com.oplus.games": [
+    "com_oplus_games",
+    "com_oplus_games_MainGameActivity",
+    "com_oplus_games_com_oplus_games_ui_main_MainGameActivity",
+    "com_oplus_games_StartActivity",
+    "com_oplus_games_com_oplus_assistant_activity_StartActivity",
+    "com_oplus_games_SpeedUpStartActivity",
+    "com_oplus_games_com_oplus_assistant_activity_SpeedUpStartActivity"
+  ],
+  "com.android2.calculator3": [
+    "com_android2_calculator3",
+    "com_android2_calculator3_Calculator",
+    "com_android2_calculator3_com_android2_calculator3_Calculator",
+    "com_android2_calculator3_com_xlythe_calculator_material_Calculator"
+  ],
+  "com.htc.calculator": [
+    "com_htc_calculator",
+    "com_htc_calculator_Calculator",
+    "com_htc_calculator_com_htc_calculator_Calculator"
+  ],
+  "com.meizu.flyme.calculator": [
+    "com_meizu_flyme_calculator",
+    "com_meizu_flyme_calculator_Calculator",
+    "com_meizu_flyme_calculator_com_meizu_flyme_calculator_Calculator",
+    "com_meizu_flyme_calculator_CalculatorActivity",
+    "com_meizu_flyme_calculator_com_meizu_flyme_calculator_CalculatorActivity"
+  ],
+  "com.sec.android.app.popupcalculator": [
+    "com_sec_android_app_popupcalculator",
+    "com_sec_android_app_popupcalculator_Calculator",
+    "com_sec_android_app_popupcalculator_com_sec_android_app_popupcalculator_Calculator"
+  ],
+  "com.oneplus.calculator": [
+    "com_oneplus_calculator",
+    "com_oneplus_calculator_Calculator",
+    "com_oneplus_calculator_com_oneplus_calculator_Calculator",
+    "com_oneplus_calculator_com_android_calculator2_Calculator"
+  ],
+  "com.coloros.calculator": [
+    "com_coloros_calculator",
+    "com_coloros_calculator_Calculator",
+    "com_coloros_calculator_com_android_calculator2_Calculator"
+  ],
+  "com.smartisanos.calculator": [
+    "com_smartisanos_calculator",
+    "com_smartisanos_calculator_Calculator",
+    "com_smartisanos_calculator_com_smartisanos_calculator_Calculator"
+  ],
+  "com.huawei.calculator": [
+    "com_huawei_calculator",
+    "com_huawei_calculator_Calculator",
+    "com_huawei_calculator_com_huawei_calculator_Calculator"
+  ],
+  "com.android.bbkcalculator": [
+    "com_android_bbkcalculator",
+    "com_android_bbkcalculator_Calculator",
+    "com_android_bbkcalculator_com_android_bbkcalculator_Calculator"
+  ],
+  "com.sonymobile.exactcalculator": [
+    "com_sonymobile_exactcalculator",
+    "com_sonymobile_exactcalculator_Calculator",
+    "com_sonymobile_exactcalculator_com_sonymobile_exactcalculator_Calculator"
+  ],
+  "com.motorola.cn.calculator": [
+    "com_motorola_cn_calculator",
+    "com_motorola_cn_calculator_Calculator",
+    "com_motorola_cn_calculator_com_motorola_cn_calculator_Calculator"
+  ],
+  "com.android.browser": [
+    "com_android_browser",
+    "com_android_browser_BrowserActivity",
+    "com_android_browser_com_android_browser_BrowserActivity",
+    "com_android_browser_Main",
+    "com_android_browser_com_google_android_apps_chrome_Main",
+    "com_android_browser_PermissionCheckActivity",
+    "com_android_browser_com_android_browser_PermissionCheckActivity",
+    "com_android_browser_com_android_browser_permission_PermissionCheckActivity",
+    "com_android_browser_SplashActivity",
+    "com_android_browser_com_tencent_mtt_SplashActivity",
+    "com_android_browser_com_android_browser_launch_SplashActivity",
+    "com_android_browser_BrowserLaunchActivity",
+    "com_android_browser_com_android_browser_BrowserLaunchActivity"
+  ],
+  "com.google.android.browser": [
+    "com_google_android_browser",
+    "com_google_android_browser_BrowserActivity",
+    "com_google_android_browser_com_android_browser_BrowserActivity"
+  ],
+  "org.cyanogenmod.gello.browser": [
+    "org_cyanogenmod_gello_browser",
+    "org_cyanogenmod_gello_browser_BrowserLauncher",
+    "org_cyanogenmod_gello_browser_com_android_browser_BrowserLauncher"
+  ],
+  "com.vivo.browser": [
+    "com_vivo_browser",
+    "com_vivo_browser_BrowserActivity",
+    "com_vivo_browser_com_vivo_browser_BrowserActivity"
+  ],
+  "com.sec.android.app.sbrowser": [
+    "com_sec_android_app_sbrowser",
+    "com_sec_android_app_sbrowser_SBrowserMainActivity",
+    "com_sec_android_app_sbrowser_com_sec_android_app_sbrowser_SBrowserMainActivity"
+  ],
+  "com.heytap.browser": [
+    "com_heytap_browser",
+    "com_heytap_browser_BrowserActivity",
+    "com_heytap_browser_com_android_browser_BrowserActivity"
+  ],
+  "com.huawei.browser": [
+    "com_huawei_browser",
+    "com_huawei_browser_Main2",
+    "com_huawei_browser_com_huawei_browser_Main2"
+  ],
+  "com.qihoo.sonybrowser": [
+    "com_qihoo_sonybrowser",
+    "com_qihoo_sonybrowser_SplashActivity",
+    "com_qihoo_sonybrowser_com_android_browser_SplashActivity"
+  ],
+  "com.zui.browser": [
+    "com_zui_browser",
+    "com_zui_browser_BrowserActivity",
+    "com_zui_browser_com_lenovo_browser_BrowserActivity"
+  ],
+  "org.lineageos.jelly": [
+    "org_lineageos_jelly",
+    "org_lineageos_jelly_MainActivity",
+    "org_lineageos_jelly_org_lineageos_jelly_MainActivity"
+  ],
+  "jp.co.sony.mc.browser": [
+    "jp_co_sony_mc_browser",
+    "jp_co_sony_mc_browser_MainActivity",
+    "jp_co_sony_mc_browser_jp_co_sony_mc_browser_MainActivity"
+  ],
+  "com.miui.securitycenter": [
+    "com_miui_securitycenter",
+    "com_miui_securitycenter_MainActivity",
+    "com_miui_securitycenter_com_miui_securityscan_MainActivity"
+  ],
+  "com.oneplus.security": [
+    "com_oneplus_security",
+    "com_oneplus_security_SecurityMainActivity",
+    "com_oneplus_security_com_oneplus_security_view_SecurityMainActivity"
+  ],
+  "com.coloros.safecenter": [
+    "com_coloros_safecenter",
+    "com_coloros_safecenter_FakeActivity",
+    "com_coloros_safecenter_com_coloros_safecenter_FakeActivity"
+  ],
+  "com.huawei.systemmanager": [
+    "com_huawei_systemmanager",
+    "com_huawei_systemmanager_MainScreenActivity",
+    "com_huawei_systemmanager_com_huawei_systemmanager_mainscreen_MainScreenActivity"
+  ],
+  "com.android.spare_parts": [
+    "com_android_spare_parts",
+    "com_android_spare_parts_SpareParts",
+    "com_android_spare_parts_com_android_spare_parts_SpareParts"
+  ],
+  "com.samsung.android.sm_cn": [
+    "com_samsung_android_sm_cn",
+    "com_samsung_android_sm_cn_SmartManagerDashBoardActivity",
+    "com_samsung_android_sm_cn_com_samsung_android_sm_ui_cstyleboard_SmartManagerDashBoardActivity"
+  ],
+  "com.coloros.phonemanager": [
+    "com_coloros_phonemanager",
+    "com_coloros_phonemanager_FakeActivity",
+    "com_coloros_phonemanager_com_coloros_phonemanager_FakeActivity",
+    "com_coloros_phonemanager_com_oplus_phonemanager_FakeActivity"
+  ],
+  "com.smartisanos.security": [
+    "com_smartisanos_security",
+    "com_smartisanos_security_MainActivity",
+    "com_smartisanos_security_com_smartisanos_securitycenter_MainActivity"
+  ],
+  "com.iqoo.secure": [
+    "com_iqoo_secure",
+    "com_iqoo_secure_MainActivity",
+    "com_iqoo_secure_com_iqoo_secure_MainActivity",
+    "com_iqoo_secure_MainGuideActivity",
+    "com_iqoo_secure_com_iqoo_secure_MainGuideActivity"
+  ],
+  "com.motorola.deviceguard": [
+    "com_motorola_deviceguard",
+    "com_motorola_deviceguard_PortalActivity",
+    "com_motorola_deviceguard_com_motorola_deviceguard_portal_activity_PortalActivity"
+  ],
+  "com.motorola.deviceshield": [
+    "com_motorola_deviceshield",
+    "com_motorola_deviceshield_MainActivity",
+    "com_motorola_deviceshield_com_motorola_deviceshield_activity_MainActivity"
+  ],
+  "com.zte.heartyservice": [
+    "com_zte_heartyservice",
+    "com_zte_heartyservice_HeartServiceActivityLauncher",
+    "com_zte_heartyservice_com_zte_heartyservice_main_HeartServiceActivityLauncher"
+  ],
+  "com.sec.android.app.shealth": [
+    "com_sec_android_app_shealth",
+    "com_sec_android_app_shealth_HomeMainActivity",
+    "com_sec_android_app_shealth_com_samsung_android_app_shealth_home_HomeMainActivity"
+  ],
+  "com.heytap.health": [
+    "com_heytap_health",
+    "com_heytap_health_LaunchActivity",
+    "com_heytap_health_com_heytap_health_oobe_LaunchActivity"
+  ],
+  "com.vivo.health": [
+    "com_vivo_health",
+    "com_vivo_health_GuideActivity",
+    "com_vivo_health_com_vivo_health_main_activity_GuideActivity"
+  ],
+  "com.zui.zhealthy": [
+    "com_zui_zhealthy",
+    "com_zui_zhealthy_NewMainActivity",
+    "com_zui_zhealthy_com_zui_zhealthy_newpage_NewMainActivity"
+  ],
+  "com.miui.bugreport": [
+    "com_miui_bugreport",
+    "com_miui_bugreport_MainTabActivity",
+    "com_miui_bugreport_com_miui_bugreport_ui_MainTabActivity"
+  ],
+  "com.sonymobile.support": [
+    "com_sonymobile_support",
+    "com_sonymobile_support_InAppSupportLauncher",
+    "com_sonymobile_support_com_sonymobile_support_InAppSupportLauncher"
+  ],
+  "com.oneplus.opbugreport": [
+    "com_oneplus_opbugreport",
+    "com_oneplus_opbugreport_OPUploadReport",
+    "com_oneplus_opbugreport_com_oneplus_opbugreport_OPUploadReport"
+  ],
+  "com.coloros.logkit": [
+    "com_coloros_logkit",
+    "com_coloros_logkit_MainAliasActivity",
+    "com_coloros_logkit_com_coloros_logkit_activity_MainAliasActivity"
+  ],
+  "com.oplus.logkit": [
+    "com_oplus_logkit",
+    "com_oplus_logkit_MainAliasActivity",
+    "com_oplus_logkit_com_oplus_logkit_activity_MainAliasActivity"
+  ],
+  "com.htc.android.worldclock": [
+    "com_htc_android_worldclock",
+    "com_htc_android_worldclock_WorldClockTabControl",
+    "com_htc_android_worldclock_com_htc_android_worldclock_WorldClockTabControl"
+  ],
+  "com.android.alarmclock": [
+    "com_android_alarmclock",
+    "com_android_alarmclock_DeskClock",
+    "com_android_alarmclock_com_meizu_flyme_alarmclock_DeskClock"
+  ],
+  "com.android.BBKClock": [
+    "com_android_BBKClock",
+    "com_android_BBKClock_Timer",
+    "com_android_BBKClock_com_android_BBKClock_Timer"
+  ],
+  "com.sec.android.app.clockpackage": [
+    "com_sec_android_app_clockpackage",
+    "com_sec_android_app_clockpackage_ClockPackage",
+    "com_sec_android_app_clockpackage_com_sec_android_app_clockpackage_ClockPackage"
+  ],
+  "com.sonyericsson.organizer": [
+    "com_sonyericsson_organizer",
+    "com_sonyericsson_organizer_Organizer",
+    "com_sonyericsson_organizer_com_sonyericsson_organizer_Organizer"
+  ],
+  "com.oneplus.deskclock": [
+    "com_oneplus_deskclock",
+    "com_oneplus_deskclock_DeskClock",
+    "com_oneplus_deskclock_com_oneplus_deskclock_DeskClock",
+    "com_oneplus_deskclock_AlarmClock",
+    "com_oneplus_deskclock_com_oplus_alarmclock_AlarmClock"
+  ],
+  "com.coloros.alarmclock": [
+    "com_coloros_alarmclock",
+    "com_coloros_alarmclock_AlarmClock",
+    "com_coloros_alarmclock_com_coloros_alarmclock_AlarmClock",
+    "com_coloros_alarmclock_com_oplus_alarmclock_AlarmClock"
+  ],
+  "com.smartisanos.clock": [
+    "com_smartisanos_clock",
+    "com_smartisanos_clock_ClockActivity",
+    "com_smartisanos_clock_com_smartisanos_clock_activity_ClockActivity"
+  ],
+  "com.motorola.cn.deskclock": [
+    "com_motorola_cn_deskclock",
+    "com_motorola_cn_deskclock_DeskClock",
+    "com_motorola_cn_deskclock_com_motorola_cn_deskclock_DeskClock"
+  ],
+  "com.lge.clock": [
+    "com_lge_clock",
+    "com_lge_clock_AlarmClockActivity",
+    "com_lge_clock_com_lge_clock_AlarmClockActivity"
+  ],
+  "zte.com.cn.alarmclock": [
+    "zte_com_cn_alarmclock",
+    "zte_com_cn_alarmclock_AlarmClockActivity",
+    "zte_com_cn_alarmclock_zte_com_cn_alarmclock_activity_AlarmClockActivity"
+  ],
+  "com.android.fileexplorer": [
+    "com_android_fileexplorer",
+    "com_android_fileexplorer_FileExplorerTabActivity",
+    "com_android_fileexplorer_com_android_fileexplorer_FileExplorerTabActivity",
+    "com_android_fileexplorer_MainActivity",
+    "com_android_fileexplorer_com_android_fileexplorer_MainActivity"
+  ],
+  "com.oneplus.filemanager": [
+    "com_oneplus_filemanager",
+    "com_oneplus_filemanager_HomePageActivity",
+    "com_oneplus_filemanager_com_oneplus_filemanager_HomePageActivity",
+    "com_oneplus_filemanager_MainActivity",
+    "com_oneplus_filemanager_com_oplus_filemanager_main_ui_MainActivity"
+  ],
+  "com.huawei.hidisk": [
+    "com_huawei_hidisk",
+    "com_huawei_hidisk_FileManager",
+    "com_huawei_hidisk_com_huawei_hidisk_filemanager_FileManager",
+    "com_huawei_hidisk_NewHiSyncSettingAliasActivity",
+    "com_huawei_hidisk_com_huawei_android_hicloud_ui_activity_NewHiSyncSettingAliasActivity"
+  ],
+  "com.huawei.filemanager": [
+    "com_huawei_filemanager",
+    "com_huawei_filemanager_FileManager",
+    "com_huawei_filemanager_com_huawei_hidisk_filemanager_FileManager"
+  ],
+  "com.nbc.filemanager": [
+    "com_nbc_filemanager",
+    "com_nbc_filemanager_FileManager",
+    "com_nbc_filemanager_com_fihtdc_filemanager_FileManager"
+  ],
+  "com.sec.android.app.myfiles": [
+    "com_sec_android_app_myfiles",
+    "com_sec_android_app_myfiles_MainActivity",
+    "com_sec_android_app_myfiles_com_sec_android_app_myfiles_external_ui_MainActivity",
+    "com_sec_android_app_myfiles_ForMyFilesAppIconInHomeScreenActivity",
+    "com_sec_android_app_myfiles_com_sec_android_app_myfiles_ui_ForMyFilesAppIconInHomeScreenActivity",
+    "com_sec_android_app_myfiles_com_sec_android_app_myfiles_ui_MainActivity"
+  ],
+  "com.coloros.filemanager": [
+    "com_coloros_filemanager",
+    "com_coloros_filemanager_MainActivity",
+    "com_coloros_filemanager_com_coloros_filemanager_filerefactor_ui_main_MainActivity",
+    "com_coloros_filemanager_SplashActivity",
+    "com_coloros_filemanager_com_coloros_filemanager_ad_SplashActivity",
+    "com_coloros_filemanager_Main",
+    "com_coloros_filemanager_com_coloros_filemanager_Main",
+    "com_coloros_filemanager_com_oplus_filemanager_main_ui_MainActivity"
+  ],
+  "com.smartisanos.filemanager": [
+    "com_smartisanos_filemanager",
+    "com_smartisanos_filemanager_MainActivity",
+    "com_smartisanos_filemanager_com_smartisan_filemanager_MainActivity"
+  ],
+  "com.android.filemanager": [
+    "com_android_filemanager",
+    "com_android_filemanager_FileManagerActivity",
+    "com_android_filemanager_com_android_filemanager_FileManagerActivity"
+  ],
+  "com.zui.filemanager": [
+    "com_zui_filemanager",
+    "com_zui_filemanager_MainActivity",
+    "com_zui_filemanager_com_zui_filemanager_MainActivity"
+  ],
+  "zte.com.cn.filer": [
+    "zte_com_cn_filer",
+    "zte_com_cn_filer_FileMgrActivity",
+    "zte_com_cn_filer_zte_com_cn_filer_FileMgrActivity"
+  ],
+  "com.meizu.filemanager": [
+    "com_meizu_filemanager",
+    "com_meizu_filemanager_HomeActivity",
+    "com_meizu_filemanager_com_meizu_flyme_filemanager_activity_HomeActivity"
+  ],
+  "com.heytap.cloud": [
+    "com_heytap_cloud",
+    "com_heytap_cloud_OPCloudSettingsActivity",
+    "com_heytap_cloud_com_heytap_cloud_activity_OPCloudSettingsActivity",
+    "com_heytap_cloud_CloudSettingsActivity",
+    "com_heytap_cloud_com_heytap_cloud_activity_CloudSettingsActivity",
+    "com_heytap_cloud_CloudLauncherActivity",
+    "com_heytap_cloud_com_heytap_cloud_home_ui_CloudLauncherActivity"
+  ],
+  "com.bbk.cloud": [
+    "com_bbk_cloud",
+    "com_bbk_cloud_BBKCloudHomeScreen",
+    "com_bbk_cloud_com_bbk_cloud_activities_BBKCloudHomeScreen"
+  ],
+  "com.lenovo.leos.cloud.sync": [
+    "com_lenovo_leos_cloud_sync",
+    "com_lenovo_leos_cloud_sync_V5SplashActivity",
+    "com_lenovo_leos_cloud_sync_com_lenovo_leos_cloud_sync_UIv5_V5SplashActivity"
+  ],
+  "am.sunrise.android.calendar": [
+    "am_sunrise_android_calendar",
+    "am_sunrise_android_calendar_HomeActivity",
+    "am_sunrise_android_calendar_am_sunrise_android_calendar_ui_HomeActivity"
+  ],
+  "com.oneplus.calendar": [
+    "com_oneplus_calendar",
+    "com_oneplus_calendar_AllInOneActivity",
+    "com_oneplus_calendar_com_android_calendar_AllInOneActivity"
+  ],
+  "com.htc.calendar": [
+    "com_htc_calendar",
+    "com_htc_calendar_CalendarActivityMain",
+    "com_htc_calendar_com_htc_calendar_CalendarActivityMain"
+  ],
+  "com.lenovo.android.calendar": [
+    "com_lenovo_android_calendar",
+    "com_lenovo_android_calendar_SplashActivity",
+    "com_lenovo_android_calendar_com_lenovo_android_calendar_SplashActivity"
+  ],
+  "com.sonymobile.calendar": [
+    "com_sonymobile_calendar",
+    "com_sonymobile_calendar_LaunchActivity",
+    "com_sonymobile_calendar_com_sonymobile_calendar_LaunchActivity"
+  ],
+  "cn.nubia.calendar.preset": [
+    "cn_nubia_calendar_preset",
+    "cn_nubia_calendar_preset_AllInOneActivity",
+    "cn_nubia_calendar_preset_cn_nubia_calendar_AllInOneActivity"
+  ],
+  "com.bbk.calendar": [
+    "com_bbk_calendar",
+    "com_bbk_calendar_MainActivity",
+    "com_bbk_calendar_com_bbk_calendar_MainActivity"
+  ],
+  "com.lenovo.calendar": [
+    "com_lenovo_calendar",
+    "com_lenovo_calendar_SplashActivity",
+    "com_lenovo_calendar_com_lenovo_calendar_splashpic_SplashActivity"
+  ],
+  "com.zui.calendar": [
+    "com_zui_calendar",
+    "com_zui_calendar_MainActivity",
+    "com_zui_calendar_com_zui_calendar_MainActivity"
+  ],
+  "com.samsung.android.calendar": [
+    "com_samsung_android_calendar",
+    "com_samsung_android_calendar_MainActivity",
+    "com_samsung_android_calendar_com_samsung_android_app_calendar_activity_MainActivity",
+    "com_samsung_android_calendar_com_samsung_android_calendar_activity_MainActivity"
+  ],
+  "com.coloros.calendar": [
+    "com_coloros_calendar",
+    "com_coloros_calendar_AllInOneActivity",
+    "com_coloros_calendar_com_android_calendar_AllInOneActivity"
+  ],
+  "org.lineageos.etar": [
+    "org_lineageos_etar",
+    "org_lineageos_etar_AllInOneActivity",
+    "org_lineageos_etar_com_android_calendar_AllInOneActivity"
+  ],
+  "org.calyxos.etar": [
+    "org_calyxos_etar",
+    "org_calyxos_etar_AllInOneActivity",
+    "org_calyxos_etar_com_android_calendar_AllInOneActivity"
+  ],
+  "com.sonymobile.androidapp.audiorecorder": [
+    "com_sonymobile_androidapp_audiorecorder",
+    "com_sonymobile_androidapp_audiorecorder_MainActivity",
+    "com_sonymobile_androidapp_audiorecorder_com_sonymobile_androidapp_audiorecorder_activity_MainActivity"
+  ],
+  "com.oneplus.soundrecorder": [
+    "com_oneplus_soundrecorder",
+    "com_oneplus_soundrecorder_SoundRecorder",
+    "com_oneplus_soundrecorder_com_oneplus_soundrecorder_SoundRecorder",
+    "com_oneplus_soundrecorder_BrowseFile",
+    "com_oneplus_soundrecorder_com_soundrecorder_browsefile_BrowseFile"
+  ],
+  "org.lineageos.recorder": [
+    "org_lineageos_recorder",
+    "org_lineageos_recorder_RecorderActivity",
+    "org_lineageos_recorder_org_lineageos_recorder_RecorderActivity"
+  ],
+  "com.evenwell.voicenote": [
+    "com_evenwell_voicenote",
+    "com_evenwell_voicenote_MainActivity",
+    "com_evenwell_voicenote_com_evenwell_voicenote_MainActivity"
+  ],
+  "com.sec.android.app.voicenote": [
+    "com_sec_android_app_voicenote",
+    "com_sec_android_app_voicenote_VNMainActivity",
+    "com_sec_android_app_voicenote_com_sec_android_app_voicenote_main_VNMainActivity"
+  ],
+  "com.coloros.soundrecorder": [
+    "com_coloros_soundrecorder",
+    "com_coloros_soundrecorder_RecorderActivity",
+    "com_coloros_soundrecorder_oppo_multimedia_soundrecorder_RecorderActivity",
+    "com_coloros_soundrecorder_BrowseFile",
+    "com_coloros_soundrecorder_oppo_multimedia_soundrecorder_filebrowser_BrowseFile",
+    "com_coloros_soundrecorder_oplus_multimedia_soundrecorder_filebrowser_BrowseFile",
+    "com_coloros_soundrecorder_com_soundrecorder_browsefile_BrowseFile"
+  ],
+  "com.android.bbksoundrecorder": [
+    "com_android_bbksoundrecorder",
+    "com_android_bbksoundrecorder_ReclistActivity",
+    "com_android_bbksoundrecorder_com_android_activity_ReclistActivity"
+  ],
+  "com.motorola.cn.recorder": [
+    "com_motorola_cn_recorder",
+    "com_motorola_cn_recorder_MainActivity",
+    "com_motorola_cn_recorder_com_motorola_cn_recorder_ui_main_MainActivity",
+    "com_motorola_cn_recorder_SoundRecorder",
+    "com_motorola_cn_recorder_com_motorola_cn_recorder_SoundRecorder"
+  ],
+  "com.motorola.audiorecorder": [
+    "com_motorola_audiorecorder",
+    "com_motorola_audiorecorder_MainActivity",
+    "com_motorola_audiorecorder_com_motorola_audiorecorder_ui_main_MainActivity"
+  ],
+  "com.nothing.soundrecorder": [
+    "com_nothing_soundrecorder",
+    "com_nothing_soundrecorder_NewMainActivity",
+    "com_nothing_soundrecorder_com_nothing_ui_NewMainActivity",
+    "com_nothing_soundrecorder_com_nothing_soundrecorder_ui_NewMainActivity"
+  ],
+  "org.mokee.recorder": [
+    "org_mokee_recorder",
+    "org_mokee_recorder_RecorderActivity",
+    "org_mokee_recorder_org_lineageos_recorder_RecorderActivity"
+  ],
+  "cn.zte.recorder": [
+    "cn_zte_recorder",
+    "cn_zte_recorder_RecordHomeActivity",
+    "cn_zte_recorder_cn_zte_recorder_RecordHomeActivity"
+  ],
+  "org.calyxos.recorder": [
+    "org_calyxos_recorder",
+    "org_calyxos_recorder_RecorderActivity",
+    "org_calyxos_recorder_org_lineageos_recorder_RecorderActivity"
+  ],
+  "com.oppo.book": [
+    "com_oppo_book",
+    "com_oppo_book_SplashActivity",
+    "com_oppo_book_com_qq_reader_activity_SplashActivity"
+  ],
+  "com.heytap.book": [
+    "com_heytap_book",
+    "com_heytap_book_SplashActivity",
+    "com_heytap_book_com_qq_reader_activity_SplashActivity",
+    "com_heytap_book_DefaultIcon",
+    "com_heytap_book_com_qq_reader_activity_DefaultIcon"
+  ],
+  "com.qqreader.hisense": [
+    "com_qqreader_hisense",
+    "com_qqreader_hisense_SplashActivity",
+    "com_qqreader_hisense_com_qq_reader_activity_SplashActivity"
+  ],
+  "com.huawei.hnreader": [
+    "com_huawei_hnreader",
+    "com_huawei_hnreader_SplashActivity",
+    "com_huawei_hnreader_com_qq_reader_activity_SplashActivity"
+  ],
+  "com.qqreader.lenovo": [
+    "com_qqreader_lenovo",
+    "com_qqreader_lenovo_SplashActivity",
+    "com_qqreader_lenovo_com_qq_reader_activity_SplashActivity"
+  ],
+  "com.vivo.qreader": [
+    "com_vivo_qreader",
+    "com_vivo_qreader_SplashActivity",
+    "com_vivo_qreader_com_qq_reader_activity_SplashActivity"
+  ],
+  "com.heytap.vip": [
+    "com_heytap_vip",
+    "com_heytap_vip_UCVIPMainActivity",
+    "com_heytap_vip_com_platform_usercenter_vip_UCVIPMainActivity"
+  ],
+  "com.oneplus.member": [
+    "com_oneplus_member",
+    "com_oneplus_member_UCVIPMainActivity",
+    "com_oneplus_member_com_oppo_usercenter_vip_UCVIPMainActivity"
+  ],
+  "com.oppo.community": [
+    "com_oppo_community",
+    "com_oppo_community_InitActivity",
+    "com_oppo_community_com_oppo_community_InitActivity"
+  ],
+  "com.oneplus.bbs": [
+    "com_oneplus_bbs",
+    "com_oneplus_bbs_PreStartActivity",
+    "com_oneplus_bbs_com_oneplus_bbs_ui_activity_PreStartActivity",
+    "com_oneplus_bbs_WelcomeActivity",
+    "com_oneplus_bbs_com_oneplus_bbs_ui_activity_WelcomeActivity",
+    "com_oneplus_bbs_LauncherActivity",
+    "com_oneplus_bbs_com_oneplus_community_activity_LauncherActivity",
+    "com_oneplus_bbs_com_oplus_community_activity_LauncherActivity"
+  ],
+  "com.oneplus.brickmode": [
+    "com_oneplus_brickmode",
+    "com_oneplus_brickmode_MainControlActivity",
+    "com_oneplus_brickmode_com_oneplus_brickmode_activity_MainControlActivity"
+  ],
+  "com.coloros.musiclink": [
+    "com_coloros_musiclink",
+    "com_coloros_musiclink_MainActivity",
+    "com_coloros_musiclink_com_coloros_musiclink_ui_MainActivity"
+  ],
+  "com.oplus.consumerIRApp": [
+    "com_oplus_consumerIRApp",
+    "com_oplus_consumerIRApp_HomeActivity",
+    "com_oplus_consumerIRApp_com_oplus_consumerIRApp_navigation_HomeActivity"
+  ],
+  "com.redteamobile.roaming": [
+    "com_redteamobile_roaming",
+    "com_redteamobile_roaming_MainActivity",
+    "com_redteamobile_roaming_com_redteamobile_roaming_MainActivity"
+  ],
+  "com.oneplus.card": [
+    "com_oneplus_card",
+    "com_oneplus_card_CardlistActivity",
+    "com_oneplus_card_com_oneplus_card_entity_activity_CardlistActivity"
+  ],
+  "com.coloros.gamespaceui": [
+    "com_coloros_gamespaceui",
+    "com_coloros_gamespaceui_StartActivity",
+    "com_coloros_gamespaceui_com_coloros_gamespaceui_activity_StartActivity"
+  ],
+  "com.coloros.gamespace": [
+    "com_coloros_gamespace",
+    "com_coloros_gamespace_MainActivity",
+    "com_coloros_gamespace_com_coloros_gamespace_activity_MainActivity"
+  ],
+  "com.coloros.shortcuts": [
+    "com_coloros_shortcuts",
+    "com_coloros_shortcuts_MainActivity",
+    "com_coloros_shortcuts_com_coloros_shortcuts_ui_MainActivity"
+  ],
+  "com.coloros.backuprestore": [
+    "com_coloros_backuprestore",
+    "com_coloros_backuprestore_PhoneCloneMainActivity",
+    "com_coloros_backuprestore_com_coloros_phoneclone_PhoneCloneMainActivity",
+    "com_coloros_backuprestore_com_oplus_phoneclone_PhoneCloneMainActivity"
+  ],
+  "com.oppo.backuprestore": [
+    "com_oppo_backuprestore",
+    "com_oppo_backuprestore_BootActivity",
+    "com_oppo_backuprestore_com_coloros_backuprestore_activity_BootActivity"
+  ],
+  "com.nearme.play": [
+    "com_nearme_play",
+    "com_nearme_play_LauncherActivity",
+    "com_nearme_play_com_nearme_play_module_others_launcher_LauncherActivity",
+    "com_nearme_play_com_nearme_play_module_main_LauncherActivity"
+  ],
+  "com.oplus.play": [
+    "com_oplus_play",
+    "com_oplus_play_LauncherActivity",
+    "com_oplus_play_com_nearme_play_module_main_LauncherActivity"
+  ],
+  "com.coloros.familyguard": [
+    "com_coloros_familyguard",
+    "com_coloros_familyguard_FakeActivity",
+    "com_coloros_familyguard_com_coloros_familyguard_FakeActivity"
+  ],
+  "andes.oplus.documentsreader": [
+    "andes_oplus_documentsreader",
+    "andes_oplus_documentsreader_MainActivity",
+    "andes_oplus_documentsreader_andes_oplus_documentsreader_launcher_activity_MainActivity",
+    "andes_oplus_documentsreader_MainViewActivity",
+    "andes_oplus_documentsreader_andes_oplus_documentsreader_launcher_activity_MainViewActivity"
+  ],
+  "com.coloros.translate": [
+    "com_coloros_translate",
+    "com_coloros_translate_MainActivity",
+    "com_coloros_translate_com_coloros_translate_ui_MainActivity"
+  ],
+  "com.oplus.aimemory": [
+    "com_oplus_aimemory",
+    "com_oplus_aimemory_MainActivity",
+    "com_oplus_aimemory_com_oplus_aimemory_MainActivity"
+  ],
+  "com.oplus.studycenter": [
+    "com_oplus_studycenter",
+    "com_oplus_studycenter_SplashActivity",
+    "com_oplus_studycenter_com_oplus_studycenter_main_ui_activity_SplashActivity"
+  ],
+  "com.coloros.digitalwellbeing": [
+    "com_coloros_digitalwellbeing",
+    "com_coloros_digitalwellbeing_LauncherActivity",
+    "com_coloros_digitalwellbeing_com_coloros_minorsmode_ui_LauncherActivity"
+  ],
+  "com.teamtalk.im": [
+    "com_teamtalk_im",
+    "com_teamtalk_im_StartSubprocessActivity",
+    "com_teamtalk_im_com_kdweibo_android_ui_activity_StartSubprocessActivity"
+  ],
+  "com.market.heydemo": [
+    "com_market_heydemo",
+    "com_market_heydemo_c"
+  ],
+  "com.oplus.tips": [
+    "com_oplus_tips",
+    "com_oplus_tips_c"
+  ],
+  "com.oplus.ai.magicstudio": [
+    "com_oplus_ai_magicstudio",
+    "com_oplus_ai_magicstudio_c"
+  ],
+  "com.oplus.beaconlink": [
+    "com_oplus_beaconlink",
+    "com_oplus_beaconlink_c"
+  ],
+  "com.oplus.safecenter": [
+    "com_oplus_safecenter",
+    "com_oplus_safecenter_c"
+  ],
+  "com.tencent.mobileqq": [
+    "com_tencent_mobileqq",
+    "com_tencent_mobileqq_Alias6SplashActivity",
+    "com_tencent_mobileqq_com_tencent_mobileqq_activity_Alias6SplashActivity",
+    "com_tencent_mobileqq_SplashActivity",
+    "com_tencent_mobileqq_com_tencent_mobileqq_activity_SplashActivity"
+  ],
+  "com.sina.weibo": [
+    "com_sina_weibo",
+    "com_sina_weibo_SplashActivity",
+    "com_sina_weibo_com_sina_weibo_SplashActivity",
+    "com_sina_weibo_wb_pixelweibo",
+    "com_sina_weibo_com_sina_weibo_wb_pixelweibo"
+  ],
+  "com.taobao.taobao": [
+    "com_taobao_taobao",
+    "com_taobao_taobao_Welcome",
+    "com_taobao_taobao_com_taobao_tao_welcome_Welcome"
+  ],
+  "com.autonavi.minimap": [
+    "com_autonavi_minimap",
+    "com_autonavi_minimap_SplashActivity",
+    "com_autonavi_minimap_com_autonavi_map_activity_SplashActivity",
+    "com_autonavi_minimap_com_autonavi_minimap_SplashActivity"
+  ],
+  "com.xingin.xhs": [
+    "com_xingin_xhs",
+    "com_xingin_xhs_IndexActivityV2",
+    "com_xingin_xhs_com_xingin_xhs_index_v2_IndexActivityV2",
+    "com_xingin_xhs_SplashActivity",
+    "com_xingin_xhs_com_xingin_xhs_activity_SplashActivity"
+  ],
+  "com.jingdong.app.mall": [
+    "com_jingdong_app_mall",
+    "com_jingdong_app_mall_MainActivity",
+    "com_jingdong_app_mall_com_jingdong_app_mall_main_MainActivity",
+    "com_jingdong_app_mall_MainFrameActivity",
+    "com_jingdong_app_mall_com_jingdong_app_mall_MainFrameActivity"
+  ],
+  "com.sankuai.meituan": [
+    "com_sankuai_meituan",
+    "com_sankuai_meituan_PreloadedWelcome",
+    "com_sankuai_meituan_com_sankuai_meituan_activity_PreloadedWelcome",
+    "com_sankuai_meituan_Welcome",
+    "com_sankuai_meituan_com_sankuai_meituan_activity_Welcome",
+    "com_sankuai_meituan_com_meituan_android_pt_homepage_activity_Welcome",
+    "com_sankuai_meituan_MainActivity",
+    "com_sankuai_meituan_com_meituan_android_pt_homepage_activity_MainActivity"
+  ],
+  "com.xunmeng.pinduoduo": [
+    "com_xunmeng_pinduoduo",
+    "com_xunmeng_pinduoduo_MainFrameActivity",
+    "com_xunmeng_pinduoduo_com_xunmeng_pinduoduo_ui_activity_MainFrameActivity"
+  ],
+  "com.taobao.idlefish": [
+    "com_taobao_idlefish",
+    "com_taobao_idlefish_InitActivity",
+    "com_taobao_idlefish_com_taobao_fleamarket_home_activity_InitActivity"
+  ],
+  "tv.danmaku.bili": [
+    "tv_danmaku_bili",
+    "tv_danmaku_bili_SplashActivity",
+    "tv_danmaku_bili_tv_danmaku_bili_ui_splash_SplashActivity",
+    "tv_danmaku_bili_MainActivityV2",
+    "tv_danmaku_bili_tv_danmaku_bili_MainActivityV2"
+  ],
+  "tv.danmaku.bibi": [
+    "tv_danmaku_bibi",
+    "tv_danmaku_bibi_SplashActivity",
+    "tv_danmaku_bibi_tv_danmaku_bili_ui_splash_SplashActivity"
+  ],
+  "tv.danmaku.bilj": [
+    "tv_danmaku_bilj",
+    "tv_danmaku_bilj_SplashActivity",
+    "tv_danmaku_bilj_tv_danmaku_bili_ui_splash_SplashActivity"
+  ],
+  "tv.danmaku.bilu": [
+    "tv_danmaku_bilu",
+    "tv_danmaku_bilu_MainActivityV2",
+    "tv_danmaku_bilu_tv_danmaku_bili_MainActivityV2"
+  ],
+  "com.ss.android.article.news": [
+    "com_ss_android_article_news",
+    "com_ss_android_article_news_SplashBadgeActivity",
+    "com_ss_android_article_news_com_ss_android_article_news_activity_SplashBadgeActivity",
+    "com_ss_android_article_news_MainActivity",
+    "com_ss_android_article_news_com_ss_android_article_news_activity_MainActivity"
+  ],
+  "com.panpandada.coloros16": [
+    "com_panpandada_coloros16",
+    "com_panpandada_coloros16_MainActivity",
+    "com_panpandada_coloros16_com_panpandada_coloros16_MainActivity"
+  ],
+  "org.telegram.messenger.web": [
+    "org_telegram_messenger_web",
+    "org_telegram_messenger_web_DefaultIcon",
+    "org_telegram_messenger_web_org_telegram_messenger_DefaultIcon"
+  ],
+  "app.nimarkogram.messenger": [
+    "app_nimarkogram_messenger",
+    "app_nimarkogram_messenger_DefaultIcon",
+    "app_nimarkogram_messenger_org_telegram_messenger_DefaultIcon"
+  ],
+  "com.google.android.apps.nbu.files": [
+    "com_google_android_apps_nbu_files",
+    "com_google_android_apps_nbu_files_HomeActivity",
+    "com_google_android_apps_nbu_files_com_google_android_apps_nbu_files_home_HomeActivity"
+  ],
+  "com.google.android.apps.translate": [
+    "com_google_android_apps_translate",
+    "com_google_android_apps_translate_TranslateActivity",
+    "com_google_android_apps_translate_com_google_android_apps_translate_TranslateActivity"
+  ],
+  "com.openai.chatgpt": [
+    "com_openai_chatgpt",
+    "com_openai_chatgpt_MainActivity",
+    "com_openai_chatgpt_com_openai_chatgpt_MainActivity"
+  ],
+  "com.google.android.apps.bard": [
+    "com_google_android_apps_bard",
+    "com_google_android_apps_bard_BardEntryPointActivity",
+    "com_google_android_apps_bard_com_google_android_apps_bard_shellapp_BardEntryPointActivity"
+  ],
+  "com.lemon.lvoverseas": [
+    "com_lemon_lvoverseas",
+    "com_lemon_lvoverseas_MainActivity",
+    "com_lemon_lvoverseas_com_vega_main_MainActivity",
+    "com_lemon_lvoverseas_com_lemon_lvoverseas_com_vega_main_MainActivity",
+    "com_lemon_lvoverseas_com_lemon_lvoverseas_MainActivity"
+  ],
+  "bin.mt.plus": [
+    "bin_mt_plus",
+    "bin_mt_plus_MainLightIcon",
+    "bin_mt_plus_bin_mt_plus_MainLightIcon",
+    "bin_mt_plus_Main",
+    "bin_mt_plus_bin_mt_plus_Main"
+  ],
+  "ru.zdevs.zarchiver": [
+    "ru_zdevs_zarchiver",
+    "ru_zdevs_zarchiver_ZArchiver",
+    "ru_zdevs_zarchiver_ru_zdevs_zarchiver_ZArchiver",
+    "ru_zdevs_zarchiver_MainActivity",
+    "ru_zdevs_zarchiver_ru_zdevs_zarchiver_MainActivity",
+    "ZArchiver"
+  ],
+  "ru.zdevs.zarchiver.pro": [
+    "ru_zdevs_zarchiver_pro",
+    "ru_zdevs_zarchiver_pro_ZArchiver",
+    "ru_zdevs_zarchiver_pro_ru_zdevs_zarchiver_ZArchiver"
+  ],
+  "com.transsion.xos.launcher": [
+    "com_transsion_xos_launcher",
+    "com_transsion_xos_launcher_MainActivity",
+    "com_transsion_xos_launcher_com_transsion_theme_MainActivity"
+  ],
+  "com.transsion.batterylab": [
+    "com_transsion_batterylab",
+    "com_transsion_batterylab_MainActivity",
+    "com_transsion_batterylab_com_transsion_batterylab_icon_MainActivity"
+  ],
+  "com.google.android.apps.weather": [
+    "com_google_android_apps_weather",
+    "com_google_android_apps_weather_HomeActivity",
+    "com_google_android_apps_weather_com_google_android_apps_weather_home_HomeActivity"
+  ],
+  "com.rlk.weathers": [
+    "com_rlk_weathers",
+    "com_rlk_weathers_MainActivity",
+    "com_rlk_weathers_com_rlk_weathers_ui_main_MainActivity"
+  ],
+  "com.chrome.beta": [
+    "com_chrome_beta",
+    "com_chrome_beta_Main",
+    "com_chrome_beta_com_google_android_apps_chrome_Main"
+  ],
+  "com.talpa.hibrowser": [
+    "com_talpa_hibrowser",
+    "com_talpa_hibrowser_HiStartActivity",
+    "com_talpa_hibrowser_com_talpa_hibrowser_framework_ui_HiStartActivity"
+  ],
+  "org.telegram.plus": [
+    "org_telegram_plus",
+    "org_telegram_plus_DefaultIcon",
+    "org_telegram_plus_org_telegram_messenger_DefaultIcon"
+  ],
+  "nekox.messenger": [
+    "nekox_messenger",
+    "nekox_messenger_DefaultIcon",
+    "nekox_messenger_org_telegram_messenger_DefaultIcon"
+  ],
+  "com.exteragram.messenger": [
+    "com_exteragram_messenger",
+    "com_exteragram_messenger_DefaultIcon",
+    "com_exteragram_messenger_org_telegram_messenger_DefaultIcon"
+  ],
+  "com.whatsapp.w4b": [
+    "com_whatsapp_w4b",
+    "com_whatsapp_w4b_HomeActivity",
+    "com_whatsapp_w4b_com_whatsapp_HomeActivity"
+  ],
+  "com.facebook.lite": [
+    "com_facebook_lite",
+    "com_facebook_lite_MainActivity",
+    "com_facebook_lite_com_facebook_lite_MainActivity"
+  ],
+  "com.tencent.mm": [
+    "com_tencent_mm",
+    "com_tencent_mm_LauncherUI",
+    "com_tencent_mm_com_tencent_mm_ui_LauncherUI"
+  ],
+  "com.google.android.apps.youtube.creator": [
+    "com_google_android_apps_youtube_creator",
+    "com_google_android_apps_youtube_creator_MainActivity",
+    "com_google_android_apps_youtube_creator_com_google_android_apps_youtube_creator_main_MainActivity",
+    "com_google_android_apps_youtube_creator_com_google_android_apps_youtube_creator_MainActivity"
+  ],
+  "com.ss.android.ugc.trill": [
+    "com_ss_android_ugc_trill",
+    "com_ss_android_ugc_trill_SplashActivity",
+    "com_ss_android_ugc_trill_com_ss_android_ugc_aweme_splash_SplashActivity"
+  ],
+  "com.ss.android.ugc.aweme": [
+    "com_ss_android_ugc_aweme",
+    "com_ss_android_ugc_aweme_SplashActivity",
+    "com_ss_android_ugc_aweme_com_ss_android_ugc_aweme_splash_SplashActivity"
+  ],
+  "com.funbase.xradio": [
+    "com_funbase_xradio",
+    "com_funbase_xradio_MainActivity",
+    "com_funbase_xradio_com_funbase_xradio_home_activity_MainActivity"
+  ],
+  "com.gallery20": [
+    "com_gallery20",
+    "com_gallery20_HomeActivity",
+    "com_gallery20_com_gallery20_HomeActivity"
+  ],
+  "com.google.android.apps.docs.editors.docs": [
+    "com_google_android_apps_docs_editors_docs",
+    "com_google_android_apps_docs_editors_docs_NewMainProxyActivity",
+    "com_google_android_apps_docs_editors_docs_com_google_android_apps_docs_app_NewMainProxyActivity"
+  ],
+  "com.google.android.apps.googleassistant": [
+    "com_google_android_apps_googleassistant",
+    "com_google_android_apps_googleassistant_AssistantActivity",
+    "com_google_android_apps_googleassistant_com_google_android_apps_googleassistant_AssistantActivity"
+  ],
+  "com.google.android.play.games": [
+    "com_google_android_play_games",
+    "com_google_android_play_games_MainActivity",
+    "com_google_android_play_games_com_google_android_gms_games_ui_destination_main_MainActivity"
+  ],
+  "com.transsion.gamespace": [
+    "com_transsion_gamespace",
+    "com_transsion_gamespace_GameSpaceActivity",
+    "com_transsion_gamespace_com_transsion_gamespace_activity_GameSpaceActivity"
+  ],
+  "com.dts.freefireth": [
+    "com_dts_freefireth",
+    "com_dts_freefireth_FFMainActivity",
+    "com_dts_freefireth_com_dts_freefireth_FFMainActivity"
+  ],
+  "com.pinterest": [
+    "com_pinterest",
+    "com_pinterest_PinterestActivity",
+    "com_pinterest_com_pinterest_activity_PinterestActivity"
+  ],
+  "com.lazada.android": [
+    "com_lazada_android",
+    "com_lazada_android_MainActivity",
+    "com_lazada_android_com_lazada_android_MainActivity"
+  ],
+  "com.shopee.app": [
+    "com_shopee_app",
+    "com_shopee_app_HomeActivity",
+    "com_shopee_app_com_shopee_app_ui_home_HomeActivity"
+  ],
+  "id.dana": [
+    "id_dana",
+    "id_dana_DanaSplashActivity",
+    "id_dana_id_dana_onboarding_splash_DanaSplashActivity"
+  ],
+  "com.bca": [
+    "com_bca",
+    "com_bca_MainActivity",
+    "com_bca_com_bca_mobile_MainActivity"
+  ],
+  "com.gojek.app": [
+    "com_gojek_app",
+    "com_gojek_app_MainActivity",
+    "com_gojek_app_com_gojek_gopay_MainActivity"
+  ],
+  "com.strava": [
+    "com_strava",
+    "com_strava_SplashActivity",
+    "com_strava_com_strava_SplashActivity"
+  ],
+  "com.xiaomi.fitness": [
+    "com_xiaomi_fitness",
+    "com_xiaomi_fitness_SplashActivity",
+    "com_xiaomi_fitness_com_xiaomi_fitness_login_SplashActivity"
+  ],
+  "com.microsoft.office.officehubrow": [
+    "com_microsoft_office_officehubrow",
+    "com_microsoft_office_officehubrow_LaunchActivity",
+    "com_microsoft_office_officehubrow_com_microsoft_office_apphost_LaunchActivity"
+  ],
+  "com.google.android.apps.wellbeing": [
+    "com_google_android_apps_wellbeing",
+    "com_google_android_apps_wellbeing_LauncherActivity",
+    "com_google_android_apps_wellbeing_com_google_android_apps_wellbeing_settings_LauncherActivity"
+  ],
+  "com.google.android.inputmethod.latin": [
+    "com_google_android_inputmethod_latin",
+    "com_google_android_inputmethod_latin_LauncherActivity",
+    "com_google_android_inputmethod_latin_com_google_android_libraries_inputmethod_launcher_LauncherActivity"
+  ],
+  "moe.shizuku.privileged.api": [
+    "moe_shizuku_privileged_api",
+    "moe_shizuku_privileged_api_MainActivity",
+    "moe_shizuku_privileged_api_moe_shizuku_manager_MainActivity"
+  ],
+  "com.linkedin.android": [
+    "com_linkedin_android",
+    "com_linkedin_android_LaunchActivityDefault",
+    "com_linkedin_android_com_linkedin_android_authenticator_LaunchActivityDefault"
+  ],
+  "com.carlcare": [
+    "com_carlcare",
+    "com_carlcare_MainActivity",
+    "com_carlcare_com_carlcare_MainActivity"
+  ],
+  "com.transsion.wezone": [
+    "com_transsion_wezone",
+    "com_transsion_wezone_SplashActivity",
+    "com_transsion_wezone_com_transsion_wezone_ui_splash_SplashActivity"
+  ],
+  "com.transsion.healthlife": [
+    "com_transsion_healthlife",
+    "com_transsion_healthlife_WelcomeActivity",
+    "com_transsion_healthlife_com_transsion_healthlife_view_WelcomeActivity"
+  ],
+  "com.transsion.scanningrecharger": [
+    "com_transsion_scanningrecharger",
+    "com_transsion_scanningrecharger_TextRecognizedActivity",
+    "com_transsion_scanningrecharger_com_transsion_scanningrecharger_view_activity_textrecognized_TextRecognizedActivity"
+  ],
+  "com.canva.editor": [
+    "com_canva_editor",
+    "com_canva_editor_SplashActivity",
+    "com_canva_editor_com_canva_app_editor_splash_SplashActivity"
+  ],
+  "com.socialin.android.photo": [
+    "com_socialin_android_photo",
+    "com_socialin_android_photo_MainPagerActivity",
+    "com_socialin_android_photo_com_socialin_android_photo_picsinphoto_MainPagerActivity"
+  ],
+  "com.github.android": [
+    "com_github_android",
+    "com_github_android_MainActivity",
+    "com_github_android_com_github_android_main_MainActivity"
+  ],
+  "com.inoty.ioscenter": [
+    "com_inoty_ioscenter",
+    "com_inoty_ioscenter_StartAppActivity",
+    "com_inoty_ioscenter_com_inoty_ioscenter_status_controller_activity_StartAppActivity"
+  ],
+  "com.epicgames.portal": [
+    "com_epicgames_portal",
+    "com_epicgames_portal_SplashActivity",
+    "com_epicgames_portal_com_epicgames_ue4_SplashActivity"
+  ],
+  "com.roblox.client": [
+    "com_roblox_client",
+    "com_roblox_client_ActivitySplash",
+    "com_roblox_client_com_roblox_client_startup_ActivitySplash"
+  ],
+  "com.moba.unityplugin": [
+    "com_moba_unityplugin",
+    "com_moba_unityplugin_MobaGameMainActivityWithExtractor",
+    "com_moba_unityplugin_com_moba_unityplugin_MobaGameMainActivityWithExtractor"
+  ],
+  "org.citra.emu": [
+    "org_citra_emu",
+    "org_citra_emu_MainActivity",
+    "org_citra_emu_org_citra_emu_ui_MainActivity"
+  ],
+  "xyz.aethersx2.android": [
+    "xyz_aethersx2_android",
+    "xyz_aethersx2_android_MainActivity",
+    "xyz_aethersx2_android_xyz_aethersx2_android_MainActivity"
+  ],
+  "org.vita3k.emulator": [
+    "org_vita3k_emulator",
+    "org_vita3k_emulator_Emulator",
+    "org_vita3k_emulator_org_vita3k_emulator_Emulator"
+  ],
+  "com.xmcy.hykb": [
+    "com_xmcy_hykb",
+    "com_xmcy_hykb_SplashActivity",
+    "com_xmcy_hykb_com_xmcy_hykb_app_ui_splash_SplashActivity"
+  ],
+  "cn.gavinliu.snapmod": [
+    "cn_gavinliu_snapmod",
+    "cn_gavinliu_snapmod_MainActivity",
+    "cn_gavinliu_snapmod_cn_gavinliu_snapmod_MainActivity"
+  ],
+  "com.shinycore.picsaypro": [
+    "com_shinycore_picsaypro",
+    "com_shinycore_picsaypro_main",
+    "com_shinycore_picsaypro_com_shinycore_picsaypro_main"
+  ],
+  "com.afmobi.palmplay": [
+    "com_afmobi_palmplay",
+    "com_afmobi_palmplay_StartActivity",
+    "com_afmobi_palmplay_com_afmobi_palmplay_StartActivity"
+  ],
+  "com.along.dockwalls": [
+    "com_along_dockwalls",
+    "com_along_dockwalls_MainActivity",
+    "com_along_dockwalls_com_along_dockwalls_activity_MainActivity"
+  ],
+  "com.bryancandi.android.uituner": [
+    "com_bryancandi_android_uituner",
+    "com_bryancandi_android_uituner_MainActivity",
+    "com_bryancandi_android_uituner_com_bryancandi_android_uituner_MainActivity"
+  ],
+  "com.cyin.himgr": [
+    "com_cyin_himgr",
+    "com_cyin_himgr_SplashActivity",
+    "com_cyin_himgr_com_cyin_himgr_ads_SplashActivity"
+  ],
+  "com.duygiangdg.magiceraser": [
+    "com_duygiangdg_magiceraser",
+    "com_duygiangdg_magiceraser_MainActivity",
+    "com_duygiangdg_magiceraser_com_duygiangdg_magiceraser_activities_MainActivity"
+  ],
+  "com.dv.get": [
+    "com_dv_get",
+    "com_dv_get_Main",
+    "com_dv_get_com_dv_get_Main"
+  ],
+  "com.handycloset.android.eraser": [
+    "com_handycloset_android_eraser",
+    "com_handycloset_android_eraser_MainActivity",
+    "com_handycloset_android_eraser_com_handycloset_android_eraser_MainActivity"
+  ],
+  "com.htetz.zfontcompose": [
+    "com_htetz_zfontcompose",
+    "com_htetz_zfontcompose_MainActivity",
+    "com_htetz_zfontcompose_com_htetz_zfontcompose_MainActivity"
+  ],
+  "com.htetznaing.zfont4": [
+    "com_htetznaing_zfont4",
+    "com_htetznaing_zfont4_MainActivity",
+    "com_htetznaing_zfont4_com_htetznaing_zfont4_MainActivity"
+  ],
+  "com.infinix.xshare": [
+    "com_infinix_xshare",
+    "com_infinix_xshare_MainActivity",
+    "com_infinix_xshare_com_infinix_xshare_MainActivity"
+  ],
+  "com.kimcy929.screenrecorder": [
+    "com_kimcy929_screenrecorder",
+    "com_kimcy929_screenrecorder_MainActivity",
+    "com_kimcy929_screenrecorder_com_kimcy929_screenrecorder_activity_MainActivity"
+  ],
+  "com.kinemaster.app": [
+    "com_kinemaster_app",
+    "com_kinemaster_app_SplashActivity",
+    "com_kinemaster_app_com_kinemaster_app_screen_splash_SplashActivity"
+  ],
+  "com.meitu.wink": [
+    "com_meitu_wink",
+    "com_meitu_wink_MainActivity",
+    "com_meitu_wink_com_meitu_wink_page_main_MainActivity"
+  ],
+  "com.myxlultimate.app": [
+    "com_myxlultimate_app",
+    "com_myxlultimate_app_SplashActivity",
+    "com_myxlultimate_app_com_myxlultimate_app_ui_view_SplashActivity"
+  ],
+  "maksim.kolosov.roundedcornersphoto": [
+    "maksim_kolosov_roundedcornersphoto",
+    "maksim_kolosov_roundedcornersphoto_MainVer2Activity",
+    "maksim_kolosov_roundedcornersphoto_maksim_kolosov_roundedcornersphoto_activities_MainVer2Activity"
+  ],
+  "org.kustom.app": [
+    "org_kustom_app",
+    "org_kustom_app_OnBoardingActivity",
+    "org_kustom_app_org_kustom_app_OnBoardingActivity"
+  ],
+  "org.kustom.widget": [
+    "org_kustom_widget",
+    "org_kustom_widget_WidgetPicker",
+    "org_kustom_widget_org_kustom_widget_picker_WidgetPicker"
+  ],
+  "rk.android.app.shortcutmaker": [
+    "rk_android_app_shortcutmaker",
+    "rk_android_app_shortcutmaker_SplashScreenActivity",
+    "rk_android_app_shortcutmaker_rk_android_app_shortcutmaker_CommonMethods_SplashScreenActivity"
+  ],
+  "idm.internet.download.manager": [
+    "idm_internet_download_manager",
+    "idm_internet_download_manager_MainActivity",
+    "idm_internet_download_manager_idm_internet_download_manager_MainActivity"
+  ],
+  "ru.vk.store": [
+    "RuStore",
+    "ru_vk_store",
+    "ru_vk_store_MainActivity"
+  ],
+  "com.vkontakte.android": [
+    "VK",
+    "VKontakte",
+    "com_vkontakte_android",
+    "com_vkontakte_android_MainActivity"
+  ],
+  "ru.ozon.app.android": [
+    "Ozon",
+    "ru_ozon_app_android",
+    "ru_ozon_app_android_MainActivity"
+  ],
+  "com.wildberries.ru": [
+    "Wildberries",
+    "WB",
+    "com_wildberries_ru",
+    "com_wildberries_ru_MainActivity"
+  ],
+  "ru.yandex.music": [
+    "YandexMusic",
+    "ru_yandex_music",
+    "ru_yandex_music_MainActivity"
+  ],
+  "ru.yandex.yandexmaps": [
+    "YandexMaps",
+    "ru_yandex_yandexmaps",
+    "ru_yandex_yandexmaps_MainActivity"
+  ],
+  "com.yandex.browser": [
+    "YandexBrowser",
+    "com_yandex_browser",
+    "com_yandex_browser_MainActivity"
+  ],
+  "ru.sberbankmobile": [
+    "SberBank",
+    "Sber",
+    "ru_sberbankmobile",
+    "ru_sberbankmobile_MainActivity"
+  ],
+  "com.idamob.tinkoff.android": [
+    "TBank",
+    "Tinkoff",
+    "com_idamob_tinkoff_android",
+    "com_idamob_tinkoff_android_MainActivity"
+  ],
+  "com.supercell.brawlstars": [
+    "BrawlStars",
+    "com_supercell_brawlstars"
+  ]
+}

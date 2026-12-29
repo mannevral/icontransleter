@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <version>1</version>
+    <category title="New" />
+    <item drawable="documents" />
+    <item drawable="coloros_translate" />
+    <item drawable="bookstore" />
+    <item drawable="heydemo" />
+    <item drawable="oppo_tips" />
+    <item drawable="breeno_memory" />
+    <item drawable="magicstudio" />
+    <item drawable="voice_assist" />
+    <item drawable="beaconlink" />
+    <item drawable="safecenter" />
+    <item drawable="digital_wellbeing_family_care" />
+    
+    
+
+    <category title="All" />
+    <item drawable="phone" />
+    <item drawable="contacts" />
+    <item drawable="find_my_phone" />
+    <item drawable="lock_screen" />
+    <item drawable="themes" />
+    <item drawable="compass" />
+    <item drawable="settings" />
+    <item drawable="video" />
+    <item drawable="vip" />
+    <item drawable="market" />
+    <item drawable="music" />
+    <item drawable="camera" />
+    <item drawable="sms" />
+    <item drawable="sim_toolkit" />
+    <item drawable="reader" />
+    <item drawable="launcher" />
+    <item drawable="weather" />
+    <item drawable="smart_home" />
+    <item drawable="notes" />
+    <item drawable="gallery" />
+    <item drawable="email" />
+    <item drawable="wallet" />
+    <item drawable="fm_radio" />
+    <item drawable="scanner" />
+    <item drawable="game_center" />
+    <item drawable="calculator" />
+    <item drawable="browser" />
+    <item drawable="security" />
+    <item drawable="health" />
+    <item drawable="bug_report" />
+    <item drawable="clock" />
+    <item drawable="file_manager" />
+    <item drawable="cloud_service" />
+    <item drawable="calendar" />
+    <item drawable="recorder" />
+    <item drawable="bookstore" />
+    <item drawable="voice_assist" />
+
+    <item drawable="oneplus_vip" />
+    <item drawable="oppo_plus" />
+    <item drawable="oneplus_bbs" />
+    <item drawable="zen_mode" />
+    <item drawable="music_party" />
+    <item drawable="ir_remote" />
+    <item drawable="roaming" />
+    <item drawable="card_package" />
+    <item drawable="game_space" />
+    <item drawable="breeno_shortcuts" />
+    <item drawable="clone_phone" />
+    <item drawable="quick_game" />
+    <item drawable="family_guard" />
+    <item drawable="quick_searchbox" />
+    <item drawable="instant_platform" />
+    <item drawable="documents" />
+    <item drawable="coloros_translate" />
+    <item drawable="breeno_memory" />
+    <item drawable="study_center" />
+    <item drawable="digital_wellbeing_family_care" />
+
+    <item drawable="heydemo" />
+    <item drawable="oppo_tips" />
+    <item drawable="magicstudio" />
+    <item drawable="beaconlink" />
+    <item drawable="teamtalk" />
+    <item drawable="safecenter" />
+
+
+
+    <item drawable="qq" />
+    <item drawable="weibo" />
+    <item drawable="taobao" />
+    <item drawable="amap" />
+    <item drawable="rednote" />
+    <item drawable="jingdong" />
+    <item drawable="meituan" />
+    <item drawable="pinduoduo" />
+    <item drawable="taobao_idlefish" />
+    <item drawable="bilibili" />
+    <item drawable="toutiao" />
+    <item drawable="iconpack_c16" />
+
+
+</resources>

@@ -1,0 +1,4304 @@
+[
+  {
+    "comp_offset": 80,
+    "orig_comp": ":PHONE",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 180,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.activities.TwelveKeyDialer}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 280,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.DialtactsContactsEntryActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 380,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.RecentCallsListActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 480,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.firewall.PhoneFireWall}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 580,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.LaunchCallInterface}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 680,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.Settings}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 780,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.LaunchRecentCallsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 880,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.DialtactsCallLogActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 980,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.DialerSClass}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1080,
+    "orig_comp": "ComponentInfo{com.android.phone/com.android.phone.TwDialer}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1180,
+    "orig_comp": "ComponentInfo{com.google.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1280,
+    "orig_comp": "ComponentInfo{com.motorola.blur/com.motorola.blur.ViewIdentitiesFacetActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1380,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.TwelveKeyDialer}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1480,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.allContactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1580,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.dialer.DialerPhoneActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1680,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.dialer.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1780,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.activities.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1880,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.LaunchCallLogActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 1980,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.PhoneContactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2080,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.PhoneDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2180,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.SmartDialerActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2280,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.CallLogShortcut}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2380,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.DialtactsDialerEntryActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2480,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.CallLog}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2580,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.DialerActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2680,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.TwelveKeyDialer}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2780,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.DialtactsCallLogActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2880,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.activities.CallLogActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 2980,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.CallLogActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3080,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.CallDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3180,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.RecentCallsLauncherActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3280,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.oppo.contacts.OppoDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3380,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.sec.android.app.contacts.DialerEntryActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3480,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3580,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.activities.PCUDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3680,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3780,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.google.android.dialer.extensions.GoogleDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3880,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.calllog.CallLogActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 3980,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.activities.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4080,
+    "orig_comp": "ComponentInfo{com.yulong.android.contacts/com.yulong.android.contacts.dial.DialActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4180,
+    "orig_comp": "ComponentInfo{com.zui.contacts/com.android.newcontact.vl.activity.DialpadShutcut}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4280,
+    "orig_comp": "ComponentInfo{cn.nubia.contacts/cn.nubia.contacts.DialerActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4380,
+    "orig_comp": "ComponentInfo{com.lenovo.ideafriend/com.lenovo.ideafriend.alias.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4480,
+    "orig_comp": "ComponentInfo{com.asus.contacts/com.android.contacts.activities.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4580,
+    "orig_comp": "ComponentInfo{com.samsung.android.contacts/com.android.dialer.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4680,
+    "orig_comp": "ComponentInfo{com.htc.contacts/com.htc.contacts.DialerTabActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4780,
+    "orig_comp": "ComponentInfo{com.sonymobile.android.dialer/com.android.dialer.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4880,
+    "orig_comp": "ComponentInfo{com.sonymobile.android.dialer/com.android.dialer.main.impl.MainActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 4980,
+    "orig_comp": "ComponentInfo{com.sonymobile.android.dialer/com.android.dialer.app.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5080,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.app.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5180,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.DialtactsActivityAlias}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5280,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.oneplus.contacts.activities.OPDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5380,
+    "orig_comp": "ComponentInfo{com.oneplus.dialer/com.android.dialer.oneplus.activity.OPDialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5480,
+    "orig_comp": "ComponentInfo{com.samsung.android.dialer/com.samsung.android.dialer.DialtactsActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5580,
+    "orig_comp": "ComponentInfo{com.android.dialer/com.android.dialer.main.impl.MainActivity}",
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  },
+  {
+    "comp_offset": 5680,
+    "orig_comp": ":CONTACTS",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 5780,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.activities.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 5880,
+    "orig_comp": "ComponentInfo{com.google.android.contacts/com.android.contacts.activities.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 5980,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.oneplus.contacts.activities.OPPeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6080,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.mms.ui.ConversationList}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6180,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.DialtactsContactsEntryActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6280,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.prc.activities.ToDialerActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6380,
+    "orig_comp": "ComponentInfo{com.yulong.android.contacts/com.yulong.android.contacts.ui.main.ContactMainActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6480,
+    "orig_comp": "ComponentInfo{com.yulong.android.contacts/com.yulong.android.contacts.life.YellowPageActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6580,
+    "orig_comp": "ComponentInfo{cn.nubia.contacts/cn.nubia.contacts.mainlist.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6680,
+    "orig_comp": "ComponentInfo{com.lenovo.ideafriend/com.lenovo.ideafriend.alias.MmsActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6780,
+    "orig_comp": "ComponentInfo{com.chinamobile.contacts.im/com.chinamobile.contacts.im.LoadingPage}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6880,
+    "orig_comp": "ComponentInfo{com.asus.contacts/com.android.contacts.activities.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 6980,
+    "orig_comp": "ComponentInfo{com.zui.contacts/com.android.newcontact.vl.activity.XLaunchActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7080,
+    "orig_comp": "ComponentInfo{com.htc.contacts/com.htc.contacts.BrowseLayerCarouselActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7180,
+    "orig_comp": "ComponentInfo{com.samsung.android.contacts/com.android.contacts.activities.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7280,
+    "orig_comp": "ComponentInfo{com.sonyericsson.android.socialphonebook/com.sonyericsson.android.socialphonebook.LaunchActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7380,
+    "orig_comp": "ComponentInfo{com.sonymobile.android.contacts/com.android.contacts.activities.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7480,
+    "orig_comp": "ComponentInfo{com.android.contacts/com.android.contacts.PeopleActivityAlias}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7580,
+    "orig_comp": "ComponentInfo{com.oneplus.contacts/com.oneplus.contacts.activities.OPPeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7680,
+    "orig_comp": "ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.contacts.contactslist.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 7780,
+    "orig_comp": "ComponentInfo{com.coloros.findphone.client/com.coloros.findphone.client.LoginActivity}",
+    "drw_name": "find_my_phone",
+    "res_path": "res/V7.png"
+  },
+  {
+    "comp_offset": 7880,
+    "orig_comp": "ComponentInfo{com.coloros.findphone.client2/com.coloros.findphone.client.LoginActivity}",
+    "drw_name": "find_my_phone",
+    "res_path": "res/V7.png"
+  },
+  {
+    "comp_offset": 7980,
+    "orig_comp": "ComponentInfo{com.realme.findphone.client2/com.coloros.findphone.client.LoginActivity}",
+    "drw_name": "find_my_phone",
+    "res_path": "res/V7.png"
+  },
+  {
+    "comp_offset": 8080,
+    "orig_comp": "ComponentInfo{com.huawei.android.findmyphone/com.huawei.android.findmyphone.ui.findphone.FindMyPhoneActivity}",
+    "drw_name": "find_my_phone",
+    "res_path": "res/V7.png"
+  },
+  {
+    "comp_offset": 8180,
+    "orig_comp": "ComponentInfo{com.coloros.onekeylockscreen/com.heytap.onekeylockscreen.OneKeyLockScreen}",
+    "drw_name": "lock_screen",
+    "res_path": "res/F9.png"
+  },
+  {
+    "comp_offset": 8280,
+    "orig_comp": "ComponentInfo{com.coloros.onekeylockscreen/com.coloros.onekeylockscreen.OppoLockScreen}",
+    "drw_name": "lock_screen",
+    "res_path": "res/F9.png"
+  },
+  {
+    "comp_offset": 8380,
+    "orig_comp": "ComponentInfo{com.coloros.onekeylockscreen/com.oplus.onekeylockscreen.OneKeyLockScreen}",
+    "drw_name": "lock_screen",
+    "res_path": "res/F9.png"
+  },
+  {
+    "comp_offset": 8480,
+    "orig_comp": "ComponentInfo{com.android.bbk.lockscreen3/com.android.bbk.lockscreen3.LockScreenActivity}",
+    "drw_name": "lock_screen",
+    "res_path": "res/F9.png"
+  },
+  {
+    "comp_offset": 8580,
+    "orig_comp": "ComponentInfo{com.opluskgd.onetaplocking/com.oplus.onetaplocking.OneTapLockingActivity}",
+    "drw_name": "lock_screen",
+    "res_path": "res/F9.png"
+  },
+  {
+    "comp_offset": 8680,
+    "orig_comp": "ComponentInfo{com.android.thememanager/com.android.thememanager.ThemeResourceTabActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 8780,
+    "orig_comp": "ComponentInfo{com.nearme.themespace/com.nearme.themespace.activities.ThemeActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 8880,
+    "orig_comp": "ComponentInfo{ru.deishelon.lab.thememanager/ru.deishelon.lab.thememanager.ui.activities.ThemesActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 8980,
+    "orig_comp": "ComponentInfo{com.huawei.android.thememanager/com.huawei.android.thememanager.HwThemeManagerActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9080,
+    "orig_comp": "ComponentInfo{com.samsung.android.themestore/com.samsung.android.themestore.activity.Launcher}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9180,
+    "orig_comp": "ComponentInfo{com.heytap.themestore/com.nearme.themespace.activities.ThemeActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9280,
+    "orig_comp": "ComponentInfo{com.heytap.themestore/com.nearme.themespace.AliasOneThemeActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9380,
+    "orig_comp": "ComponentInfo{com.meizu.customizecenter/com.meizu.customizecenter.frame.activity.CustomizeCenterActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9480,
+    "orig_comp": "ComponentInfo{com.huawei.android.thememanager/com.huawei.android.thememanager.mvp.view.activity.onlinebase.PageActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9580,
+    "orig_comp": "ComponentInfo{com.bbk.theme/com.bbk.theme.Theme}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9680,
+    "orig_comp": "ComponentInfo{com.motorola.moto.overlay.personalizelauncher/com.motorola.moto.overlay.personalizelauncher.LauncherActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9780,
+    "orig_comp": "ComponentInfo{com.motorola.personalize/com.motorola.personalize.app.LaunchActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9880,
+    "orig_comp": "ComponentInfo{com.zte.beautify/com.zte.beautify.view.beauty.splashscreen.LogoActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 9980,
+    "orig_comp": "ComponentInfo{com.oplus.themestore/com.nearme.themespace.activities.ThemeActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 10080,
+    "orig_comp": "ComponentInfo{com.huawei.vassistant/com.huawei.vassistant.ui.VAssistantActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10180,
+    "orig_comp": "ComponentInfo{com.huawei.vassistant/com.huawei.vassistant.ui.main.VAssistantActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10280,
+    "orig_comp": "ComponentInfo{com.miui.voiceassist/com.xiaomi.voiceassistant.CTAAlertActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10380,
+    "orig_comp": "ComponentInfo{com.miui.voiceassist/com.xiaomi.voiceassistant.LauncherRouterActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10480,
+    "orig_comp": "ComponentInfo{com.miui.voiceassist/com.xiaomi.voiceassistant.MainActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10580,
+    "orig_comp": "ComponentInfo{com.heytap.speechassist/com.heytap.speechassist.launcher.SpeechAssistMainActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10680,
+    "orig_comp": "ComponentInfo{com.coloros.speechassist/com.heytap.speechassist.launcher.SpeechAssistMainActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10780,
+    "orig_comp": "ComponentInfo{com.samsung.android.app.spage/com.samsung.android.app.spage.main.LauncherActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10880,
+    "orig_comp": "ComponentInfo{com.meizu.voiceassistant/com.meizu.voiceassistant.MainActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 10980,
+    "orig_comp": "ComponentInfo{com.meizu.voiceassistant/com.meizu.voiceassistant.RouterActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 11080,
+    "orig_comp": "ComponentInfo{com.vivo.agent/com.vivo.agent.view.activities.JoviHomeNewActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 11180,
+    "orig_comp": "ComponentInfo{com.lenovo.menu_assistant/com.lenovo.menu_assistant.MainEntryActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 11280,
+    "orig_comp": "ComponentInfo{com.vivo.agent/com.vivo.agent.desktop.view.activities.JoviHomeNewActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 11380,
+    "orig_comp": "ComponentInfo{com.miui.compass/com.miui.compass.CompassActivity}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 11480,
+    "orig_comp": "ComponentInfo{com.coloros.compass/com.coloros.compass.flat.FlatCompass}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 11580,
+    "orig_comp": "ComponentInfo{com.huawei.compass/com.huawei.compass.MainActivity}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 11680,
+    "orig_comp": "ComponentInfo{com.coloros.compass2/com.coloros.compass.flat.FlatCompass}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 11780,
+    "orig_comp": "ComponentInfo{com.vivo.compass/com.vivo.compass.CalibrationActivity}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 11880,
+    "orig_comp": "ComponentInfo{com.motorola.cn.compass/com.motorola.cn.compass.CompassActivity}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 11980,
+    "orig_comp": "ComponentInfo{com.android.settings/com.android.settings.MainSettings}",
+    "drw_name": "settings",
+    "res_path": "res/Dr.png"
+  },
+  {
+    "comp_offset": 12080,
+    "orig_comp": "ComponentInfo{com.android.settings/com.android.settings.Settings}",
+    "drw_name": "settings",
+    "res_path": "res/Dr.png"
+  },
+  {
+    "comp_offset": 12180,
+    "orig_comp": "ComponentInfo{com.android.settings/com.oppo.settings.SettingsActivity}",
+    "drw_name": "settings",
+    "res_path": "res/Dr.png"
+  },
+  {
+    "comp_offset": 12280,
+    "orig_comp": "ComponentInfo{com.android.settings/com.android.settings.HWSettings}",
+    "drw_name": "settings",
+    "res_path": "res/Dr.png"
+  },
+  {
+    "comp_offset": 12380,
+    "orig_comp": "ComponentInfo{com.miui.video/com.miui.video.HomeActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 12480,
+    "orig_comp": "ComponentInfo{com.miui.video/com.miui.video.feature.main.MainTabActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 12580,
+    "orig_comp": "ComponentInfo{com.miui.video/com.miui.video.Launcher1}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 12680,
+    "orig_comp": "ComponentInfo{com.sonyericsson.video/com.sonyericsson.video.placeholderwrapper.MainActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 12780,
+    "orig_comp": "ComponentInfo{com.huawei.hwvplayer.youku/com.huawei.hwvplayer.framework.MainActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 12880,
+    "orig_comp": "ComponentInfo{com.heytap.yoli/com.heytap.yoli.icon_org}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 12980,
+    "orig_comp": "ComponentInfo{com.smartisanos.videoplayerproject/com.smartisanos.videoplayerproject.MainActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 13080,
+    "orig_comp": "ComponentInfo{com.samsung.android.videolist/com.samsung.android.videolist.list.activity.VideoList}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 13180,
+    "orig_comp": "ComponentInfo{com.huawei.himovie/com.huawei.himovie.ui.login.SplashScreenActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 13280,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.sprd.gallery3d.app.NewVideoActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 13380,
+    "orig_comp": "ComponentInfo{com.android.VideoPlayer/com.android.VideoPlayer.VideoPlayer}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 13480,
+    "orig_comp": "ComponentInfo{com.oppo.usercenter/com.oppo.usercenter.vip.UCVIPMainActivity}",
+    "drw_name": "vip",
+    "res_path": "res/xW.png"
+  },
+  {
+    "comp_offset": 13580,
+    "orig_comp": "ComponentInfo{com.oplus.vip/com.platform.usercenter.vip.UCVIPMainActivity}",
+    "drw_name": "vip",
+    "res_path": "res/xW.png"
+  },
+  {
+    "comp_offset": 13680,
+    "orig_comp": "ComponentInfo{com.oplus.member/com.oppo.usercenter.vip.UCVIPMainActivity}",
+    "drw_name": "vip",
+    "res_path": "res/xW.png"
+  },
+  {
+    "comp_offset": 13780,
+    "orig_comp": "ComponentInfo{com.xiaomi.market/com.xiaomi.market.ui.MarketTabActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 13880,
+    "orig_comp": "ComponentInfo{com.oneplus.market/com.oneplus.market.activity.MainActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 13980,
+    "orig_comp": "ComponentInfo{com.heytap.market/com.heytap.market.activity.MainActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14080,
+    "orig_comp": "ComponentInfo{com.heytap.market/com.heytap.market.activity.MainActivity100}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14180,
+    "orig_comp": "ComponentInfo{com.sec.android.app.samsungapps/com.sec.android.app.samsungapps.SamsungAppsMainActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14280,
+    "orig_comp": "ComponentInfo{com.smartisanos.appstore/com.smartisanos.common.ui.SplashActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14380,
+    "orig_comp": "ComponentInfo{com.meizu.mstore/com.meizu.flyme.appcenter.activitys.AppMainActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14480,
+    "orig_comp": "ComponentInfo{com.huawei.appmarket/com.huawei.appmarket.MainActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14580,
+    "orig_comp": "ComponentInfo{com.bbk.appstore/com.bbk.appstore.ui.AppStore}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14680,
+    "orig_comp": "ComponentInfo{com.fm.mstore.sony/com.meizu.flyme.appcenter.activitys.AppMainActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14780,
+    "orig_comp": "ComponentInfo{com.lenovo.leos.appstore/com.lenovo.leos.appstore.activities.Main}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14880,
+    "orig_comp": "ComponentInfo{zte.com.market/zte.com.market.LoginActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 14980,
+    "orig_comp": "ComponentInfo{com.miui.player/com.miui.player.ui.MusicBrowserActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15080,
+    "orig_comp": "ComponentInfo{com.cyanogenmod.eleven/com.cyanogenmod.eleven.ui.activities.HomeActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15180,
+    "orig_comp": "ComponentInfo{com.android.music/com.android.music.MusicBrowserActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15280,
+    "orig_comp": "ComponentInfo{com.android.music/com.android.music.activitymanagement.TopLevelActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15380,
+    "orig_comp": "ComponentInfo{com.android.music/com.android.music.ui.MusicBrowserActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15480,
+    "orig_comp": "ComponentInfo{com.android.music/com.android.music.MusicScanResultActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15580,
+    "orig_comp": "ComponentInfo{com.htc.music/com.htc.music.browserlayer.MusicBrowserTabActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15680,
+    "orig_comp": "ComponentInfo{com.meizu.media.music/com.meizu.media.music.MusicActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15780,
+    "orig_comp": "ComponentInfo{com.sonyericsson.music/com.sonyericsson.music.MusicActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15880,
+    "orig_comp": "ComponentInfo{com.android.mediacenter/com.android.mediacenter.PageActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 15980,
+    "orig_comp": "ComponentInfo{com.oppo.music/com.oppo.music.UnsupportCheckActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16080,
+    "orig_comp": "ComponentInfo{com.oppo.music/com.nearme.music.splash.SplashActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16180,
+    "orig_comp": "ComponentInfo{com.oppo.music/com.allsaints.music.ui.splash.SplashActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16280,
+    "orig_comp": "ComponentInfo{com.nbc.music/com.nbc.music.MusicBrowserActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16380,
+    "orig_comp": "ComponentInfo{com.sec.android.app.music/com.sec.android.app.music.common.activity.MusicMainActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16480,
+    "orig_comp": "ComponentInfo{com.heytap.music/com.nearme.music.splash.SplashActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16580,
+    "orig_comp": "ComponentInfo{com.heytap.music/com.allsaints.music.ui.splash.SplashActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16680,
+    "orig_comp": "ComponentInfo{com.heytap.music/com.allsaints.music.SplashActActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16780,
+    "orig_comp": "ComponentInfo{com.heytap.music/com.allsaints.music.SplashDefaultActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16880,
+    "orig_comp": "ComponentInfo{com.smartisanos.music/com.smartisanos.music.activities.MusicMain}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 16980,
+    "orig_comp": "ComponentInfo{com.banqu.samsung.music/com.banqu.music.WelcomeActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 17080,
+    "orig_comp": "ComponentInfo{com.huawei.music/com.android.mediacenter.PageActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 17180,
+    "orig_comp": "ComponentInfo{com.android.bbkmusic/com.android.bbkmusic.WidgetToTrackActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 17280,
+    "orig_comp": "ComponentInfo{org.lineageos.eleven/org.lineageos.eleven.ui.activities.HomeActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 17380,
+    "orig_comp": "ComponentInfo{com.lge.music/com.lge.music.MusicBrowserActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 17480,
+    "orig_comp": "ComponentInfo{org.calyxos.eleven/org.lineageos.eleven.ui.activities.HomeActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 17580,
+    "orig_comp": ":CAMERA",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 17680,
+    "orig_comp": "ComponentInfo{com.android.camera/com.android.camera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 17780,
+    "orig_comp": "ComponentInfo{com.android.camera/com.android.camera.CameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 17880,
+    "orig_comp": "ComponentInfo{com.android.camera/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 17980,
+    "orig_comp": "ComponentInfo{com.android.camera2/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18080,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18180,
+    "orig_comp": "ComponentInfo{com.htc.camera/com.htc.camera.CameraEntry}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18280,
+    "orig_comp": "ComponentInfo{com.motorola.camera/com.motorola.camera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18380,
+    "orig_comp": "ComponentInfo{com.meizu.media.camera/com.meizu.media.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18480,
+    "orig_comp": "ComponentInfo{com.sonyericsson.android.camera/com.sonyericsson.android.camera.CameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18580,
+    "orig_comp": "ComponentInfo{org.cyanogenmod.snap/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18680,
+    "orig_comp": "ComponentInfo{com.google.android.GoogleCamera/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18780,
+    "orig_comp": "ComponentInfo{com.sec.android.app.camera/com.sec.android.app.camera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18880,
+    "orig_comp": "ComponentInfo{com.oneplus.camera/com.oneplus.camera.OPCameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 18980,
+    "orig_comp": "ComponentInfo{com.oppo.camera/com.oppo.camera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19080,
+    "orig_comp": "ComponentInfo{jp.co.sharp.android.camera/jp.co.sharp.android.camera.stillimagecamera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19180,
+    "orig_comp": "ComponentInfo{org.lineageos.snap/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19280,
+    "orig_comp": "ComponentInfo{com.oplus.camera/com.oplus.camera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19380,
+    "orig_comp": "ComponentInfo{com.huawei.camera/com.huawei.camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19480,
+    "orig_comp": "ComponentInfo{com.motorola.camera3/com.motorola.camera.Camera}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19580,
+    "orig_comp": "ComponentInfo{com.motorola.camera3/com.motorola.camera.MirrorCameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19680,
+    "orig_comp": "ComponentInfo{com.nothing.camera/com.nothing.camera.activity.CameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19780,
+    "orig_comp": "ComponentInfo{org.mokee.snap/com.android.camera.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19880,
+    "orig_comp": "ComponentInfo{com.lge.camera/com.lge.camera.CameraAppLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 19980,
+    "orig_comp": "ComponentInfo{com.zte.camera/com.zte.camera.CameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 20080,
+    "orig_comp": "ComponentInfo{org.lineageos.aperture/org.lineageos.aperture.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 20180,
+    "orig_comp": "ComponentInfo{jp.co.sony.mc.cameraapq/jp.co.sony.mc.camera.CameraActivity}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 20280,
+    "orig_comp": "ComponentInfo{org.derpfest.flash/org.lineageos.aperture.CameraLauncher}",
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_offset": 20380,
+    "orig_comp": ":SMS",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 20480,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.MmsTabActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 20580,
+    "orig_comp": "ComponentInfo{com.android.messaging/com.android.messaging.ui.conversationlist.ConversationListActivity}",
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_offset": 20680,
+    "orig_comp": "ComponentInfo{com.mms.ics.ext/com.mms.ics.ext.ui.ConversationList}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 20780,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.ConversationList}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 20880,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.MainUISelection}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 20980,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.MultipleActivitiesMain}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21080,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.ConversationComposer}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21180,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.MainLayerTabSwitchActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21280,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.ModeActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21380,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.UiController}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21480,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.ViewControllerActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21580,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.VissageActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21680,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.MessageTabActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21780,
+    "orig_comp": "ComponentInfo{com.android.mms/com.yulong.android.mms.ui.MmsMainListFormActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21880,
+    "orig_comp": "ComponentInfo{com.android.mms/com.android.mms.ui.BootActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 21980,
+    "orig_comp": "ComponentInfo{com.android.mms/com.yulong.android.contacts.dial.DialActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 22080,
+    "orig_comp": "ComponentInfo{com.htc.sense.mms/com.htc.sense.mms.ui.ConversationList}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 22180,
+    "orig_comp": "ComponentInfo{com.samsung.android.messaging/com.android.mms.ui.ConversationComposer}",
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_offset": 22280,
+    "orig_comp": "ComponentInfo{com.zui.mms/com.fancymaker.mms.ui.XuiMmsMainActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 22380,
+    "orig_comp": "ComponentInfo{com.sonyericsson.conversations/com.sonyericsson.conversations.ui.ConversationListActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 22480,
+    "orig_comp": "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}",
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_offset": 22580,
+    "orig_comp": "ComponentInfo{com.oneplus.mms/com.android.mms.ui.ConversationList}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 22680,
+    "orig_comp": "ComponentInfo{com.fm.mms.sony/com.android.messaging.ui.conversationlist.ConversationListActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 22780,
+    "orig_comp": "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity}",
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_offset": 22880,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.StkMain}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 22980,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity2}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23080,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23180,
+    "orig_comp": "ComponentInfo{com.android.stk2/com.android.stk2.StkLauncherActivity}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23280,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.OppoStkLauncherActivity1}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23380,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.OppoStkLauncherActivity2}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23480,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.mtk.StkLauncherActivityI}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23580,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.mtk.StkLauncherActivityII}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23680,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.OplusStkLauncherActivity1}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23780,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.OplusStkLauncherActivity2}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23880,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivity_DualSim}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 23980,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.StkLauncherActivityOther1}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 24080,
+    "orig_comp": "ComponentInfo{com.android.stk/com.android.stk.StkLauncherListActivity}",
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_offset": 24180,
+    "orig_comp": "ComponentInfo{com.heytap.reader/com.chaozh.iReader.ui.activity.WelcomeActivity}",
+    "drw_name": "reader",
+    "res_path": "res/bu.png"
+  },
+  {
+    "comp_offset": 24280,
+    "orig_comp": "ComponentInfo{com.oppo.reader/com.chaozh.iReader.ui.activity.WelcomeActivity}",
+    "drw_name": "reader",
+    "res_path": "res/bu.png"
+  },
+  {
+    "comp_offset": 24380,
+    "orig_comp": "ComponentInfo{com.huawei.hwireader/com.chaozh.iReader.ui.activity.WelcomeActivity}",
+    "drw_name": "reader",
+    "res_path": "res/bu.png"
+  },
+  {
+    "comp_offset": 24480,
+    "orig_comp": "ComponentInfo{com.miui.weather2/com.miui.weather2.ActivityWeatherMain}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 24580,
+    "orig_comp": "ComponentInfo{com.sonymobile.xperiaweather/com.sonymobile.xperiaweather.MainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 24680,
+    "orig_comp": "ComponentInfo{net.oneplus.weather/net.oneplus.weather.app.MainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 24780,
+    "orig_comp": "ComponentInfo{net.oneplus.weather/com.oplus.weather.main.view.WeatherMainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 24880,
+    "orig_comp": "ComponentInfo{com.coloros.weather/com.coloros.weather.OppoMainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 24980,
+    "orig_comp": "ComponentInfo{com.sec.android.daemonapp/com.samsung.android.weather.app.AppLauncherActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25080,
+    "orig_comp": "ComponentInfo{com.coloros.weather2/com.coloros.weather.main.view.WeatherMainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25180,
+    "orig_comp": "ComponentInfo{com.coloros.weather2/com.coloros.weather.OppoMainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25280,
+    "orig_comp": "ComponentInfo{com.coloros.weather2/com.oplus.weather.main.view.WeatherMainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25380,
+    "orig_comp": "ComponentInfo{com.smartisanos.weather/com.smartisanos.weather.CityWeather}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25480,
+    "orig_comp": "ComponentInfo{com.meizu.flyme.weather/com.hy.weather.mz.modules.home.WeatherMainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25580,
+    "orig_comp": "ComponentInfo{com.huawei.android.totemweather/com.huawei.android.totemweather.WeatherHome}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25680,
+    "orig_comp": "ComponentInfo{com.vivo.weather/com.vivo.weather.WeatherMain}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25780,
+    "orig_comp": "ComponentInfo{com.zte.mifavor.weather/com.zte.mifavor.weather.adver.SplashActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25880,
+    "orig_comp": "ComponentInfo{com.nothing.weather/com.nothing.weather.main.ui.MainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 25980,
+    "orig_comp": "ComponentInfo{com.nothing.weather/com.nothing.weather.ui.main.MainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 26080,
+    "orig_comp": "ComponentInfo{com.xiaomi.smarthome/com.xiaomi.smarthome.SmartHomeMainActivity}",
+    "drw_name": "smart_home",
+    "res_path": "res/1G.png"
+  },
+  {
+    "comp_offset": 26180,
+    "orig_comp": "ComponentInfo{com.heytap.smarthome/com.heytap.smarthome.LaunchActivity}",
+    "drw_name": "smart_home",
+    "res_path": "res/1G.png"
+  },
+  {
+    "comp_offset": 26280,
+    "orig_comp": "ComponentInfo{com.heytap.smarthome/com.heytap.smarthome.LauncherActivity}",
+    "drw_name": "smart_home",
+    "res_path": "res/1G.png"
+  },
+  {
+    "comp_offset": 26380,
+    "orig_comp": "ComponentInfo{com.meizu.smarthome/com.meizu.smarthome.MainActivity}",
+    "drw_name": "smart_home",
+    "res_path": "res/1G.png"
+  },
+  {
+    "comp_offset": 26480,
+    "orig_comp": "ComponentInfo{com.miui.notes/com.miui.notes.ui.NotesListActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 26580,
+    "orig_comp": "ComponentInfo{com.oneplus.note/com.oneplus.note.ui.MainActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 26680,
+    "orig_comp": "ComponentInfo{com.oneplus.note/com.nearme.note.main.MainActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 26780,
+    "orig_comp": "ComponentInfo{com.nearme.note/com.nearme.note.view.AllNoteActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 26880,
+    "orig_comp": "ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.MemoListActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 26980,
+    "orig_comp": "ComponentInfo{com.coloros.note/com.nearme.note.view.AllNoteActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27080,
+    "orig_comp": "ComponentInfo{com.coloros.note/com.nearme.note.main.MainActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27180,
+    "orig_comp": "ComponentInfo{com.smartisanos.notes/com.smartisanos.notes.NotesActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27280,
+    "orig_comp": "ComponentInfo{com.meizu.notepaper/com.meizu.flyme.notepaper.app.NotePaperActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27380,
+    "orig_comp": "ComponentInfo{com.sprd.sprdnote/com.sprd.sprdnote.NoteActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27480,
+    "orig_comp": "ComponentInfo{com.android.notes/com.android.notes.Notes}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27580,
+    "orig_comp": "ComponentInfo{com.motorola.stylus/com.motorola.stylus.manager.NoteManagerActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 27680,
+    "orig_comp": ":GALLERY",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 27780,
+    "orig_comp": "ComponentInfo{com.miui.gallery/com.miui.gallery.activity.HomePageActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 27880,
+    "orig_comp": "ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.Gallery}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 27980,
+    "orig_comp": "ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28080,
+    "orig_comp": "ComponentInfo{com.sec.android.gallery3d/com.sec.android.gallery3d.app.GalleryOpaqueActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28180,
+    "orig_comp": "ComponentInfo{com.android.gallery/com.android.camera.GalleryPicker}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28280,
+    "orig_comp": "ComponentInfo{com.google.android.gallery3d/com.android.gallery3d.app.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28380,
+    "orig_comp": "ComponentInfo{com.google.android.gallery3d/com.android.gallery3d.app.Gallery}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28480,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.gallery3d.app.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28580,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.gallery3d.app.Gallery}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28680,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.huawei.gallery.app.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28780,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.huawei.gallery.app.GalleryMain}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28880,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.hwcamera}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 28980,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.gallery3d.vivo.GalleryTabActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29080,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.gallery3d.camera_activity1}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29180,
+    "orig_comp": "ComponentInfo{com.htc.album/com.htc.album.AlbumMain.ActivityMainTabHost}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29280,
+    "orig_comp": "ComponentInfo{com.meizu.media.gallery/com.meizu.media.gallery.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29380,
+    "orig_comp": "ComponentInfo{com.motorola.MotGallery2/com.android.gallery3d.app.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29480,
+    "orig_comp": "ComponentInfo{com.sonyericsson.album/com.sonyericsson.album.MainActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29580,
+    "orig_comp": "ComponentInfo{com.coloros.gallery3d/com.oppo.gallery3d.app.Gallery}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29680,
+    "orig_comp": "ComponentInfo{com.oneplus.gallery/com.oneplus.gallery.OPGalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29780,
+    "orig_comp": "ComponentInfo{com.oneplus.gallery/com.oneplus.gallery.app.MainActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29880,
+    "orig_comp": "ComponentInfo{com.oneplus.gallery/com.coloros.gallery3d.app.MainActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 29980,
+    "orig_comp": "ComponentInfo{com.sec.android.gallery3d/com.samsung.android.gallery.app.activity.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30080,
+    "orig_comp": "ComponentInfo{com.coloros.gallery3d/com.coloros.gallery3d.app.MainActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30180,
+    "orig_comp": "ComponentInfo{jp.co.sharp.android.picturemanager/jp.co.sharp.android.picturemanager.media.PictureManager}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30280,
+    "orig_comp": "ComponentInfo{com.huawei.photos/com.huawei.gallery.app.GalleryMain}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30380,
+    "orig_comp": "ComponentInfo{com.vivo.gallery/com.android.gallery3d.vivo.GalleryTabActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30480,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.android.gallery3d.v2.app.GalleryActivity2}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30580,
+    "orig_comp": "ComponentInfo{com.fm.media.gallery.sony/com.meizu.media.gallery.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30680,
+    "orig_comp": "ComponentInfo{com.motorola.cn.gallery/com.motorola.cn.gallery.app.GalleryActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30780,
+    "orig_comp": "ComponentInfo{com.android.gallery3d/com.zte.gallery3d.activity.launcher.MainGallery}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30880,
+    "orig_comp": "ComponentInfo{org.fossify.gallery/org.fossify.gallery.activities.SplashActivity.Green}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 30980,
+    "orig_comp": "ComponentInfo{org.lineageos.glimpse/org.lineageos.glimpse.MainActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 31080,
+    "orig_comp": "ComponentInfo{org.calyxos.glimpse/org.lineageos.glimpse.MainActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 31180,
+    "orig_comp": ":EMAIL",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31280,
+    "orig_comp": "ComponentInfo{com.android.email/com.android.email.activity.Welcome}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31380,
+    "orig_comp": "ComponentInfo{com.android.email/com.android.email.activity.EmailActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31480,
+    "orig_comp": "ComponentInfo{com.google.android.email/com.android.email.activity.Welcome}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31580,
+    "orig_comp": "ComponentInfo{com.htc.android.mail/com.htc.android.mail.MailListTab}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31680,
+    "orig_comp": "ComponentInfo{com.htc.android.mail/com.htc.android.mail.MultipleActivitiesMain}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31780,
+    "orig_comp": "ComponentInfo{com.motorola.blur.email/com.motorola.blur.email.mailbox.ViewFolderActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31880,
+    "orig_comp": "ComponentInfo{com.motorola.blur.email/com.motorola.blur.email.mailbox.MailListActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 31980,
+    "orig_comp": "ComponentInfo{com.motorola.motoemail/com.android.email.activity.Welcome}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32080,
+    "orig_comp": "ComponentInfo{com.samsung.android.email.provider/com.samsung.android.email.ui.activity.MessageListXL}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32180,
+    "orig_comp": "ComponentInfo{com.sonymobile.email/com.sonymobile.email.activity.Welcome}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32280,
+    "orig_comp": "ComponentInfo{com.netease.mobimail.oneplus/com.netease.mobimail.activity.LaunchActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32380,
+    "orig_comp": "ComponentInfo{com.android.email/com.kingsoft.email.activity.setup.GuideActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32480,
+    "orig_comp": "ComponentInfo{com.android.email/com.android.email.login.activity.WelcomeActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32580,
+    "orig_comp": "ComponentInfo{com.android.email/com.wps.multiwindow.main.HomeActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32680,
+    "orig_comp": "ComponentInfo{com.vivo.email/com.vivo.email.activity.Welcome}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32780,
+    "orig_comp": "ComponentInfo{com.fm.email.sony/com.android.email.activity.EmailActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 32880,
+    "orig_comp": "ComponentInfo{com.finshell.wallet/com.nearme.wallet.SplashActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 32980,
+    "orig_comp": "ComponentInfo{com.mipay.wallet/com.mipay.wallet.ui.MipayEntryActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33080,
+    "orig_comp": "ComponentInfo{com.mipay.wallet/com.xiaomi.jr.app.MiFinanceActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33180,
+    "orig_comp": "ComponentInfo{com.samsung.android.spay/com.samsung.android.spay.ui.SpayMainActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33280,
+    "orig_comp": "ComponentInfo{com.smartisanos.wallet/com.smartisanos.wallet.WalletMainActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33380,
+    "orig_comp": "ComponentInfo{com.meizu.mznfcpay/com.meizu.mznfcpay.homepage.HomeActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33480,
+    "orig_comp": "ComponentInfo{com.huawei.wallet/com.huawei.wallet.view.MainActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33580,
+    "orig_comp": "ComponentInfo{com.vivo.wallet/com.vivo.wallet.StartPageActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33680,
+    "orig_comp": "ComponentInfo{com.motorola.cn.wallet/com.motorola.cn.wallet.MainActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 33780,
+    "orig_comp": "ComponentInfo{com.lenovo.fm/com.lenovo.fm.RadioActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 33880,
+    "orig_comp": "ComponentInfo{com.android.fmradio/component.qiku.FmMainActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 33980,
+    "orig_comp": "ComponentInfo{com.miui.fm/com.miui.fmradio.FmActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34080,
+    "orig_comp": "ComponentInfo{com.miui.fm/fm.qingting.qtradio.WelcomeActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34180,
+    "orig_comp": "ComponentInfo{com.sec.android.app.fm/com.sec.android.app.fm.MainActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34280,
+    "orig_comp": "ComponentInfo{com.android.fmradio/com.android.fmradio.FmMainActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34380,
+    "orig_comp": "ComponentInfo{com.vivo.FMRadio/com.vivo.FMRadio.FMRadio}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34480,
+    "orig_comp": "ComponentInfo{com.caf.fmradio/com.caf.fmradio.FMRadio}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34580,
+    "orig_comp": "ComponentInfo{com.huawei.android.FMRadio/com.huawei.FMRadio.page.PageActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34680,
+    "orig_comp": "ComponentInfo{com.motorola.fmplayer/com.motorola.fmplayer.ChangeThemeActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 34780,
+    "orig_comp": "ComponentInfo{com.xiaomi.scanner/com.xiaomi.scanner.app.ScanActivity}",
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_offset": 34880,
+    "orig_comp": "ComponentInfo{com.miui.barcodescanner/com.miui.barcodescanner.activity.CaptureActivity}",
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_offset": 34980,
+    "orig_comp": "ComponentInfo{com.lenovo.motorola.argus.camera/com.lenovo.motorola.argus.camera.CameraLauncher}",
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_offset": 35080,
+    "orig_comp": "ComponentInfo{com.flyme.scanner/com.flyme.scanner.SplashScanActivity}",
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_offset": 35180,
+    "orig_comp": "ComponentInfo{com.coloros.ocrscanner/com.oplus.scanner.ui.main.CameraActivity}",
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_offset": 35280,
+    "orig_comp": "ComponentInfo{com.xiaomi.gamecenter/com.xiaomi.gamecenter.ui.MainTabActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35380,
+    "orig_comp": "ComponentInfo{com.nearme.gamecenter/com.nearme.gamecenter.ui.activity.SplashActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35480,
+    "orig_comp": "ComponentInfo{com.nearme.gamecenter/com.nearme.gamecenter.DynamicAliasFive}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35580,
+    "orig_comp": "ComponentInfo{com.oneplus.gamespace/com.oneplus.gamespace.ui.main.MainActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35680,
+    "orig_comp": "ComponentInfo{com.samsung.android.game.gamehome/com.samsung.android.game.gamehome.activity.StartActivityCN}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35780,
+    "orig_comp": "ComponentInfo{com.huawei.gamebox/com.huawei.gamebox.GameBoxActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35880,
+    "orig_comp": "ComponentInfo{com.vivo.game/com.vivo.game.ui.LogoActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 35980,
+    "orig_comp": "ComponentInfo{com.motorola.gamemode/com.motorola.gamemode.ui.launcher.main.GameCenterActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 36080,
+    "orig_comp": "ComponentInfo{com.meizu.flyme.gamecenter/com.meizu.flyme.gamecenter.activity.GameMainActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 36180,
+    "orig_comp": "ComponentInfo{com.oplus.games/com.oplus.games.ui.main.MainGameActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 36280,
+    "orig_comp": ":CALCULATOR",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36380,
+    "orig_comp": "ComponentInfo{com.miui.calculator/com.miui.calculator.cal.CalculatorActivity}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36480,
+    "orig_comp": "ComponentInfo{com.google.android.calculator/com.android.calculator2.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36580,
+    "orig_comp": "ComponentInfo{com.android.calculator2/com.android.calculator2.CalculatorActivity}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36680,
+    "orig_comp": "ComponentInfo{com.android.calculator2/com.android.calculator2.Calculator-Dark}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36780,
+    "orig_comp": "ComponentInfo{com.android.calculator2/com.android.calculator2.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36880,
+    "orig_comp": "ComponentInfo{com.android2.calculator3/com.android2.calculator3.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 36980,
+    "orig_comp": "ComponentInfo{com.android2.calculator3/com.xlythe.calculator.material.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37080,
+    "orig_comp": "ComponentInfo{com.htc.calculator/com.htc.calculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37180,
+    "orig_comp": "ComponentInfo{com.meizu.flyme.calculator/com.meizu.flyme.calculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37280,
+    "orig_comp": "ComponentInfo{com.sec.android.app.popupcalculator/com.sec.android.app.popupcalculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37380,
+    "orig_comp": "ComponentInfo{com.oneplus.calculator/com.oneplus.calculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37480,
+    "orig_comp": "ComponentInfo{com.oneplus.calculator/com.android.calculator2.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37580,
+    "orig_comp": "ComponentInfo{com.coloros.calculator/com.android.calculator2.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37680,
+    "orig_comp": "ComponentInfo{com.smartisanos.calculator/com.smartisanos.calculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37780,
+    "orig_comp": "ComponentInfo{com.huawei.calculator/com.huawei.calculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37880,
+    "orig_comp": "ComponentInfo{com.android.bbkcalculator/com.android.bbkcalculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 37980,
+    "orig_comp": "ComponentInfo{com.sonymobile.exactcalculator/com.sonymobile.exactcalculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 38080,
+    "orig_comp": "ComponentInfo{com.motorola.cn.calculator/com.motorola.cn.calculator.Calculator}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 38180,
+    "orig_comp": "ComponentInfo{com.meizu.flyme.calculator/com.meizu.flyme.calculator.CalculatorActivity}",
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_offset": 38280,
+    "orig_comp": ":BROWSER",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38380,
+    "orig_comp": "ComponentInfo{com.android.browser/com.android.browser.BrowserActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38480,
+    "orig_comp": "ComponentInfo{com.google.android.browser/com.android.browser.BrowserActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38580,
+    "orig_comp": "ComponentInfo{com.android.browser/com.google.android.apps.chrome.Main}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38680,
+    "orig_comp": "ComponentInfo{com.android.browser/com.android.browser.PermissionCheckActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38780,
+    "orig_comp": "ComponentInfo{com.android.browser/com.android.browser.permission.PermissionCheckActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38880,
+    "orig_comp": "ComponentInfo{org.cyanogenmod.gello.browser/com.android.browser.BrowserLauncher}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 38980,
+    "orig_comp": "ComponentInfo{com.vivo.browser/com.vivo.browser.BrowserActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39080,
+    "orig_comp": "ComponentInfo{com.sec.android.app.sbrowser/com.sec.android.app.sbrowser.SBrowserMainActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39180,
+    "orig_comp": "ComponentInfo{com.android.browser/com.tencent.mtt.SplashActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39280,
+    "orig_comp": "ComponentInfo{com.heytap.browser/com.android.browser.BrowserActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39380,
+    "orig_comp": "ComponentInfo{com.android.browser/com.android.browser.launch.SplashActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39480,
+    "orig_comp": "ComponentInfo{com.huawei.browser/com.huawei.browser.Main2}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39580,
+    "orig_comp": "ComponentInfo{com.qihoo.sonybrowser/com.android.browser.SplashActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39680,
+    "orig_comp": "ComponentInfo{com.zui.browser/com.lenovo.browser.BrowserActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39780,
+    "orig_comp": "ComponentInfo{org.lineageos.jelly/org.lineageos.jelly.MainActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39880,
+    "orig_comp": "ComponentInfo{com.android.browser/com.android.browser.BrowserLaunchActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 39980,
+    "orig_comp": "ComponentInfo{jp.co.sony.mc.browser/jp.co.sony.mc.browser.MainActivity}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 40080,
+    "orig_comp": "ComponentInfo{com.miui.securitycenter/com.miui.securityscan.MainActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40180,
+    "orig_comp": "ComponentInfo{com.oneplus.security/com.oneplus.security.view.SecurityMainActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40280,
+    "orig_comp": "ComponentInfo{com.coloros.safecenter/com.coloros.safecenter.FakeActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40380,
+    "orig_comp": "ComponentInfo{com.huawei.systemmanager/com.huawei.systemmanager.mainscreen.MainScreenActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40480,
+    "orig_comp": "ComponentInfo{com.android.spare_parts/com.android.spare_parts.SpareParts}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40580,
+    "orig_comp": "ComponentInfo{com.samsung.android.sm_cn/com.samsung.android.sm.ui.cstyleboard.SmartManagerDashBoardActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40680,
+    "orig_comp": "ComponentInfo{com.coloros.phonemanager/com.coloros.phonemanager.FakeActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40780,
+    "orig_comp": "ComponentInfo{com.coloros.phonemanager/com.oplus.phonemanager.FakeActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40880,
+    "orig_comp": "ComponentInfo{com.smartisanos.security/com.smartisanos.securitycenter.MainActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 40980,
+    "orig_comp": "ComponentInfo{com.iqoo.secure/com.iqoo.secure.MainActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 41080,
+    "orig_comp": "ComponentInfo{com.motorola.deviceguard/com.motorola.deviceguard.portal.activity.PortalActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 41180,
+    "orig_comp": "ComponentInfo{com.iqoo.secure/com.iqoo.secure.MainGuideActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 41280,
+    "orig_comp": "ComponentInfo{com.motorola.deviceshield/com.motorola.deviceshield.activity.MainActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 41380,
+    "orig_comp": "ComponentInfo{com.zte.heartyservice/com.zte.heartyservice.main.HeartServiceActivityLauncher}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 41480,
+    "orig_comp": "ComponentInfo{com.sec.android.app.shealth/com.samsung.android.app.shealth.home.HomeMainActivity}",
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_offset": 41580,
+    "orig_comp": "ComponentInfo{com.heytap.health/com.heytap.health.oobe.LaunchActivity}",
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_offset": 41680,
+    "orig_comp": "ComponentInfo{com.vivo.health/com.vivo.health.main.activity.GuideActivity}",
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_offset": 41780,
+    "orig_comp": "ComponentInfo{com.zui.zhealthy/com.zui.zhealthy.newpage.NewMainActivity}",
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_offset": 41880,
+    "orig_comp": "ComponentInfo{com.vivo.health/com.vivo.health.main.activity.GuideActivity}",
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_offset": 41980,
+    "orig_comp": "ComponentInfo{com.miui.bugreport/com.miui.bugreport.ui.MainTabActivity}",
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_offset": 42080,
+    "orig_comp": "ComponentInfo{com.sonymobile.support/com.sonymobile.support.InAppSupportLauncher}",
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_offset": 42180,
+    "orig_comp": "ComponentInfo{com.oneplus.opbugreport/com.oneplus.opbugreport.OPUploadReport}",
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_offset": 42280,
+    "orig_comp": "ComponentInfo{com.coloros.logkit/com.coloros.logkit.activity.MainAliasActivity}",
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_offset": 42380,
+    "orig_comp": "ComponentInfo{com.oplus.logkit/com.oplus.logkit.activity.MainAliasActivity}",
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_offset": 42480,
+    "orig_comp": ":CLOCK",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 42580,
+    "orig_comp": "ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClockTabActivity}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 42680,
+    "orig_comp": "ComponentInfo{com.motorola.blur/com.motorola.blur.alarmclock.AlarmClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 42780,
+    "orig_comp": "ComponentInfo{com.google.android.deskclock/com.android.deskclock.DeskClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 42880,
+    "orig_comp": "ComponentInfo{com.android.deskclock/com.android.deskclock.AlarmsMainActivity}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 42980,
+    "orig_comp": "ComponentInfo{com.android.deskclock/com.android.deskclock.DeskClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43080,
+    "orig_comp": "ComponentInfo{com.android.deskclock/com.android.deskclock.AlarmClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43180,
+    "orig_comp": "ComponentInfo{com.htc.android.worldclock/com.htc.android.worldclock.WorldClockTabControl}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43280,
+    "orig_comp": "ComponentInfo{com.android.alarmclock/com.meizu.flyme.alarmclock.DeskClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43380,
+    "orig_comp": "ComponentInfo{com.android.BBKClock/com.android.BBKClock.Timer}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43480,
+    "orig_comp": "ComponentInfo{com.sec.android.app.clockpackage/com.sec.android.app.clockpackage.ClockPackage}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43580,
+    "orig_comp": "ComponentInfo{com.sonyericsson.organizer/com.sonyericsson.organizer.Organizer}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43680,
+    "orig_comp": "ComponentInfo{com.oneplus.deskclock/com.oneplus.deskclock.DeskClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43780,
+    "orig_comp": "ComponentInfo{com.oneplus.deskclock/com.oplus.alarmclock.AlarmClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43880,
+    "orig_comp": "ComponentInfo{com.coloros.alarmclock/com.coloros.alarmclock.AlarmClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 43980,
+    "orig_comp": "ComponentInfo{com.coloros.alarmclock/com.oplus.alarmclock.AlarmClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 44080,
+    "orig_comp": "ComponentInfo{com.smartisanos.clock/com.smartisanos.clock.activity.ClockActivity}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 44180,
+    "orig_comp": "ComponentInfo{com.motorola.cn.deskclock/com.motorola.cn.deskclock.DeskClock}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 44280,
+    "orig_comp": "ComponentInfo{com.lge.clock/com.lge.clock.AlarmClockActivity}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 44380,
+    "orig_comp": "ComponentInfo{zte.com.cn.alarmclock/zte.com.cn.alarmclock.activity.AlarmClockActivity}",
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_offset": 44480,
+    "orig_comp": "ComponentInfo{com.android.fileexplorer/com.android.fileexplorer.FileExplorerTabActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 44580,
+    "orig_comp": "ComponentInfo{com.oneplus.filemanager/com.oneplus.filemanager.HomePageActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 44680,
+    "orig_comp": "ComponentInfo{com.oneplus.filemanager/com.oplus.filemanager.main.ui.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 44780,
+    "orig_comp": "ComponentInfo{com.huawei.hidisk/com.huawei.hidisk.filemanager.FileManager}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 44880,
+    "orig_comp": "ComponentInfo{com.huawei.filemanager/com.huawei.hidisk.filemanager.FileManager}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 44980,
+    "orig_comp": "ComponentInfo{com.nbc.filemanager/com.fihtdc.filemanager.FileManager}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45080,
+    "orig_comp": "ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.external.ui.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45180,
+    "orig_comp": "ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.ForMyFilesAppIconInHomeScreenActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45280,
+    "orig_comp": "ComponentInfo{com.sec.android.app.myfiles/com.sec.android.app.myfiles.ui.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45380,
+    "orig_comp": "ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.filerefactor.ui.main.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45480,
+    "orig_comp": "ComponentInfo{com.smartisanos.filemanager/com.smartisan.filemanager.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45580,
+    "orig_comp": "ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.ad.SplashActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45680,
+    "orig_comp": "ComponentInfo{com.coloros.filemanager/com.coloros.filemanager.Main}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45780,
+    "orig_comp": "ComponentInfo{com.coloros.filemanager/com.oplus.filemanager.main.ui.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45880,
+    "orig_comp": "ComponentInfo{com.android.fileexplorer/com.android.fileexplorer.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 45980,
+    "orig_comp": "ComponentInfo{com.android.filemanager/com.android.filemanager.FileManagerActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 46080,
+    "orig_comp": "ComponentInfo{com.zui.filemanager/com.zui.filemanager.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 46180,
+    "orig_comp": "ComponentInfo{zte.com.cn.filer/zte.com.cn.filer.FileMgrActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 46280,
+    "orig_comp": "ComponentInfo{com.meizu.filemanager/com.meizu.flyme.filemanager.activity.HomeActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 46380,
+    "orig_comp": "ComponentInfo{com.heytap.cloud/com.heytap.cloud.activity.OPCloudSettingsActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 46480,
+    "orig_comp": "ComponentInfo{com.heytap.cloud/com.heytap.cloud.activity.CloudSettingsActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 46580,
+    "orig_comp": "ComponentInfo{com.heytap.cloud/com.heytap.cloud.home.ui.CloudLauncherActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 46680,
+    "orig_comp": "ComponentInfo{com.huawei.hidisk/com.huawei.android.hicloud.ui.activity.NewHiSyncSettingAliasActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 46780,
+    "orig_comp": "ComponentInfo{com.bbk.cloud/com.bbk.cloud.activities.BBKCloudHomeScreen}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 46880,
+    "orig_comp": "ComponentInfo{com.lenovo.leos.cloud.sync/com.lenovo.leos.cloud.sync.UIv5.V5SplashActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 46980,
+    "orig_comp": ":CALENDAR",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47080,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.homepage.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47180,
+    "orig_comp": "ComponentInfo{com.google.android.calendar/com.android.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47280,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47380,
+    "orig_comp": "ComponentInfo{am.sunrise.android.calendar/am.sunrise.android.calendar.ui.HomeActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47480,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.meizu.flyme.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47580,
+    "orig_comp": "ComponentInfo{com.oneplus.calendar/com.android.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47680,
+    "orig_comp": "ComponentInfo{com.google.android.calendar/com.android.calendar.LaunchActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47780,
+    "orig_comp": "ComponentInfo{com.google.android.calendar/com.android.calendar.HtcCalendarProvider}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47880,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.CalendarTabActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 47980,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.MonthActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48080,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.LaunchActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48180,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.AgendaActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48280,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.EventInfoActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48380,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.EditEventActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48480,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.timeline.EventListWithStartTime}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48580,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.ChooserActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48680,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.android.calendar.LaunchTasksActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48780,
+    "orig_comp": "ComponentInfo{com.htc.calendar/com.htc.calendar.CalendarActivityMain}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48880,
+    "orig_comp": "ComponentInfo{com.lenovo.android.calendar/com.lenovo.android.calendar.SplashActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 48980,
+    "orig_comp": "ComponentInfo{com.sonymobile.calendar/com.sonymobile.calendar.LaunchActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49080,
+    "orig_comp": "ComponentInfo{cn.nubia.calendar.preset/cn.nubia.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49180,
+    "orig_comp": "ComponentInfo{com.bbk.calendar/com.bbk.calendar.MainActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49280,
+    "orig_comp": "ComponentInfo{com.lenovo.calendar/com.lenovo.calendar.splashpic.SplashActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49380,
+    "orig_comp": "ComponentInfo{com.zui.calendar/com.zui.calendar.MainActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49480,
+    "orig_comp": "ComponentInfo{com.samsung.android.calendar/com.samsung.android.app.calendar.activity.MainActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49580,
+    "orig_comp": "ComponentInfo{com.coloros.calendar/com.android.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49680,
+    "orig_comp": "ComponentInfo{com.android.calendar/com.simplemobiletools.calendar.pro.activities.SplashActivity.Primary}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49780,
+    "orig_comp": "ComponentInfo{org.lineageos.etar/com.android.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49880,
+    "orig_comp": "ComponentInfo{org.calyxos.etar/com.android.calendar.AllInOneActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 49980,
+    "orig_comp": "ComponentInfo{com.android.soundrecorder/com.android.soundrecorder.SoundRecorder}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50080,
+    "orig_comp": "ComponentInfo{com.android.soundrecorder/com.android.soundrecorder.StartActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50180,
+    "orig_comp": "ComponentInfo{com.sonymobile.androidapp.audiorecorder/com.sonymobile.androidapp.audiorecorder.activity.MainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50280,
+    "orig_comp": "ComponentInfo{com.oneplus.soundrecorder/com.oneplus.soundrecorder.SoundRecorder}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50380,
+    "orig_comp": "ComponentInfo{com.oneplus.soundrecorder/com.soundrecorder.browsefile.BrowseFile}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50480,
+    "orig_comp": "ComponentInfo{org.lineageos.recorder/org.lineageos.recorder.RecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50580,
+    "orig_comp": "ComponentInfo{com.evenwell.voicenote/com.evenwell.voicenote.MainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50680,
+    "orig_comp": "ComponentInfo{com.sec.android.app.voicenote/com.sec.android.app.voicenote.main.VNMainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50780,
+    "orig_comp": "ComponentInfo{com.coloros.soundrecorder/oppo.multimedia.soundrecorder.RecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50880,
+    "orig_comp": "ComponentInfo{com.coloros.soundrecorder/oppo.multimedia.soundrecorder.filebrowser.BrowseFile}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 50980,
+    "orig_comp": "ComponentInfo{com.coloros.soundrecorder/oplus.multimedia.soundrecorder.filebrowser.BrowseFile}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51080,
+    "orig_comp": "ComponentInfo{com.coloros.soundrecorder/com.soundrecorder.browsefile.BrowseFile}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51180,
+    "orig_comp": "ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.MainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51280,
+    "orig_comp": "ComponentInfo{com.android.soundrecorder/com.android.soundrecorder.MzRecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51380,
+    "orig_comp": "ComponentInfo{com.android.soundrecorder/com.sprd.soundrecorder.RecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51480,
+    "orig_comp": "ComponentInfo{com.android.bbksoundrecorder/com.android.activity.ReclistActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51580,
+    "orig_comp": "ComponentInfo{com.motorola.cn.recorder/com.motorola.cn.recorder.ui.main.MainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51680,
+    "orig_comp": "ComponentInfo{com.motorola.cn.recorder/com.motorola.cn.recorder.SoundRecorder}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51780,
+    "orig_comp": "ComponentInfo{com.motorola.audiorecorder/com.motorola.audiorecorder.ui.main.MainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51880,
+    "orig_comp": "ComponentInfo{com.nothing.soundrecorder/com.nothing.ui.NewMainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 51980,
+    "orig_comp": "ComponentInfo{com.nothing.soundrecorder/com.nothing.soundrecorder.ui.NewMainActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 52080,
+    "orig_comp": "ComponentInfo{org.mokee.recorder/org.lineageos.recorder.RecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 52180,
+    "orig_comp": "ComponentInfo{com.android.soundrecorder/com.android.soundrecorder.activity.MzRecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 52280,
+    "orig_comp": "ComponentInfo{cn.zte.recorder/cn.zte.recorder.RecordHomeActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 52380,
+    "orig_comp": "ComponentInfo{com.google.android.apps.recorder/com.google.android.apps.recorder.ui.recordings.LauncherActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 52480,
+    "orig_comp": "ComponentInfo{org.calyxos.recorder/org.lineageos.recorder.RecorderActivity}",
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_offset": 52580,
+    "orig_comp": "ComponentInfo{com.oppo.book/com.qq.reader.activity.SplashActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 52680,
+    "orig_comp": "ComponentInfo{com.heytap.book/com.qq.reader.activity.SplashActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 52780,
+    "orig_comp": "ComponentInfo{com.heytap.book/com.qq.reader.activity.DefaultIcon}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 52880,
+    "orig_comp": "ComponentInfo{com.qqreader.hisense/com.qq.reader.activity.SplashActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 52980,
+    "orig_comp": "ComponentInfo{com.huawei.hnreader/com.qq.reader.activity.SplashActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 53080,
+    "orig_comp": "ComponentInfo{com.qqreader.lenovo/com.qq.reader.activity.SplashActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 53180,
+    "orig_comp": "ComponentInfo{com.vivo.qreader/com.qq.reader.activity.SplashActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 53280,
+    "orig_comp": "ComponentInfo{com.heytap.vip/com.platform.usercenter.vip.UCVIPMainActivity}",
+    "drw_name": "oneplus_vip",
+    "res_path": "res/1E.png"
+  },
+  {
+    "comp_offset": 53380,
+    "orig_comp": "ComponentInfo{com.oneplus.member/com.oppo.usercenter.vip.UCVIPMainActivity}",
+    "drw_name": "oneplus_vip",
+    "res_path": "res/1E.png"
+  },
+  {
+    "comp_offset": 53480,
+    "orig_comp": "ComponentInfo{com.oppo.community/com.oppo.community.InitActivity}",
+    "drw_name": "oppo_plus",
+    "res_path": "res/nA.png"
+  },
+  {
+    "comp_offset": 53580,
+    "orig_comp": "ComponentInfo{com.oneplus.bbs/com.oneplus.bbs.ui.activity.PreStartActivity}",
+    "drw_name": "oneplus_bbs",
+    "res_path": "res/uz.png"
+  },
+  {
+    "comp_offset": 53680,
+    "orig_comp": "ComponentInfo{com.oneplus.bbs/com.oneplus.bbs.ui.activity.WelcomeActivity}",
+    "drw_name": "oneplus_bbs",
+    "res_path": "res/uz.png"
+  },
+  {
+    "comp_offset": 53780,
+    "orig_comp": "ComponentInfo{com.oneplus.bbs/com.oneplus.community.activity.LauncherActivity}",
+    "drw_name": "oneplus_bbs",
+    "res_path": "res/uz.png"
+  },
+  {
+    "comp_offset": 53880,
+    "orig_comp": "ComponentInfo{com.oneplus.bbs/com.oplus.community.activity.LauncherActivity}",
+    "drw_name": "oneplus_bbs",
+    "res_path": "res/uz.png"
+  },
+  {
+    "comp_offset": 53980,
+    "orig_comp": "ComponentInfo{com.oneplus.brickmode/com.oneplus.brickmode.activity.MainControlActivity}",
+    "drw_name": "zen_mode",
+    "res_path": "res/wF.png"
+  },
+  {
+    "comp_offset": 54080,
+    "orig_comp": "ComponentInfo{com.coloros.musiclink/com.coloros.musiclink.ui.MainActivity}",
+    "drw_name": "music_party",
+    "res_path": "res/OT.png"
+  },
+  {
+    "comp_offset": 54180,
+    "orig_comp": "ComponentInfo{com.oplus.consumerIRApp/com.oplus.consumerIRApp.navigation.HomeActivity}",
+    "drw_name": "ir_remote",
+    "res_path": "res/DQ.png"
+  },
+  {
+    "comp_offset": 54280,
+    "orig_comp": "ComponentInfo{com.redteamobile.roaming/com.redteamobile.roaming.MainActivity}",
+    "drw_name": "roaming",
+    "res_path": "res/lF.png"
+  },
+  {
+    "comp_offset": 54380,
+    "orig_comp": "ComponentInfo{com.oneplus.card/com.oneplus.card.entity.activity.CardlistActivity}",
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_offset": 54480,
+    "orig_comp": "ComponentInfo{com.coloros.gamespaceui/com.coloros.gamespaceui.activity.StartActivity}",
+    "drw_name": "game_space",
+    "res_path": "res/26.png"
+  },
+  {
+    "comp_offset": 54580,
+    "orig_comp": "ComponentInfo{com.coloros.gamespace/com.coloros.gamespace.activity.MainActivity}",
+    "drw_name": "game_space",
+    "res_path": "res/26.png"
+  },
+  {
+    "comp_offset": 54680,
+    "orig_comp": "ComponentInfo{com.oplus.games/com.oplus.assistant.activity.StartActivity}",
+    "drw_name": "game_space",
+    "res_path": "res/26.png"
+  },
+  {
+    "comp_offset": 54780,
+    "orig_comp": "ComponentInfo{com.oplus.games/com.oplus.assistant.activity.SpeedUpStartActivity}",
+    "drw_name": "game_space",
+    "res_path": "res/26.png"
+  },
+  {
+    "comp_offset": 54880,
+    "orig_comp": "ComponentInfo{com.coloros.shortcuts/com.coloros.shortcuts.ui.MainActivity}",
+    "drw_name": "breeno_shortcuts",
+    "res_path": "res/Du.png"
+  },
+  {
+    "comp_offset": 54980,
+    "orig_comp": "ComponentInfo{com.coloros.backuprestore/com.coloros.phoneclone.PhoneCloneMainActivity}",
+    "drw_name": "clone_phone",
+    "res_path": "res/Mr.png"
+  },
+  {
+    "comp_offset": 55080,
+    "orig_comp": "ComponentInfo{com.coloros.backuprestore/com.oplus.phoneclone.PhoneCloneMainActivity}",
+    "drw_name": "clone_phone",
+    "res_path": "res/Mr.png"
+  },
+  {
+    "comp_offset": 55180,
+    "orig_comp": "ComponentInfo{com.oppo.backuprestore/com.coloros.backuprestore.activity.BootActivity}",
+    "drw_name": "clone_phone",
+    "res_path": "res/Mr.png"
+  },
+  {
+    "comp_offset": 55280,
+    "orig_comp": "ComponentInfo{com.nearme.play/com.nearme.play.module.others.launcher.LauncherActivity}",
+    "drw_name": "quick_game",
+    "res_path": "res/zv.png"
+  },
+  {
+    "comp_offset": 55380,
+    "orig_comp": "ComponentInfo{com.nearme.play/com.nearme.play.module.main.LauncherActivity}",
+    "drw_name": "quick_game",
+    "res_path": "res/zv.png"
+  },
+  {
+    "comp_offset": 55480,
+    "orig_comp": "ComponentInfo{com.oplus.play/com.nearme.play.module.main.LauncherActivity}",
+    "drw_name": "quick_game",
+    "res_path": "res/zv.png"
+  },
+  {
+    "comp_offset": 55580,
+    "orig_comp": "ComponentInfo{com.coloros.familyguard/com.coloros.familyguard.FakeActivity}",
+    "drw_name": "family_guard",
+    "res_path": "res/KY.png"
+  },
+  {
+    "comp_offset": 55680,
+    "orig_comp": "ComponentInfo{andes.oplus.documentsreader/andes.oplus.documentsreader.launcher.activity.MainActivity}",
+    "drw_name": "documents",
+    "res_path": "res/FM.png"
+  },
+  {
+    "comp_offset": 55780,
+    "orig_comp": "ComponentInfo{andes.oplus.documentsreader/andes.oplus.documentsreader.launcher.activity.MainViewActivity}",
+    "drw_name": "documents",
+    "res_path": "res/FM.png"
+  },
+  {
+    "comp_offset": 55880,
+    "orig_comp": "ComponentInfo{com.coloros.translate/com.coloros.translate.ui.MainActivity}",
+    "drw_name": "coloros_translate",
+    "res_path": "res/C_.png"
+  },
+  {
+    "comp_offset": 55980,
+    "orig_comp": "ComponentInfo{com.oplus.aimemory/com.oplus.aimemory.MainActivity}",
+    "drw_name": "breeno_memory",
+    "res_path": "res/ME.png"
+  },
+  {
+    "comp_offset": 56080,
+    "orig_comp": "ComponentInfo{com.oplus.studycenter/com.oplus.studycenter.main.ui.activity.SplashActivity}",
+    "drw_name": "study_center",
+    "res_path": "res/YA.png"
+  },
+  {
+    "comp_offset": 56180,
+    "orig_comp": "ComponentInfo{com.coloros.digitalwellbeing/com.coloros.minorsmode.ui.LauncherActivity}",
+    "drw_name": "digital_wellbeing_family_care",
+    "res_path": "res/pN.png"
+  },
+  {
+    "comp_offset": 56280,
+    "orig_comp": "ComponentInfo{com.teamtalk.im/com.kdweibo.android.ui.activity.StartSubprocessActivity}",
+    "drw_name": "teamtalk",
+    "res_path": "res/zo.png"
+  },
+  {
+    "comp_offset": 56380,
+    "orig_comp": "ComponentInfo{com.market.heydemo/c}",
+    "drw_name": "heydemo",
+    "res_path": "res/rE.png"
+  },
+  {
+    "comp_offset": 56480,
+    "orig_comp": "ComponentInfo{com.oplus.tips/c}",
+    "drw_name": "oppo_tips",
+    "res_path": "res/zz.png"
+  },
+  {
+    "comp_offset": 56580,
+    "orig_comp": "ComponentInfo{com.oplus.ai.magicstudio/c}",
+    "drw_name": "magicstudio",
+    "res_path": "res/9G.png"
+  },
+  {
+    "comp_offset": 56680,
+    "orig_comp": "ComponentInfo{com.oplus.beaconlink/c}",
+    "drw_name": "beaconlink",
+    "res_path": "res/Dc.png"
+  },
+  {
+    "comp_offset": 56780,
+    "orig_comp": "ComponentInfo{com.oplus.safecenter/c}",
+    "drw_name": "safecenter",
+    "res_path": "res/uP.png"
+  },
+  {
+    "comp_offset": 56880,
+    "orig_comp": "ComponentInfo{com.tencent.mobileqq/com.tencent.mobileqq.activity.Alias6SplashActivity}",
+    "drw_name": "qq",
+    "res_path": "res/H7.png"
+  },
+  {
+    "comp_offset": 56980,
+    "orig_comp": "ComponentInfo{com.tencent.mobileqq/com.tencent.mobileqq.activity.SplashActivity}",
+    "drw_name": "qq",
+    "res_path": "res/H7.png"
+  },
+  {
+    "comp_offset": 57080,
+    "orig_comp": "ComponentInfo{com.sina.weibo/com.sina.weibo.SplashActivity}",
+    "drw_name": "weibo",
+    "res_path": "res/jn.png"
+  },
+  {
+    "comp_offset": 57180,
+    "orig_comp": "ComponentInfo{com.sina.weibo/com.sina.weibo.wb_pixelweibo}",
+    "drw_name": "weibo",
+    "res_path": "res/jn.png"
+  },
+  {
+    "comp_offset": 57280,
+    "orig_comp": "ComponentInfo{com.taobao.taobao/com.taobao.tao.welcome.Welcome}",
+    "drw_name": "taobao",
+    "res_path": "res/BN.png"
+  },
+  {
+    "comp_offset": 57380,
+    "orig_comp": "ComponentInfo{com.autonavi.minimap/com.autonavi.map.activity.SplashActivity}",
+    "drw_name": "amap",
+    "res_path": "res/4v.png"
+  },
+  {
+    "comp_offset": 57480,
+    "orig_comp": "ComponentInfo{com.autonavi.minimap/com.autonavi.minimap.SplashActivity}",
+    "drw_name": "amap",
+    "res_path": "res/4v.png"
+  },
+  {
+    "comp_offset": 57580,
+    "orig_comp": "ComponentInfo{com.xingin.xhs/com.xingin.xhs.index.v2.IndexActivityV2}",
+    "drw_name": "rednote",
+    "res_path": "res/vl.png"
+  },
+  {
+    "comp_offset": 57680,
+    "orig_comp": "ComponentInfo{com.xingin.xhs/com.xingin.xhs.activity.SplashActivity}",
+    "drw_name": "rednote",
+    "res_path": "res/vl.png"
+  },
+  {
+    "comp_offset": 57780,
+    "orig_comp": "ComponentInfo{com.jingdong.app.mall/com.jingdong.app.mall.main.MainActivity}",
+    "drw_name": "jingdong",
+    "res_path": "res/3o.png"
+  },
+  {
+    "comp_offset": 57880,
+    "orig_comp": "ComponentInfo{com.jingdong.app.mall/com.jingdong.app.mall.MainFrameActivity}",
+    "drw_name": "jingdong",
+    "res_path": "res/3o.png"
+  },
+  {
+    "comp_offset": 57980,
+    "orig_comp": "ComponentInfo{com.sankuai.meituan/com.sankuai.meituan.activity.PreloadedWelcome}",
+    "drw_name": "meituan",
+    "res_path": "res/cE.png"
+  },
+  {
+    "comp_offset": 58080,
+    "orig_comp": "ComponentInfo{com.sankuai.meituan/com.sankuai.meituan.activity.Welcome}",
+    "drw_name": "meituan",
+    "res_path": "res/cE.png"
+  },
+  {
+    "comp_offset": 58180,
+    "orig_comp": "ComponentInfo{com.sankuai.meituan/com.meituan.android.pt.homepage.activity.Welcome}",
+    "drw_name": "meituan",
+    "res_path": "res/cE.png"
+  },
+  {
+    "comp_offset": 58280,
+    "orig_comp": "ComponentInfo{com.sankuai.meituan/com.meituan.android.pt.homepage.activity.MainActivity}",
+    "drw_name": "meituan",
+    "res_path": "res/cE.png"
+  },
+  {
+    "comp_offset": 58380,
+    "orig_comp": "ComponentInfo{com.xunmeng.pinduoduo/com.xunmeng.pinduoduo.ui.activity.MainFrameActivity}",
+    "drw_name": "pinduoduo",
+    "res_path": "res/ev.png"
+  },
+  {
+    "comp_offset": 58480,
+    "orig_comp": "ComponentInfo{com.taobao.idlefish/com.taobao.fleamarket.home.activity.InitActivity}",
+    "drw_name": "taobao_idlefish",
+    "res_path": "res/TP.png"
+  },
+  {
+    "comp_offset": 58580,
+    "orig_comp": "ComponentInfo{tv.danmaku.bili/tv.danmaku.bili.ui.splash.SplashActivity}",
+    "drw_name": "bilibili",
+    "res_path": "res/ag.png"
+  },
+  {
+    "comp_offset": 58680,
+    "orig_comp": "ComponentInfo{tv.danmaku.bili/tv.danmaku.bili.MainActivityV2}",
+    "drw_name": "bilibili",
+    "res_path": "res/ag.png"
+  },
+  {
+    "comp_offset": 58780,
+    "orig_comp": "ComponentInfo{tv.danmaku.bibi/tv.danmaku.bili.ui.splash.SplashActivity}",
+    "drw_name": "bilibili",
+    "res_path": "res/ag.png"
+  },
+  {
+    "comp_offset": 58880,
+    "orig_comp": "ComponentInfo{tv.danmaku.bilj/tv.danmaku.bili.ui.splash.SplashActivity}",
+    "drw_name": "bilibili",
+    "res_path": "res/ag.png"
+  },
+  {
+    "comp_offset": 58980,
+    "orig_comp": "ComponentInfo{tv.danmaku.bilu/tv.danmaku.bili.MainActivityV2}",
+    "drw_name": "bilibili",
+    "res_path": "res/ag.png"
+  },
+  {
+    "comp_offset": 59080,
+    "orig_comp": "ComponentInfo{com.ss.android.article.news/com.ss.android.article.news.activity.SplashBadgeActivity}",
+    "drw_name": "toutiao",
+    "res_path": "res/HT.png"
+  },
+  {
+    "comp_offset": 59180,
+    "orig_comp": "ComponentInfo{com.ss.android.article.news/com.ss.android.article.news.activity.MainActivity}",
+    "drw_name": "toutiao",
+    "res_path": "res/HT.png"
+  },
+  {
+    "comp_offset": 59280,
+    "orig_comp": "ComponentInfo{com.panpandada.coloros16/com.panpandada.coloros16.MainActivity}",
+    "drw_name": "iconpack_c16",
+    "res_path": "res/WZ.png"
+  },
+  {
+    "comp_offset": 59380,
+    "orig_comp": "ComponentInfo{com.android.chrome/com.google.android.apps.chrome.Main}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 59480,
+    "orig_comp": "ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivityGmail}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 59580,
+    "orig_comp": "ComponentInfo{com.google.android.youtube/com.google.android.youtube.app.honeycomb.Shell$HomeActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 59680,
+    "orig_comp": "ComponentInfo{com.google.android.youtube/com.google.android.youtube.HomeActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 59780,
+    "orig_comp": "ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.activities.MusicActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 59880,
+    "orig_comp": "ComponentInfo{org.telegram.messenger/org.telegram.messenger.DefaultIcon}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 59980,
+    "orig_comp": "ComponentInfo{org.telegram.messenger.web/org.telegram.messenger.DefaultIcon}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 60080,
+    "orig_comp": "ComponentInfo{app.nimarkogram.messenger/org.telegram.messenger.DefaultIcon}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 60180,
+    "orig_comp": "ComponentInfo{com.whatsapp/com.whatsapp.Main}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 60280,
+    "orig_comp": "ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 60380,
+    "orig_comp": "ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.home.HomeActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 60480,
+    "orig_comp": "ComponentInfo{com.google.android.apps.docs/com.google.android.apps.docs.app.NewMainProxyActivity}",
+    "drw_name": "instant_platform",
+    "res_path": "res/oA.png"
+  },
+  {
+    "comp_offset": 60580,
+    "orig_comp": "ComponentInfo{com.google.android.apps.maps/com.google.android.maps.MapsActivity}",
+    "drw_name": "amap",
+    "res_path": "res/4v.png"
+  },
+  {
+    "comp_offset": 60680,
+    "orig_comp": "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.SearchActivity}",
+    "drw_name": "quick_searchbox",
+    "res_path": "res/aD.png"
+  },
+  {
+    "comp_offset": 60780,
+    "orig_comp": "ComponentInfo{com.google.android.keep/com.google.android.keep.activities.BrowseActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 60880,
+    "orig_comp": "ComponentInfo{com.google.android.apps.nbu.files/com.google.android.apps.nbu.files.home.HomeActivity}",
+    "drw_name": "documents",
+    "res_path": "res/FM.png"
+  },
+  {
+    "comp_offset": 60980,
+    "orig_comp": "ComponentInfo{com.google.android.apps.translate/com.google.android.apps.translate.TranslateActivity}",
+    "drw_name": "coloros_translate",
+    "res_path": "res/C_.png"
+  },
+  {
+    "comp_offset": 61080,
+    "orig_comp": "ComponentInfo{com.spotify.music/com.spotify.music.MainActivity}",
+    "drw_name": "music_party",
+    "res_path": "res/OT.png"
+  },
+  {
+    "comp_offset": 61180,
+    "orig_comp": "ComponentInfo{com.openai.chatgpt/com.openai.chatgpt.MainActivity}",
+    "drw_name": "magicstudio",
+    "res_path": "res/9G.png"
+  },
+  {
+    "comp_offset": 61280,
+    "orig_comp": "ComponentInfo{com.google.android.apps.bard/com.google.android.apps.bard.shellapp.BardEntryPointActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 61380,
+    "orig_comp": "ComponentInfo{com.zhiliaoapp.musically/com.ss.android.ugc.aweme.splash.SplashActivity}",
+    "drw_name": "toutiao",
+    "res_path": "res/HT.png"
+  },
+  {
+    "comp_offset": 61480,
+    "orig_comp": "ComponentInfo{com.lemon.lvoverseas/com.vega.main.MainActivity}",
+    "drw_name": "heydemo",
+    "res_path": "res/rE.png"
+  },
+  {
+    "comp_offset": 61580,
+    "orig_comp": "ComponentInfo{bin.mt.plus/bin.mt.plus.MainLightIcon}",
+    "drw_name": "breeno_memory",
+    "res_path": "res/ME.png"
+  },
+  {
+    "comp_offset": 61680,
+    "orig_comp": "ComponentInfo{ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver}",
+    "drw_name": "breeno_shortcuts",
+    "res_path": "res/Du.png"
+  },
+  {
+    "comp_offset": 61780,
+    "orig_comp": "ComponentInfo{ru.zdevs.zarchiver.pro/ru.zdevs.zarchiver.ZArchiver}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 61880,
+    "orig_comp": "ComponentInfo{com.discord/com.discord.main.MainDefault}",
+    "drw_name": "qq",
+    "res_path": "res/H7.png"
+  },
+  {
+    "comp_offset": 61980,
+    "orig_comp": "ComponentInfo{com.instagram.android/com.instagram.mainactivity.MainActivity}",
+    "drw_name": "rednote",
+    "res_path": "res/vl.png"
+  },
+  {
+    "comp_offset": 62080,
+    "orig_comp": "ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}",
+    "drw_name": "weibo",
+    "res_path": "res/jn.png"
+  },
+  {
+    "comp_offset": 62180,
+    "orig_comp": "ComponentInfo{com.facebook.katana/com.facebook.katana.LoginActivity}",
+    "drw_name": "teamtalk",
+    "res_path": "res/zo.png"
+  },
+  {
+    "comp_offset": 62280,
+    "orig_comp": "ComponentInfo{com.facebook.orca/com.facebook.orca.auth.StartScreenActivity}",
+    "drw_name": "family_guard",
+    "res_path": "res/KY.png"
+  },
+  {
+    "comp_offset": 62380,
+    "orig_comp": "ComponentInfo{com.google.android.contacts/com.google.android.contacts.activities.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 62480,
+    "orig_comp": "ComponentInfo{com.samsung.android.app.contacts/com.samsung.android.app.contacts.activity.PeopleActivity}",
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_offset": 62580,
+    "orig_comp": "ComponentInfo{com.samsung.android.calendar/com.samsung.android.calendar.activity.MainActivity}",
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_offset": 62680,
+    "orig_comp": "ComponentInfo{com.google.android.gm/com.google.android.gm.ConversationListActivity}",
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_offset": 62780,
+    "orig_comp": "ComponentInfo{com.samsung.android.app.notes/com.samsung.android.app.notes.memolist.SearchListActivity}",
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_offset": 62880,
+    "orig_comp": "ComponentInfo{com.transsion.compass/com.transsion.compass.CompassActivity}",
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_offset": 62980,
+    "orig_comp": "ComponentInfo{com.android.vending/com.android.vending.AssetBrowserActivity}",
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_offset": 63080,
+    "orig_comp": "ComponentInfo{com.transsion.xos.launcher/com.transsion.theme.MainActivity}",
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_offset": 63180,
+    "orig_comp": "ComponentInfo{com.transsion.phonemanager/com.transsion.phonemanager.MainActivity}",
+    "drw_name": "safecenter",
+    "res_path": "res/uP.png"
+  },
+  {
+    "comp_offset": 63280,
+    "orig_comp": "ComponentInfo{com.transsion.batterylab/com.transsion.batterylab.icon.MainActivity}",
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_offset": 63380,
+    "orig_comp": "ComponentInfo{com.google.android.apps.weather/com.google.android.apps.weather.home.HomeActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 63480,
+    "orig_comp": "ComponentInfo{com.rlk.weathers/com.rlk.weathers.ui.main.MainActivity}",
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_offset": 63580,
+    "orig_comp": "ComponentInfo{com.chrome.beta/com.google.android.apps.chrome.Main}",
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_offset": 63680,
+    "orig_comp": "ComponentInfo{com.google.android.googlequicksearchbox/com.google.android.googlequicksearchbox.GoogleAppImplicitMainInfoGatewayInternal}",
+    "drw_name": "quick_searchbox",
+    "res_path": "res/aD.png"
+  },
+  {
+    "comp_offset": 63780,
+    "orig_comp": "ComponentInfo{com.talpa.hibrowser/com.talpa.hibrowser.framework.ui.HiStartActivity}",
+    "drw_name": "reader",
+    "res_path": "res/bu.png"
+  },
+  {
+    "comp_offset": 63880,
+    "orig_comp": "ComponentInfo{org.telegram.messenger/org.telegram.messenger.MainActivity}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 63980,
+    "orig_comp": "ComponentInfo{org.telegram.plus/org.telegram.messenger.DefaultIcon}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 64080,
+    "orig_comp": "ComponentInfo{nekox.messenger/org.telegram.messenger.DefaultIcon}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 64180,
+    "orig_comp": "ComponentInfo{com.exteragram.messenger/org.telegram.messenger.DefaultIcon}",
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_offset": 64280,
+    "orig_comp": "ComponentInfo{com.whatsapp.w4b/com.whatsapp.HomeActivity}",
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_offset": 64380,
+    "orig_comp": "ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.MainActivity}",
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_offset": 64480,
+    "orig_comp": "ComponentInfo{com.facebook.lite/com.facebook.lite.MainActivity}",
+    "drw_name": "teamtalk",
+    "res_path": "res/zo.png"
+  },
+  {
+    "comp_offset": 64580,
+    "orig_comp": "ComponentInfo{com.twitter.android/com.twitter.app.main.MainActivity}",
+    "drw_name": "weibo",
+    "res_path": "res/jn.png"
+  },
+  {
+    "comp_offset": 64680,
+    "orig_comp": "ComponentInfo{com.tencent.mm/com.tencent.mm.ui.LauncherUI}",
+    "drw_name": "wechat",
+    "res_path": "res/Pf.png"
+  },
+  {
+    "comp_offset": 64780,
+    "orig_comp": "ComponentInfo{com.discord/com.discord.main.MainActivity}",
+    "drw_name": "qq",
+    "res_path": "res/H7.png"
+  },
+  {
+    "comp_offset": 64880,
+    "orig_comp": "ComponentInfo{com.google.android.youtube/com.google.android.youtube.MainActivity}",
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_offset": 64980,
+    "orig_comp": "ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.main.MainActivity}",
+    "drw_name": "beaconlink",
+    "res_path": "res/Dc.png"
+  },
+  {
+    "comp_offset": 65080,
+    "orig_comp": "ComponentInfo{com.google.android.apps.youtube.creator/com.google.android.apps.youtube.creator.MainActivity}",
+    "drw_name": "beaconlink",
+    "res_path": "res/Dc.png"
+  },
+  {
+    "comp_offset": 65180,
+    "orig_comp": "ComponentInfo{com.google.android.apps.youtube.music/com.google.android.apps.youtube.music.MainActivity}",
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_offset": 65280,
+    "orig_comp": "ComponentInfo{com.ss.android.ugc.trill/com.ss.android.ugc.aweme.splash.SplashActivity}",
+    "drw_name": "toutiao",
+    "res_path": "res/HT.png"
+  },
+  {
+    "comp_offset": 65380,
+    "orig_comp": "ComponentInfo{com.ss.android.ugc.aweme/com.ss.android.ugc.aweme.splash.SplashActivity}",
+    "drw_name": "toutiao",
+    "res_path": "res/HT.png"
+  },
+  {
+    "comp_offset": 65480,
+    "orig_comp": "ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.com.vega.main.MainActivity}",
+    "drw_name": "heydemo",
+    "res_path": "res/rE.png"
+  },
+  {
+    "comp_offset": 65580,
+    "orig_comp": "ComponentInfo{com.lemon.lvoverseas/com.lemon.lvoverseas.MainActivity}",
+    "drw_name": "heydemo",
+    "res_path": "res/rE.png"
+  },
+  {
+    "comp_offset": 65680,
+    "orig_comp": "ComponentInfo{com.funbase.xradio/com.funbase.xradio.home.activity.MainActivity}",
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_offset": 65780,
+    "orig_comp": "ComponentInfo{com.google.android.apps.photos/com.google.android.apps.photos.MainActivity}",
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_offset": 65880,
+    "orig_comp": "ComponentInfo{com.gallery20/com.gallery20.HomeActivity}",
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_offset": 65980,
+    "orig_comp": "ComponentInfo{com.google.android.apps.docs.editors.docs/com.google.android.apps.docs.app.NewMainProxyActivity}",
+    "drw_name": "instant_platform",
+    "res_path": "res/oA.png"
+  },
+  {
+    "comp_offset": 66080,
+    "orig_comp": "ComponentInfo{com.transsion.filemanagerx/com.transsion.filemanagerx.ui.main.MainActivity}",
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_offset": 66180,
+    "orig_comp": "ComponentInfo{bin.mt.plus/bin.mt.plus.Main}",
+    "drw_name": "breeno_memory",
+    "res_path": "res/ME.png"
+  },
+  {
+    "comp_offset": 66280,
+    "orig_comp": "ComponentInfo{ru.zdevs.zarchiver/ru.zdevs.zarchiver.MainActivity}",
+    "drw_name": "breeno_shortcuts",
+    "res_path": "res/Du.png"
+  },
+  {
+    "comp_offset": 66380,
+    "orig_comp": "ComponentInfo{com.google.android.apps.maps/com.google.android.apps.maps.MainActivity}",
+    "drw_name": "amap",
+    "res_path": "res/4v.png"
+  },
+  {
+    "comp_offset": 66480,
+    "orig_comp": "ComponentInfo{com.google.android.apps.googleassistant/com.google.android.apps.googleassistant.AssistantActivity}",
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_offset": 66580,
+    "orig_comp": "ComponentInfo{com.google.android.play.games/com.google.android.gms.games.ui.destination.main.MainActivity}",
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_offset": 66680,
+    "orig_comp": "ComponentInfo{com.transsion.gamespace/com.transsion.gamespace.activity.GameSpaceActivity}",
+    "drw_name": "game_space",
+    "res_path": "res/26.png"
+  },
+  {
+    "comp_offset": 66780,
+    "orig_comp": "ComponentInfo{com.dts.freefireth/com.dts.freefireth.FFMainActivity}",
+    "drw_name": "quick_game",
+    "res_path": "res/zv.png"
+  },
+  {
+    "comp_offset": 66880,
+    "orig_comp": "ComponentInfo{com.pinterest/com.pinterest.activity.PinterestActivity}",
+    "drw_name": "taobao_idlefish",
+    "res_path": "res/TP.png"
+  },
+  {
+    "comp_offset": 66980,
+    "orig_comp": "ComponentInfo{com.lazada.android/com.lazada.android.MainActivity}",
+    "drw_name": "taobao",
+    "res_path": "res/BN.png"
+  },
+  {
+    "comp_offset": 67080,
+    "orig_comp": "ComponentInfo{com.shopee.app/com.shopee.app.ui.home.HomeActivity}",
+    "drw_name": "pinduoduo",
+    "res_path": "res/ev.png"
+  },
+  {
+    "comp_offset": 67180,
+    "orig_comp": "ComponentInfo{id.dana/id.dana.onboarding.splash.DanaSplashActivity}",
+    "drw_name": "alipay",
+    "res_path": "res/QV.png"
+  },
+  {
+    "comp_offset": 67280,
+    "orig_comp": "ComponentInfo{com.bca/com.bca.mobile.MainActivity}",
+    "drw_name": "jingdong",
+    "res_path": "res/3o.png"
+  },
+  {
+    "comp_offset": 67380,
+    "orig_comp": "ComponentInfo{com.gojek.app/com.gojek.gopay.MainActivity}",
+    "drw_name": "meituan",
+    "res_path": "res/cE.png"
+  },
+  {
+    "comp_offset": 67480,
+    "orig_comp": "ComponentInfo{com.strava/com.strava.SplashActivity}",
+    "drw_name": "zen_mode",
+    "res_path": "res/wF.png"
+  },
+  {
+    "comp_offset": 67580,
+    "orig_comp": "ComponentInfo{com.xiaomi.fitness/com.xiaomi.fitness.login.SplashActivity}",
+    "drw_name": "zen_mode",
+    "res_path": "res/wF.png"
+  },
+  {
+    "comp_offset": 67680,
+    "orig_comp": "ComponentInfo{com.microsoft.office.officehubrow/com.microsoft.office.apphost.LaunchActivity}",
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_offset": 67780,
+    "orig_comp": "ComponentInfo{com.google.android.apps.wellbeing/com.google.android.apps.wellbeing.settings.LauncherActivity}",
+    "drw_name": "digital_wellbeing_family_care",
+    "res_path": "res/pN.png"
+  },
+  {
+    "comp_offset": 67880,
+    "orig_comp": "ComponentInfo{com.google.android.inputmethod.latin/com.google.android.libraries.inputmethod.launcher.LauncherActivity}",
+    "drw_name": "study_center",
+    "res_path": "res/YA.png"
+  },
+  {
+    "comp_offset": 67980,
+    "orig_comp": "ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}",
+    "drw_name": "find_my_phone",
+    "res_path": "res/V7.png"
+  },
+  {
+    "comp_offset": 68080,
+    "orig_comp": "ComponentInfo{com.linkedin.android/com.linkedin.android.authenticator.LaunchActivityDefault}",
+    "drw_name": "oneplus_vip",
+    "res_path": "res/1E.png"
+  },
+  {
+    "comp_offset": 68180,
+    "orig_comp": "ComponentInfo{com.carlcare/com.carlcare.MainActivity}",
+    "drw_name": "oppo",
+    "res_path": "res/TZ.png"
+  },
+  {
+    "comp_offset": 68280,
+    "orig_comp": "ComponentInfo{com.transsion.wezone/com.transsion.wezone.ui.splash.SplashActivity}",
+    "drw_name": "oneplus_bbs",
+    "res_path": "res/uz.png"
+  },
+  {
+    "comp_offset": 68380,
+    "orig_comp": "ComponentInfo{com.transsion.healthlife/com.transsion.healthlife.view.WelcomeActivity}",
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_offset": 68480,
+    "orig_comp": "ComponentInfo{com.transsion.scanningrecharger/com.transsion.scanningrecharger.view.activity.textrecognized.TextRecognizedActivity}",
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_offset": 68580,
+    "orig_comp": "ComponentInfo{com.canva.editor/com.canva.app.editor.splash.SplashActivity}",
+    "drw_name": "smart_home",
+    "res_path": "res/1G.png"
+  },
+  {
+    "comp_offset": 68680,
+    "orig_comp": "ComponentInfo{com.socialin.android.photo/com.socialin.android.photo.picsinphoto.MainPagerActivity}",
+    "drw_name": "clone_phone",
+    "res_path": "res/Mr.png"
+  },
+  {
+    "comp_offset": 68780,
+    "orig_comp": "ComponentInfo{com.github.android/com.github.android.main.MainActivity}",
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_offset": 68880,
+    "orig_comp": "ComponentInfo{com.inoty.ioscenter/com.inoty.ioscenter.status_controller.activity.StartAppActivity}",
+    "drw_name": "ir_remote",
+    "res_path": "res/DQ.png"
+  },
+  {
+    "comp_offset": 68980,
+    "orig_comp": "ComponentInfo{com.epicgames.portal/com.epicgames.ue4.SplashActivity}",
+    "drw_name": "ic_atom",
+    "res_path": "res/Sh.png"
+  },
+  {
+    "comp_offset": 69080,
+    "orig_comp": "ComponentInfo{com.roblox.client/com.roblox.client.startup.ActivitySplash}",
+    "drw_name": "ic_action",
+    "res_path": "res/TG.png"
+  },
+  {
+    "comp_offset": 69180,
+    "orig_comp": "ComponentInfo{com.moba.unityplugin/com.moba.unityplugin.MobaGameMainActivityWithExtractor}",
+    "drw_name": "ic_adw",
+    "res_path": "res/Rq.png"
+  },
+  {
+    "comp_offset": 69280,
+    "orig_comp": "ComponentInfo{org.citra.emu/org.citra.emu.ui.MainActivity}",
+    "drw_name": "ic_adw_ex",
+    "res_path": "res/o-.png"
+  },
+  {
+    "comp_offset": 69380,
+    "orig_comp": "ComponentInfo{xyz.aethersx2.android/xyz.aethersx2.android.MainActivity}",
+    "drw_name": "ic_apex",
+    "res_path": "res/qa.png"
+  },
+  {
+    "comp_offset": 69480,
+    "orig_comp": "ComponentInfo{org.vita3k.emulator/org.vita3k.emulator.Emulator}",
+    "drw_name": "ic_aviate",
+    "res_path": "res/c-.png"
+  },
+  {
+    "comp_offset": 69580,
+    "orig_comp": "ComponentInfo{com.xmcy.hykb/com.xmcy.hykb.app.ui.splash.SplashActivity}",
+    "drw_name": "ic_go",
+    "res_path": "res/PP.png"
+  },
+  {
+    "comp_offset": 69680,
+    "orig_comp": "ComponentInfo{cn.gavinliu.snapmod/cn.gavinliu.snapmod.MainActivity}",
+    "drw_name": "ic_google_now",
+    "res_path": "res/Bi.png"
+  },
+  {
+    "comp_offset": 69780,
+    "orig_comp": "ComponentInfo{com.shinycore.picsaypro/com.shinycore.picsaypro.main}",
+    "drw_name": "ic_holo",
+    "res_path": "res/oZ.png"
+  },
+  {
+    "comp_offset": 69880,
+    "orig_comp": "ComponentInfo{com.afmobi.palmplay/com.afmobi.palmplay.StartActivity}",
+    "drw_name": "ic_holo_ics",
+    "res_path": "res/BV.png"
+  },
+  {
+    "comp_offset": 69980,
+    "orig_comp": "ComponentInfo{com.along.dockwalls/com.along.dockwalls.activity.MainActivity}",
+    "drw_name": "ic_kk",
+    "res_path": "res/Mw.png"
+  },
+  {
+    "comp_offset": 70080,
+    "orig_comp": "ComponentInfo{com.bryancandi.android.uituner/com.bryancandi.android.uituner.MainActivity}",
+    "drw_name": "ic_l",
+    "res_path": "res/P5.png"
+  },
+  {
+    "comp_offset": 70180,
+    "orig_comp": "ComponentInfo{com.cyin.himgr/com.cyin.himgr.ads.SplashActivity}",
+    "drw_name": "ic_lawnchair",
+    "res_path": "res/MC.png"
+  },
+  {
+    "comp_offset": 70280,
+    "orig_comp": "ComponentInfo{com.duygiangdg.magiceraser/com.duygiangdg.magiceraser.activities.MainActivity}",
+    "drw_name": "ic_lg_home",
+    "res_path": "res/95.png"
+  },
+  {
+    "comp_offset": 70380,
+    "orig_comp": "ComponentInfo{com.dv.get/com.dv.get.Main}",
+    "drw_name": "ic_lineageos_theme_engine",
+    "res_path": "res/nn.png"
+  },
+  {
+    "comp_offset": 70480,
+    "orig_comp": "ComponentInfo{com.handycloset.android.eraser/com.handycloset.android.eraser.MainActivity}",
+    "drw_name": "ic_lucid",
+    "res_path": "res/QU.png"
+  },
+  {
+    "comp_offset": 70580,
+    "orig_comp": "ComponentInfo{com.htetz.zfontcompose/com.htetz.zfontcompose.MainActivity}",
+    "drw_name": "ic_mini",
+    "res_path": "res/f-.png"
+  },
+  {
+    "comp_offset": 70680,
+    "orig_comp": "ComponentInfo{com.htetznaing.zfont4/com.htetznaing.zfont4.MainActivity}",
+    "drw_name": "ic_mini",
+    "res_path": "res/f-.png"
+  },
+  {
+    "comp_offset": 70780,
+    "orig_comp": "ComponentInfo{com.infinix.xshare/com.infinix.xshare.MainActivity}",
+    "drw_name": "ic_moto",
+    "res_path": "res/nh.png"
+  },
+  {
+    "comp_offset": 70880,
+    "orig_comp": "ComponentInfo{com.kimcy929.screenrecorder/com.kimcy929.screenrecorder.activity.MainActivity}",
+    "drw_name": "ic_na_launcher",
+    "res_path": "res/wS.png"
+  },
+  {
+    "comp_offset": 70980,
+    "orig_comp": "ComponentInfo{com.kinemaster.app/com.kinemaster.app.screen.splash.SplashActivity}",
+    "drw_name": "ic_next",
+    "res_path": "res/r2.png"
+  },
+  {
+    "comp_offset": 71080,
+    "orig_comp": "ComponentInfo{com.meitu.wink/com.meitu.wink.page.main.MainActivity}",
+    "drw_name": "ic_niagara",
+    "res_path": "res/ca.png"
+  },
+  {
+    "comp_offset": 71180,
+    "orig_comp": "ComponentInfo{com.myxlultimate.app/com.myxlultimate.app.ui.view.SplashActivity}",
+    "drw_name": "ic_nova",
+    "res_path": "res/qI.png"
+  },
+  {
+    "comp_offset": 71280,
+    "orig_comp": "ComponentInfo{maksim.kolosov.roundedcornersphoto/maksim.kolosov.roundedcornersphoto.activities.MainVer2Activity}",
+    "drw_name": "ic_oneplus",
+    "res_path": "res/yZ.png"
+  },
+  {
+    "comp_offset": 71380,
+    "orig_comp": "ComponentInfo{org.kustom.app/org.kustom.app.OnBoardingActivity}",
+    "drw_name": "ic_pixel",
+    "res_path": "res/bo.png"
+  },
+  {
+    "comp_offset": 71480,
+    "orig_comp": "ComponentInfo{org.kustom.widget/org.kustom.widget.picker.WidgetPicker}",
+    "drw_name": "ic_posidon",
+    "res_path": "res/nm.png"
+  },
+  {
+    "comp_offset": 71580,
+    "orig_comp": "ComponentInfo{rk.android.app.shortcutmaker/rk.android.app.shortcutmaker.CommonMethods.SplashScreenActivity}",
+    "drw_name": "ic_s",
+    "res_path": "res/GX.png"
+  },
+  {
+    "comp_offset": 71680,
+    "orig_comp": "ComponentInfo{idm.internet.download.manager/idm.internet.download.manager.MainActivity}",
+    "drw_name": "moto",
+    "res_path": "res/2y.png"
+  }
+]

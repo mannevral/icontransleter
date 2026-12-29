@@ -1,0 +1,522 @@
+[
+  {
+    "comp_str_index": 582,
+    "drw_name": "oppo_plus",
+    "res_path": "res/nA.png"
+  },
+  {
+    "comp_str_index": 595,
+    "drw_name": "roaming",
+    "res_path": "res/lF.png"
+  },
+  {
+    "comp_str_index": 630,
+    "drw_name": "oppo_tips",
+    "res_path": "res/zz.png"
+  },
+  {
+    "comp_str_index": 673,
+    "drw_name": "iconpack_c16",
+    "res_path": "res/WZ.png"
+  },
+  {
+    "comp_str_index": 730,
+    "drw_name": "wechat",
+    "res_path": "res/Pf.png"
+  },
+  {
+    "comp_str_index": 756,
+    "drw_name": "alipay",
+    "res_path": "res/QV.png"
+  },
+  {
+    "comp_str_index": 767,
+    "drw_name": "oppo",
+    "res_path": "res/TZ.png"
+  },
+  {
+    "comp_str_index": 776,
+    "drw_name": "ic_atom",
+    "res_path": "res/Sh.png"
+  },
+  {
+    "comp_str_index": 778,
+    "drw_name": "ic_action",
+    "res_path": "res/TG.png"
+  },
+  {
+    "comp_str_index": 780,
+    "drw_name": "ic_adw",
+    "res_path": "res/Rq.png"
+  },
+  {
+    "comp_str_index": 782,
+    "drw_name": "ic_adw_ex",
+    "res_path": "res/o-.png"
+  },
+  {
+    "comp_str_index": 784,
+    "drw_name": "ic_apex",
+    "res_path": "res/qa.png"
+  },
+  {
+    "comp_str_index": 786,
+    "drw_name": "ic_aviate",
+    "res_path": "res/c-.png"
+  },
+  {
+    "comp_str_index": 788,
+    "drw_name": "ic_go",
+    "res_path": "res/PP.png"
+  },
+  {
+    "comp_str_index": 790,
+    "drw_name": "ic_google_now",
+    "res_path": "res/Bi.png"
+  },
+  {
+    "comp_str_index": 792,
+    "drw_name": "ic_holo",
+    "res_path": "res/oZ.png"
+  },
+  {
+    "comp_str_index": 794,
+    "drw_name": "ic_holo_ics",
+    "res_path": "res/BV.png"
+  },
+  {
+    "comp_str_index": 796,
+    "drw_name": "ic_kk",
+    "res_path": "res/Mw.png"
+  },
+  {
+    "comp_str_index": 798,
+    "drw_name": "ic_l",
+    "res_path": "res/P5.png"
+  },
+  {
+    "comp_str_index": 800,
+    "drw_name": "ic_lawnchair",
+    "res_path": "res/MC.png"
+  },
+  {
+    "comp_str_index": 802,
+    "drw_name": "ic_lg_home",
+    "res_path": "res/95.png"
+  },
+  {
+    "comp_str_index": 804,
+    "drw_name": "ic_lineageos_theme_engine",
+    "res_path": "res/nn.png"
+  },
+  {
+    "comp_str_index": 806,
+    "drw_name": "ic_lucid",
+    "res_path": "res/QU.png"
+  },
+  {
+    "comp_str_index": 811,
+    "drw_name": "ic_moto",
+    "res_path": "res/nh.png"
+  },
+  {
+    "comp_str_index": 813,
+    "drw_name": "ic_na_launcher",
+    "res_path": "res/wS.png"
+  },
+  {
+    "comp_str_index": 815,
+    "drw_name": "ic_next",
+    "res_path": "res/r2.png"
+  },
+  {
+    "comp_str_index": 817,
+    "drw_name": "ic_niagara",
+    "res_path": "res/ca.png"
+  },
+  {
+    "comp_str_index": 819,
+    "drw_name": "ic_nova",
+    "res_path": "res/qI.png"
+  },
+  {
+    "comp_str_index": 821,
+    "drw_name": "ic_oneplus",
+    "res_path": "res/yZ.png"
+  },
+  {
+    "comp_str_index": 823,
+    "drw_name": "ic_pixel",
+    "res_path": "res/bo.png"
+  },
+  {
+    "comp_str_index": 825,
+    "drw_name": "ic_posidon",
+    "res_path": "res/nm.png"
+  },
+  {
+    "comp_str_index": 827,
+    "drw_name": "ic_s",
+    "res_path": "res/GX.png"
+  },
+  {
+    "comp_str_index": 829,
+    "drw_name": "moto",
+    "res_path": "res/2y.png"
+  },
+  {
+    "comp_str_index": 591,
+    "drw_name": "music_party",
+    "res_path": "res/OT.png"
+  },
+  {
+    "comp_str_index": 593,
+    "drw_name": "ir_remote",
+    "res_path": "res/DQ.png"
+  },
+  {
+    "comp_str_index": 613,
+    "drw_name": "family_guard",
+    "res_path": "res/KY.png"
+  },
+  {
+    "comp_str_index": 618,
+    "drw_name": "coloros_translate",
+    "res_path": "res/C_.png"
+  },
+  {
+    "comp_str_index": 622,
+    "drw_name": "study_center",
+    "res_path": "res/YA.png"
+  },
+  {
+    "comp_str_index": 624,
+    "drw_name": "digital_wellbeing_family_care",
+    "res_path": "res/pN.png"
+  },
+  {
+    "comp_str_index": 632,
+    "drw_name": "magicstudio",
+    "res_path": "res/9G.png"
+  },
+  {
+    "comp_str_index": 636,
+    "drw_name": "safecenter",
+    "res_path": "res/uP.png"
+  },
+  {
+    "comp_str_index": 644,
+    "drw_name": "taobao",
+    "res_path": "res/BN.png"
+  },
+  {
+    "comp_str_index": 660,
+    "drw_name": "pinduoduo",
+    "res_path": "res/ev.png"
+  },
+  {
+    "comp_str_index": 662,
+    "drw_name": "taobao_idlefish",
+    "res_path": "res/TP.png"
+  },
+  {
+    "comp_str_index": 686,
+    "drw_name": "instant_platform",
+    "res_path": "res/oA.png"
+  },
+  {
+    "comp_str_index": 689,
+    "drw_name": "quick_searchbox",
+    "res_path": "res/aD.png"
+  },
+  {
+    "comp_str_index": 808,
+    "drw_name": "ic_mini",
+    "res_path": "res/f-.png"
+  },
+  {
+    "comp_str_index": 154,
+    "drw_name": "vip",
+    "res_path": "res/xW.png"
+  },
+  {
+    "comp_str_index": 579,
+    "drw_name": "oneplus_vip",
+    "res_path": "res/1E.png"
+  },
+  {
+    "comp_str_index": 589,
+    "drw_name": "zen_mode",
+    "res_path": "res/wF.png"
+  },
+  {
+    "comp_str_index": 603,
+    "drw_name": "breeno_shortcuts",
+    "res_path": "res/Du.png"
+  },
+  {
+    "comp_str_index": 615,
+    "drw_name": "documents",
+    "res_path": "res/FM.png"
+  },
+  {
+    "comp_str_index": 620,
+    "drw_name": "breeno_memory",
+    "res_path": "res/ME.png"
+  },
+  {
+    "comp_str_index": 626,
+    "drw_name": "teamtalk",
+    "res_path": "res/zo.png"
+  },
+  {
+    "comp_str_index": 634,
+    "drw_name": "beaconlink",
+    "res_path": "res/Dc.png"
+  },
+  {
+    "comp_str_index": 649,
+    "drw_name": "rednote",
+    "res_path": "res/vl.png"
+  },
+  {
+    "comp_str_index": 652,
+    "drw_name": "jingdong",
+    "res_path": "res/3o.png"
+  },
+  {
+    "comp_str_index": 137,
+    "drw_name": "settings",
+    "res_path": "res/Dr.png"
+  },
+  {
+    "comp_str_index": 268,
+    "drw_name": "reader",
+    "res_path": "res/bu.png"
+  },
+  {
+    "comp_str_index": 605,
+    "drw_name": "clone_phone",
+    "res_path": "res/Mr.png"
+  },
+  {
+    "comp_str_index": 609,
+    "drw_name": "quick_game",
+    "res_path": "res/zv.png"
+  },
+  {
+    "comp_str_index": 628,
+    "drw_name": "heydemo",
+    "res_path": "res/rE.png"
+  },
+  {
+    "comp_str_index": 638,
+    "drw_name": "qq",
+    "res_path": "res/H7.png"
+  },
+  {
+    "comp_str_index": 641,
+    "drw_name": "weibo",
+    "res_path": "res/jn.png"
+  },
+  {
+    "comp_str_index": 646,
+    "drw_name": "amap",
+    "res_path": "res/4v.png"
+  },
+  {
+    "comp_str_index": 90,
+    "drw_name": "find_my_phone",
+    "res_path": "res/V7.png"
+  },
+  {
+    "comp_str_index": 95,
+    "drw_name": "lock_screen",
+    "res_path": "res/F9.png"
+  },
+  {
+    "comp_str_index": 289,
+    "drw_name": "smart_home",
+    "res_path": "res/1G.png"
+  },
+  {
+    "comp_str_index": 584,
+    "drw_name": "oneplus_bbs",
+    "res_path": "res/uz.png"
+  },
+  {
+    "comp_str_index": 598,
+    "drw_name": "game_space",
+    "res_path": "res/26.png"
+  },
+  {
+    "comp_str_index": 655,
+    "drw_name": "meituan",
+    "res_path": "res/cE.png"
+  },
+  {
+    "comp_str_index": 664,
+    "drw_name": "bilibili",
+    "res_path": "res/ag.png"
+  },
+  {
+    "comp_str_index": 670,
+    "drw_name": "toutiao",
+    "res_path": "res/HT.png"
+  },
+  {
+    "comp_str_index": 230,
+    "drw_name": "card_package",
+    "res_path": "res/nW.png"
+  },
+  {
+    "comp_str_index": 382,
+    "drw_name": "scanner",
+    "res_path": "res/dL.png"
+  },
+  {
+    "comp_str_index": 454,
+    "drw_name": "health",
+    "res_path": "res/67.png"
+  },
+  {
+    "comp_str_index": 459,
+    "drw_name": "bug_report",
+    "res_path": "res/1D.png"
+  },
+  {
+    "comp_str_index": 130,
+    "drw_name": "compass",
+    "res_path": "res/5q.png"
+  },
+  {
+    "comp_str_index": 506,
+    "drw_name": "cloud_service",
+    "res_path": "res/4w.png"
+  },
+  {
+    "comp_str_index": 571,
+    "drw_name": "bookstore",
+    "res_path": "res/OP.png"
+  },
+  {
+    "comp_str_index": 371,
+    "drw_name": "fm_radio",
+    "res_path": "res/_o.png"
+  },
+  {
+    "comp_str_index": 388,
+    "drw_name": "game_center",
+    "res_path": "res/zq.png"
+  },
+  {
+    "comp_str_index": 158,
+    "drw_name": "market",
+    "res_path": "res/0X.png"
+  },
+  {
+    "comp_str_index": 254,
+    "drw_name": "sim_toolkit",
+    "res_path": "res/Vy.png"
+  },
+  {
+    "comp_str_index": 142,
+    "drw_name": "video",
+    "res_path": "res/kc.png"
+  },
+  {
+    "comp_str_index": 294,
+    "drw_name": "notes",
+    "res_path": "res/i_.png"
+  },
+  {
+    "comp_str_index": 101,
+    "drw_name": "themes",
+    "res_path": "res/Cu.png"
+  },
+  {
+    "comp_str_index": 116,
+    "drw_name": "voice_assist",
+    "res_path": "res/RB.png"
+  },
+  {
+    "comp_str_index": 439,
+    "drw_name": "security",
+    "res_path": "res/9a.png"
+  },
+  {
+    "comp_str_index": 361,
+    "drw_name": "wallet",
+    "res_path": "res/Ue.png"
+  },
+  {
+    "comp_str_index": 272,
+    "drw_name": "weather",
+    "res_path": "res/fc.png"
+  },
+  {
+    "comp_str_index": 343,
+    "drw_name": "email",
+    "res_path": "res/l4.png"
+  },
+  {
+    "comp_str_index": 399,
+    "drw_name": "calculator",
+    "res_path": "res/tE.png"
+  },
+  {
+    "comp_str_index": 420,
+    "drw_name": "browser",
+    "res_path": "res/rV.png"
+  },
+  {
+    "comp_str_index": 465,
+    "drw_name": "clock",
+    "res_path": "res/Vd.png"
+  },
+  {
+    "comp_str_index": 486,
+    "drw_name": "file_manager",
+    "res_path": "res/Dp.png"
+  },
+  {
+    "comp_str_index": 68,
+    "drw_name": "contacts",
+    "res_path": "res/md.png"
+  },
+  {
+    "comp_str_index": 227,
+    "drw_name": "sms",
+    "res_path": "res/Nk.png"
+  },
+  {
+    "comp_str_index": 544,
+    "drw_name": "recorder",
+    "res_path": "res/bP.png"
+  },
+  {
+    "comp_str_index": 171,
+    "drw_name": "music",
+    "res_path": "res/e5.png"
+  },
+  {
+    "comp_str_index": 198,
+    "drw_name": "camera",
+    "res_path": "res/Oc.png"
+  },
+  {
+    "comp_str_index": 513,
+    "drw_name": "calendar",
+    "res_path": "res/0d.png"
+  },
+  {
+    "comp_str_index": 307,
+    "drw_name": "gallery",
+    "res_path": "res/KN.png"
+  },
+  {
+    "comp_str_index": 11,
+    "drw_name": "phone",
+    "res_path": "res/WC.png"
+  }
+]
